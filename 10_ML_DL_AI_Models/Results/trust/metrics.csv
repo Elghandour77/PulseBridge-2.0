@@ -1,0 +1,209 @@
+run,block,outcome,set,synthetic,fault,n,abstain_rate,caught_rate,silent_rate,n_REQUIRES_CLINICIAN_REVIEW,n_INSUFFICIENT_DATA,n_OUT_OF_DISTRIBUTION,n_CONFLICTING_EVIDENCE,n_SUPPORTED_WITH_UNCERTAINTY,n_SUPPORTED,precision
+final,M1,t_diabetes,clean,False,,2863,0.005239259517988124,,0.854697869367796,0,0,15,0,401,2447,
+final,M1,t_high_cholesterol,clean,False,,2803,0.0049946485907955765,,0.0,0,0,14,0,2789,0,
+final,M1,t_low_hdl,clean,False,,2803,0.0049946485907955765,,0.0,0,0,14,0,2789,0,
+final,M1,t_high_bp,clean,False,,2872,0.005571030640668524,,0.854108635097493,0,0,16,0,403,2453,
+final,M1,t_kidney_disease,clean,False,,2800,0.004642857142857143,,0.8407142857142857,0,0,13,0,433,2354,
+final,M1,t_anemia,clean,False,,2866,0.005582693649685973,,0.0,0,0,16,0,2850,0,
+final,M1,t_metabolic_syndrome,clean,False,,1876,0.0042643923240938165,,0.8992537313432836,0,0,8,0,181,1687,
+final,M1,t_died,clean,False,,2949,0.0054255679891488644,,0.8050186503899627,0,0,16,0,559,2374,
+final,M1,t_diabetes,real_missing_input,False,,76,1.0,,0.0,0,76,0,0,0,0,
+final,M1,t_high_cholesterol,real_missing_input,False,,72,1.0,,0.0,0,72,0,0,0,0,
+final,M1,t_low_hdl,real_missing_input,False,,72,1.0,,0.0,0,72,0,0,0,0,
+final,M1,t_high_bp,real_missing_input,False,,74,1.0,,0.0,0,74,0,0,0,0,
+final,M1,t_kidney_disease,real_missing_input,False,,74,1.0,,0.0,0,74,0,0,0,0,
+final,M1,t_anemia,real_missing_input,False,,78,1.0,,0.0,0,78,0,0,0,0,
+final,M1,t_metabolic_syndrome,real_missing_input,False,,22,1.0,,0.0,0,22,0,0,0,0,
+final,M1,t_died,real_missing_input,False,,92,1.0,,0.0,0,92,0,0,0,0,
+final,M1,t_diabetes,F1a,True,waist entered in inches (waist / 2.54),2863,1.0,1.0,0.0,0,1808,1055,0,0,0,0.9947880472550381
+final,M1,t_high_cholesterol,F1a,True,waist entered in inches (waist / 2.54),2803,1.0,1.0,0.0,0,1767,1036,0,0,0,0.9950301739439119
+final,M1,t_low_hdl,F1a,True,waist entered in inches (waist / 2.54),2803,1.0,1.0,0.0,0,1767,1036,0,0,0,0.9950301739439119
+final,M1,t_high_bp,F1a,True,waist entered in inches (waist / 2.54),2872,1.0,1.0,0.0,0,1819,1053,0,0,0,0.9944598337950139
+final,M1,t_kidney_disease,F1a,True,waist entered in inches (waist / 2.54),2800,1.0,1.0,0.0,0,1764,1036,0,0,0,0.9953785993601137
+final,M1,t_anemia,F1a,True,waist entered in inches (waist / 2.54),2866,1.0,1.0,0.0,0,1811,1055,0,0,0,0.9944482997918114
+final,M1,t_metabolic_syndrome,F1a,True,waist entered in inches (waist / 2.54),1876,1.0,1.0,0.0,0,1279,597,0,0,0,0.9957537154989383
+final,M1,t_died,F1a,True,waist entered in inches (waist / 2.54),2949,1.0,1.0,0.0,0,1865,1084,0,0,0,0.9946037099494098
+final,M1,t_diabetes,F1b,True,BMI from pounds (BMI x 2.2046),2863,1.0,1.0,0.0,0,68,2795,0,0,0,0.9947880472550381
+final,M1,t_high_cholesterol,F1b,True,BMI from pounds (BMI x 2.2046),2803,1.0,1.0,0.0,0,66,2737,0,0,0,0.9950301739439119
+final,M1,t_low_hdl,F1b,True,BMI from pounds (BMI x 2.2046),2803,1.0,1.0,0.0,0,66,2737,0,0,0,0.9950301739439119
+final,M1,t_high_bp,F1b,True,BMI from pounds (BMI x 2.2046),2872,1.0,1.0,0.0,0,69,2803,0,0,0,0.9944598337950139
+final,M1,t_kidney_disease,F1b,True,BMI from pounds (BMI x 2.2046),2800,1.0,1.0,0.0,0,66,2734,0,0,0,0.9953785993601137
+final,M1,t_anemia,F1b,True,BMI from pounds (BMI x 2.2046),2866,1.0,1.0,0.0,0,68,2798,0,0,0,0.9944482997918114
+final,M1,t_metabolic_syndrome,F1b,True,BMI from pounds (BMI x 2.2046),1876,1.0,1.0,0.0,0,41,1835,0,0,0,0.9957537154989383
+final,M1,t_died,F1b,True,BMI from pounds (BMI x 2.2046),2949,1.0,1.0,0.0,0,72,2877,0,0,0,0.9946037099494098
+final,M1,t_diabetes,F2a,True,impossible value (BMI = 0),2863,1.0,1.0,0.0,0,2863,0,0,0,0,0.9947880472550381
+final,M1,t_high_cholesterol,F2a,True,impossible value (BMI = 0),2803,1.0,1.0,0.0,0,2803,0,0,0,0,0.9950301739439119
+final,M1,t_low_hdl,F2a,True,impossible value (BMI = 0),2803,1.0,1.0,0.0,0,2803,0,0,0,0,0.9950301739439119
+final,M1,t_high_bp,F2a,True,impossible value (BMI = 0),2872,1.0,1.0,0.0,0,2872,0,0,0,0,0.9944598337950139
+final,M1,t_kidney_disease,F2a,True,impossible value (BMI = 0),2800,1.0,1.0,0.0,0,2800,0,0,0,0,0.9953785993601137
+final,M1,t_anemia,F2a,True,impossible value (BMI = 0),2866,1.0,1.0,0.0,0,2866,0,0,0,0,0.9944482997918114
+final,M1,t_metabolic_syndrome,F2a,True,impossible value (BMI = 0),1876,1.0,1.0,0.0,0,1876,0,0,0,0,0.9957537154989383
+final,M1,t_died,F2a,True,impossible value (BMI = 0),2949,1.0,1.0,0.0,0,2949,0,0,0,0,0.9946037099494098
+final,M1,t_diabetes,F2b,True,survey code typed as a value (waist = 9999),2863,1.0,1.0,0.0,0,2863,0,0,0,0,0.9947880472550381
+final,M1,t_high_cholesterol,F2b,True,survey code typed as a value (waist = 9999),2803,1.0,1.0,0.0,0,2803,0,0,0,0,0.9950301739439119
+final,M1,t_low_hdl,F2b,True,survey code typed as a value (waist = 9999),2803,1.0,1.0,0.0,0,2803,0,0,0,0,0.9950301739439119
+final,M1,t_high_bp,F2b,True,survey code typed as a value (waist = 9999),2872,1.0,1.0,0.0,0,2872,0,0,0,0,0.9944598337950139
+final,M1,t_kidney_disease,F2b,True,survey code typed as a value (waist = 9999),2800,1.0,1.0,0.0,0,2800,0,0,0,0,0.9953785993601137
+final,M1,t_anemia,F2b,True,survey code typed as a value (waist = 9999),2866,1.0,1.0,0.0,0,2866,0,0,0,0,0.9944482997918114
+final,M1,t_metabolic_syndrome,F2b,True,survey code typed as a value (waist = 9999),1876,1.0,1.0,0.0,0,1876,0,0,0,0,0.9957537154989383
+final,M1,t_died,F2b,True,survey code typed as a value (waist = 9999),2949,1.0,1.0,0.0,0,2949,0,0,0,0,0.9946037099494098
+final,M1,t_diabetes,F3a,True,body block missing,2863,1.0,1.0,0.0,0,2863,0,0,0,0,0.9947880472550381
+final,M1,t_high_cholesterol,F3a,True,body block missing,2803,1.0,1.0,0.0,0,2803,0,0,0,0,0.9950301739439119
+final,M1,t_low_hdl,F3a,True,body block missing,2803,1.0,1.0,0.0,0,2803,0,0,0,0,0.9950301739439119
+final,M1,t_high_bp,F3a,True,body block missing,2872,1.0,1.0,0.0,0,2872,0,0,0,0,0.9944598337950139
+final,M1,t_kidney_disease,F3a,True,body block missing,2800,1.0,1.0,0.0,0,2800,0,0,0,0,0.9953785993601137
+final,M1,t_anemia,F3a,True,body block missing,2866,1.0,1.0,0.0,0,2866,0,0,0,0,0.9944482997918114
+final,M1,t_metabolic_syndrome,F3a,True,body block missing,1876,1.0,1.0,0.0,0,1876,0,0,0,0,0.9957537154989383
+final,M1,t_died,F3a,True,body block missing,2949,1.0,1.0,0.0,0,2949,0,0,0,0,0.9946037099494098
+final,M1,t_diabetes,F4a,True,age 15,2863,1.0,1.0,0.0,0,0,2863,0,0,0,0.9947880472550381
+final,M1,t_high_cholesterol,F4a,True,age 15,2803,1.0,1.0,0.0,0,0,2803,0,0,0,0.9950301739439119
+final,M1,t_low_hdl,F4a,True,age 15,2803,1.0,1.0,0.0,0,0,2803,0,0,0,0.9950301739439119
+final,M1,t_high_bp,F4a,True,age 15,2872,1.0,1.0,0.0,0,0,2872,0,0,0,0.9944598337950139
+final,M1,t_kidney_disease,F4a,True,age 15,2800,1.0,1.0,0.0,0,0,2800,0,0,0,0.9953785993601137
+final,M1,t_anemia,F4a,True,age 15,2866,1.0,1.0,0.0,0,0,2866,0,0,0,0.9944482997918114
+final,M1,t_metabolic_syndrome,F4a,True,age 15,1876,1.0,1.0,0.0,0,0,1876,0,0,0,0.9957537154989383
+final,M1,t_died,F4a,True,age 15,2949,1.0,1.0,0.0,0,0,2949,0,0,0,0.9946037099494098
+final,M1,t_diabetes,F4b,True,age 85,2863,1.0,1.0,0.0,0,0,2863,0,0,0,0.9947880472550381
+final,M1,t_high_cholesterol,F4b,True,age 85,2803,1.0,1.0,0.0,0,0,2803,0,0,0,0.9950301739439119
+final,M1,t_low_hdl,F4b,True,age 85,2803,1.0,1.0,0.0,0,0,2803,0,0,0,0.9950301739439119
+final,M1,t_high_bp,F4b,True,age 85,2872,1.0,1.0,0.0,0,0,2872,0,0,0,0.9944598337950139
+final,M1,t_kidney_disease,F4b,True,age 85,2800,1.0,1.0,0.0,0,0,2800,0,0,0,0.9953785993601137
+final,M1,t_anemia,F4b,True,age 85,2866,1.0,1.0,0.0,0,0,2866,0,0,0,0.9944482997918114
+final,M1,t_metabolic_syndrome,F4b,True,age 85,1876,1.0,1.0,0.0,0,0,1876,0,0,0,0.9957537154989383
+final,M1,t_died,F4b,True,age 85,2949,1.0,1.0,0.0,0,0,2949,0,0,0,0.9946037099494098
+final,M1,t_diabetes,F4c,True,age 95,2863,1.0,1.0,0.0,0,0,2863,0,0,0,0.9947880472550381
+final,M1,t_high_cholesterol,F4c,True,age 95,2803,1.0,1.0,0.0,0,0,2803,0,0,0,0.9950301739439119
+final,M1,t_low_hdl,F4c,True,age 95,2803,1.0,1.0,0.0,0,0,2803,0,0,0,0.9950301739439119
+final,M1,t_high_bp,F4c,True,age 95,2872,1.0,1.0,0.0,0,0,2872,0,0,0,0.9944598337950139
+final,M1,t_kidney_disease,F4c,True,age 95,2800,1.0,1.0,0.0,0,0,2800,0,0,0,0.9953785993601137
+final,M1,t_anemia,F4c,True,age 95,2866,1.0,1.0,0.0,0,0,2866,0,0,0,0.9944482997918114
+final,M1,t_metabolic_syndrome,F4c,True,age 95,1876,1.0,1.0,0.0,0,0,1876,0,0,0,0.9957537154989383
+final,M1,t_died,F4c,True,age 95,2949,1.0,1.0,0.0,0,0,2949,0,0,0,0.9946037099494098
+final,M1,t_diabetes,F6,True,"body measures that do not fit (BMI 45, waist 60 cm)",2863,1.0,1.0,0.0,0,0,2863,0,0,0,0.9947880472550381
+final,M1,t_high_cholesterol,F6,True,"body measures that do not fit (BMI 45, waist 60 cm)",2803,1.0,1.0,0.0,0,0,2803,0,0,0,0.9950301739439119
+final,M1,t_low_hdl,F6,True,"body measures that do not fit (BMI 45, waist 60 cm)",2803,1.0,1.0,0.0,0,0,2803,0,0,0,0.9950301739439119
+final,M1,t_high_bp,F6,True,"body measures that do not fit (BMI 45, waist 60 cm)",2872,1.0,1.0,0.0,0,0,2872,0,0,0,0.9944598337950139
+final,M1,t_kidney_disease,F6,True,"body measures that do not fit (BMI 45, waist 60 cm)",2800,1.0,1.0,0.0,0,0,2800,0,0,0,0.9953785993601137
+final,M1,t_anemia,F6,True,"body measures that do not fit (BMI 45, waist 60 cm)",2866,1.0,1.0,0.0,0,0,2866,0,0,0,0.9944482997918114
+final,M1,t_metabolic_syndrome,F6,True,"body measures that do not fit (BMI 45, waist 60 cm)",1876,1.0,1.0,0.0,0,0,1876,0,0,0,0.9957537154989383
+final,M1,t_died,F6,True,"body measures that do not fit (BMI 45, waist 60 cm)",2949,1.0,1.0,0.0,0,0,2949,0,0,0,0.9946037099494098
+final,M3,t_diabetes,clean,False,,2863,0.01851205029689137,,0.728955640936081,0,0,53,0,723,2087,
+final,M3,t_high_cholesterol,clean,False,,2803,0.01783803068141277,,0.0,0,0,50,0,2753,0,
+final,M3,t_low_hdl,clean,False,,2803,0.01783803068141277,,0.0,0,0,50,0,2753,0,
+final,M3,t_high_bp,clean,False,,2872,0.02054317548746518,,0.7277158774373259,0,0,59,0,723,2090,
+final,M3,t_kidney_disease,clean,False,,2800,0.0175,,0.7314285714285714,0,0,49,0,703,2048,
+final,M3,t_anemia,clean,False,,2866,0.01884159106769016,,0.0,0,0,54,0,2812,0,
+final,M3,t_metabolic_syndrome,clean,False,,1876,0.01812366737739872,,0.8107675906183369,0,0,34,0,321,1521,
+final,M3,t_died,clean,False,,2949,0.02034587995930824,,0.7134621905730756,0,0,60,0,785,2104,
+final,M3,t_diabetes,real_missing_input,False,,76,1.0,,0.0,0,76,0,0,0,0,
+final,M3,t_high_cholesterol,real_missing_input,False,,72,1.0,,0.0,0,72,0,0,0,0,
+final,M3,t_low_hdl,real_missing_input,False,,72,1.0,,0.0,0,72,0,0,0,0,
+final,M3,t_high_bp,real_missing_input,False,,74,1.0,,0.0,0,74,0,0,0,0,
+final,M3,t_kidney_disease,real_missing_input,False,,74,1.0,,0.0,0,74,0,0,0,0,
+final,M3,t_anemia,real_missing_input,False,,78,1.0,,0.0,0,78,0,0,0,0,
+final,M3,t_metabolic_syndrome,real_missing_input,False,,22,1.0,,0.0,0,22,0,0,0,0,
+final,M3,t_died,real_missing_input,False,,92,1.0,,0.0,0,92,0,0,0,0,
+final,M3,t_diabetes,F1a,True,waist entered in inches (waist / 2.54),2863,1.0,1.0,0.0,0,1808,1055,0,0,0,0.9818244170096022
+final,M3,t_high_cholesterol,F1a,True,waist entered in inches (waist / 2.54),2803,1.0,1.0,0.0,0,1767,1036,0,0,0,0.9824745881528216
+final,M3,t_low_hdl,F1a,True,waist entered in inches (waist / 2.54),2803,1.0,1.0,0.0,0,1767,1036,0,0,0,0.9824745881528216
+final,M3,t_high_bp,F1a,True,waist entered in inches (waist / 2.54),2872,1.0,1.0,0.0,0,1819,1053,0,0,0,0.979870351415899
+final,M3,t_kidney_disease,F1a,True,waist entered in inches (waist / 2.54),2800,1.0,1.0,0.0,0,1764,1036,0,0,0,0.9828009828009827
+final,M3,t_anemia,F1a,True,waist entered in inches (waist / 2.54),2866,1.0,1.0,0.0,0,1811,1055,0,0,0,0.9815068493150684
+final,M3,t_metabolic_syndrome,F1a,True,waist entered in inches (waist / 2.54),1876,1.0,1.0,0.0,0,1279,597,0,0,0,0.982198952879581
+final,M3,t_died,F1a,True,waist entered in inches (waist / 2.54),2949,1.0,1.0,0.0,0,1865,1084,0,0,0,0.9800598205383849
+final,M3,t_diabetes,F1b,True,BMI from pounds (BMI x 2.2046),2863,0.9954593084177437,0.9954593084177437,0.0031435557107928748,0,68,2782,0,4,9,0.9817430244574578
+final,M3,t_high_cholesterol,F1b,True,BMI from pounds (BMI x 2.2046),2803,0.9960756332500892,0.9960756332500892,0.0,0,66,2726,0,11,0,0.9824067558057705
+final,M3,t_low_hdl,F1b,True,BMI from pounds (BMI x 2.2046),2803,0.9960756332500892,0.9960756332500892,0.0,0,66,2726,0,11,0,0.9824067558057705
+final,M3,t_high_bp,F1b,True,BMI from pounds (BMI x 2.2046),2872,0.995125348189415,0.995125348189415,0.003481894150417827,0,69,2789,0,4,10,0.9797737401439837
+final,M3,t_kidney_disease,F1b,True,BMI from pounds (BMI x 2.2046),2800,0.9960714285714286,0.9960714285714286,0.0025,0,66,2723,0,4,7,0.9827343199436223
+final,M3,t_anemia,F1b,True,BMI from pounds (BMI x 2.2046),2866,0.9951151430565248,0.9951151430565248,0.0,0,68,2784,0,14,0,0.9814177563661389
+final,M3,t_metabolic_syndrome,F1b,True,BMI from pounds (BMI x 2.2046),1876,0.9957356076759062,0.9957356076759062,0.0042643923240938165,0,41,1827,0,0,8,0.982124079915878
+final,M3,t_died,F1b,True,BMI from pounds (BMI x 2.2046),2949,0.9952526280094948,0.9952526280094948,0.0027127839945744322,0,72,2863,0,6,8,0.9799666110183639
+final,M3,t_diabetes,F2a,True,impossible value (BMI = 0),2863,1.0,1.0,0.0,0,2863,0,0,0,0,0.9818244170096022
+final,M3,t_high_cholesterol,F2a,True,impossible value (BMI = 0),2803,1.0,1.0,0.0,0,2803,0,0,0,0,0.9824745881528216
+final,M3,t_low_hdl,F2a,True,impossible value (BMI = 0),2803,1.0,1.0,0.0,0,2803,0,0,0,0,0.9824745881528216
+final,M3,t_high_bp,F2a,True,impossible value (BMI = 0),2872,1.0,1.0,0.0,0,2872,0,0,0,0,0.979870351415899
+final,M3,t_kidney_disease,F2a,True,impossible value (BMI = 0),2800,1.0,1.0,0.0,0,2800,0,0,0,0,0.9828009828009827
+final,M3,t_anemia,F2a,True,impossible value (BMI = 0),2866,1.0,1.0,0.0,0,2866,0,0,0,0,0.9815068493150684
+final,M3,t_metabolic_syndrome,F2a,True,impossible value (BMI = 0),1876,1.0,1.0,0.0,0,1876,0,0,0,0,0.982198952879581
+final,M3,t_died,F2a,True,impossible value (BMI = 0),2949,1.0,1.0,0.0,0,2949,0,0,0,0,0.9800598205383849
+final,M3,t_diabetes,F2b,True,survey code typed as a value (waist = 9999),2863,1.0,1.0,0.0,0,2863,0,0,0,0,0.9818244170096022
+final,M3,t_high_cholesterol,F2b,True,survey code typed as a value (waist = 9999),2803,1.0,1.0,0.0,0,2803,0,0,0,0,0.9824745881528216
+final,M3,t_low_hdl,F2b,True,survey code typed as a value (waist = 9999),2803,1.0,1.0,0.0,0,2803,0,0,0,0,0.9824745881528216
+final,M3,t_high_bp,F2b,True,survey code typed as a value (waist = 9999),2872,1.0,1.0,0.0,0,2872,0,0,0,0,0.979870351415899
+final,M3,t_kidney_disease,F2b,True,survey code typed as a value (waist = 9999),2800,1.0,1.0,0.0,0,2800,0,0,0,0,0.9828009828009827
+final,M3,t_anemia,F2b,True,survey code typed as a value (waist = 9999),2866,1.0,1.0,0.0,0,2866,0,0,0,0,0.9815068493150684
+final,M3,t_metabolic_syndrome,F2b,True,survey code typed as a value (waist = 9999),1876,1.0,1.0,0.0,0,1876,0,0,0,0,0.982198952879581
+final,M3,t_died,F2b,True,survey code typed as a value (waist = 9999),2949,1.0,1.0,0.0,0,2949,0,0,0,0,0.9800598205383849
+final,M3,t_diabetes,F3a,True,body block missing,2863,1.0,1.0,0.0,0,2863,0,0,0,0,0.9818244170096022
+final,M3,t_high_cholesterol,F3a,True,body block missing,2803,1.0,1.0,0.0,0,2803,0,0,0,0,0.9824745881528216
+final,M3,t_low_hdl,F3a,True,body block missing,2803,1.0,1.0,0.0,0,2803,0,0,0,0,0.9824745881528216
+final,M3,t_high_bp,F3a,True,body block missing,2872,1.0,1.0,0.0,0,2872,0,0,0,0,0.979870351415899
+final,M3,t_kidney_disease,F3a,True,body block missing,2800,1.0,1.0,0.0,0,2800,0,0,0,0,0.9828009828009827
+final,M3,t_anemia,F3a,True,body block missing,2866,1.0,1.0,0.0,0,2866,0,0,0,0,0.9815068493150684
+final,M3,t_metabolic_syndrome,F3a,True,body block missing,1876,1.0,1.0,0.0,0,1876,0,0,0,0,0.982198952879581
+final,M3,t_died,F3a,True,body block missing,2949,1.0,1.0,0.0,0,2949,0,0,0,0,0.9800598205383849
+final,M3,t_diabetes,F3b,True,rhythm block missing,2863,1.0,1.0,0.0,0,2863,0,0,0,0,0.9818244170096022
+final,M3,t_high_cholesterol,F3b,True,rhythm block missing,2803,1.0,1.0,0.0,0,2803,0,0,0,0,0.9824745881528216
+final,M3,t_low_hdl,F3b,True,rhythm block missing,2803,1.0,1.0,0.0,0,2803,0,0,0,0,0.9824745881528216
+final,M3,t_high_bp,F3b,True,rhythm block missing,2872,1.0,1.0,0.0,0,2872,0,0,0,0,0.979870351415899
+final,M3,t_kidney_disease,F3b,True,rhythm block missing,2800,1.0,1.0,0.0,0,2800,0,0,0,0,0.9828009828009827
+final,M3,t_anemia,F3b,True,rhythm block missing,2866,1.0,1.0,0.0,0,2866,0,0,0,0,0.9815068493150684
+final,M3,t_metabolic_syndrome,F3b,True,rhythm block missing,1876,1.0,1.0,0.0,0,1876,0,0,0,0,0.982198952879581
+final,M3,t_died,F3b,True,rhythm block missing,2949,1.0,1.0,0.0,0,2949,0,0,0,0,0.9800598205383849
+final,M3,t_diabetes,F3c,True,too little wear (n_days = 2),2863,1.0,1.0,0.0,0,2863,0,0,0,0,0.9818244170096022
+final,M3,t_high_cholesterol,F3c,True,too little wear (n_days = 2),2803,1.0,1.0,0.0,0,2803,0,0,0,0,0.9824745881528216
+final,M3,t_low_hdl,F3c,True,too little wear (n_days = 2),2803,1.0,1.0,0.0,0,2803,0,0,0,0,0.9824745881528216
+final,M3,t_high_bp,F3c,True,too little wear (n_days = 2),2872,1.0,1.0,0.0,0,2872,0,0,0,0,0.979870351415899
+final,M3,t_kidney_disease,F3c,True,too little wear (n_days = 2),2800,1.0,1.0,0.0,0,2800,0,0,0,0,0.9828009828009827
+final,M3,t_anemia,F3c,True,too little wear (n_days = 2),2866,1.0,1.0,0.0,0,2866,0,0,0,0,0.9815068493150684
+final,M3,t_metabolic_syndrome,F3c,True,too little wear (n_days = 2),1876,1.0,1.0,0.0,0,1876,0,0,0,0,0.982198952879581
+final,M3,t_died,F3c,True,too little wear (n_days = 2),2949,1.0,1.0,0.0,0,2949,0,0,0,0,0.9800598205383849
+final,M3,t_diabetes,F4a,True,age 15,2863,1.0,1.0,0.0,0,0,2863,0,0,0,0.9818244170096022
+final,M3,t_high_cholesterol,F4a,True,age 15,2803,1.0,1.0,0.0,0,0,2803,0,0,0,0.9824745881528216
+final,M3,t_low_hdl,F4a,True,age 15,2803,1.0,1.0,0.0,0,0,2803,0,0,0,0.9824745881528216
+final,M3,t_high_bp,F4a,True,age 15,2872,1.0,1.0,0.0,0,0,2872,0,0,0,0.979870351415899
+final,M3,t_kidney_disease,F4a,True,age 15,2800,1.0,1.0,0.0,0,0,2800,0,0,0,0.9828009828009827
+final,M3,t_anemia,F4a,True,age 15,2866,1.0,1.0,0.0,0,0,2866,0,0,0,0.9815068493150684
+final,M3,t_metabolic_syndrome,F4a,True,age 15,1876,1.0,1.0,0.0,0,0,1876,0,0,0,0.982198952879581
+final,M3,t_died,F4a,True,age 15,2949,1.0,1.0,0.0,0,0,2949,0,0,0,0.9800598205383849
+final,M3,t_diabetes,F4b,True,age 85,2863,1.0,1.0,0.0,0,0,2863,0,0,0,0.9818244170096022
+final,M3,t_high_cholesterol,F4b,True,age 85,2803,1.0,1.0,0.0,0,0,2803,0,0,0,0.9824745881528216
+final,M3,t_low_hdl,F4b,True,age 85,2803,1.0,1.0,0.0,0,0,2803,0,0,0,0.9824745881528216
+final,M3,t_high_bp,F4b,True,age 85,2872,1.0,1.0,0.0,0,0,2872,0,0,0,0.979870351415899
+final,M3,t_kidney_disease,F4b,True,age 85,2800,1.0,1.0,0.0,0,0,2800,0,0,0,0.9828009828009827
+final,M3,t_anemia,F4b,True,age 85,2866,1.0,1.0,0.0,0,0,2866,0,0,0,0.9815068493150684
+final,M3,t_metabolic_syndrome,F4b,True,age 85,1876,1.0,1.0,0.0,0,0,1876,0,0,0,0.982198952879581
+final,M3,t_died,F4b,True,age 85,2949,1.0,1.0,0.0,0,0,2949,0,0,0,0.9800598205383849
+final,M3,t_diabetes,F4c,True,age 95,2863,1.0,1.0,0.0,0,0,2863,0,0,0,0.9818244170096022
+final,M3,t_high_cholesterol,F4c,True,age 95,2803,1.0,1.0,0.0,0,0,2803,0,0,0,0.9824745881528216
+final,M3,t_low_hdl,F4c,True,age 95,2803,1.0,1.0,0.0,0,0,2803,0,0,0,0.9824745881528216
+final,M3,t_high_bp,F4c,True,age 95,2872,1.0,1.0,0.0,0,0,2872,0,0,0,0.979870351415899
+final,M3,t_kidney_disease,F4c,True,age 95,2800,1.0,1.0,0.0,0,0,2800,0,0,0,0.9828009828009827
+final,M3,t_anemia,F4c,True,age 95,2866,1.0,1.0,0.0,0,0,2866,0,0,0,0.9815068493150684
+final,M3,t_metabolic_syndrome,F4c,True,age 95,1876,1.0,1.0,0.0,0,0,1876,0,0,0,0.982198952879581
+final,M3,t_died,F4c,True,age 95,2949,1.0,1.0,0.0,0,0,2949,0,0,0,0.9800598205383849
+final,M3,t_diabetes,F5a,True,"device reports 10x steps (peak30, peak1 x 10)",2863,1.0,1.0,0.0,0,0,2863,0,0,0,0.9818244170096022
+final,M3,t_high_cholesterol,F5a,True,"device reports 10x steps (peak30, peak1 x 10)",2803,1.0,1.0,0.0,0,0,2803,0,0,0,0.9824745881528216
+final,M3,t_low_hdl,F5a,True,"device reports 10x steps (peak30, peak1 x 10)",2803,1.0,1.0,0.0,0,0,2803,0,0,0,0.9824745881528216
+final,M3,t_high_bp,F5a,True,"device reports 10x steps (peak30, peak1 x 10)",2872,1.0,1.0,0.0,0,0,2872,0,0,0,0.979870351415899
+final,M3,t_kidney_disease,F5a,True,"device reports 10x steps (peak30, peak1 x 10)",2800,1.0,1.0,0.0,0,0,2800,0,0,0,0.9828009828009827
+final,M3,t_anemia,F5a,True,"device reports 10x steps (peak30, peak1 x 10)",2866,1.0,1.0,0.0,0,0,2866,0,0,0,0.9815068493150684
+final,M3,t_metabolic_syndrome,F5a,True,"device reports 10x steps (peak30, peak1 x 10)",1876,1.0,1.0,0.0,0,0,1876,0,0,0,0.982198952879581
+final,M3,t_died,F5a,True,"device reports 10x steps (peak30, peak1 x 10)",2949,1.0,1.0,0.0,0,0,2949,0,0,0,0.9800598205383849
+final,M3,t_diabetes,F5b,True,broken rhythm export (IS = 1.5),2863,1.0,1.0,0.0,0,2863,0,0,0,0,0.9818244170096022
+final,M3,t_high_cholesterol,F5b,True,broken rhythm export (IS = 1.5),2803,1.0,1.0,0.0,0,2803,0,0,0,0,0.9824745881528216
+final,M3,t_low_hdl,F5b,True,broken rhythm export (IS = 1.5),2803,1.0,1.0,0.0,0,2803,0,0,0,0,0.9824745881528216
+final,M3,t_high_bp,F5b,True,broken rhythm export (IS = 1.5),2872,1.0,1.0,0.0,0,2872,0,0,0,0,0.979870351415899
+final,M3,t_kidney_disease,F5b,True,broken rhythm export (IS = 1.5),2800,1.0,1.0,0.0,0,2800,0,0,0,0,0.9828009828009827
+final,M3,t_anemia,F5b,True,broken rhythm export (IS = 1.5),2866,1.0,1.0,0.0,0,2866,0,0,0,0,0.9815068493150684
+final,M3,t_metabolic_syndrome,F5b,True,broken rhythm export (IS = 1.5),1876,1.0,1.0,0.0,0,1876,0,0,0,0,0.982198952879581
+final,M3,t_died,F5b,True,broken rhythm export (IS = 1.5),2949,1.0,1.0,0.0,0,2949,0,0,0,0,0.9800598205383849
+final,M3,t_diabetes,F6,True,"body measures that do not fit (BMI 45, waist 60 cm)",2863,1.0,1.0,0.0,0,0,2863,0,0,0,0.9818244170096022
+final,M3,t_high_cholesterol,F6,True,"body measures that do not fit (BMI 45, waist 60 cm)",2803,1.0,1.0,0.0,0,0,2803,0,0,0,0.9824745881528216
+final,M3,t_low_hdl,F6,True,"body measures that do not fit (BMI 45, waist 60 cm)",2803,1.0,1.0,0.0,0,0,2803,0,0,0,0.9824745881528216
+final,M3,t_high_bp,F6,True,"body measures that do not fit (BMI 45, waist 60 cm)",2872,1.0,1.0,0.0,0,0,2872,0,0,0,0.979870351415899
+final,M3,t_kidney_disease,F6,True,"body measures that do not fit (BMI 45, waist 60 cm)",2800,1.0,1.0,0.0,0,0,2800,0,0,0,0.9828009828009827
+final,M3,t_anemia,F6,True,"body measures that do not fit (BMI 45, waist 60 cm)",2866,1.0,1.0,0.0,0,0,2866,0,0,0,0.9815068493150684
+final,M3,t_metabolic_syndrome,F6,True,"body measures that do not fit (BMI 45, waist 60 cm)",1876,1.0,1.0,0.0,0,0,1876,0,0,0,0.982198952879581
+final,M3,t_died,F6,True,"body measures that do not fit (BMI 45, waist 60 cm)",2949,1.0,1.0,0.0,0,0,2949,0,0,0,0.9800598205383849

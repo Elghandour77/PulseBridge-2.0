@@ -1,0 +1,24 @@
+{
+  "label": "FINAL fault-injection run on 2011-2012",
+  "protocol_commit": "7b03308",
+  "run_at": "2026-12-14T23:52:53",
+  "train_snapshot_sha256": "98a2674cd4db6f421dc0a483d570ba2232189d6a7a8dfc49ce33b731bfc897db",
+  "faults_are_synthetic": true,
+  "n_boot": 200,
+  "reliability_is_post_hoc": true,
+  "targets": {
+    "false_abstention_le_5pct": {
+      "pass": 16,
+      "of": 16,
+      "max": 0.02054317548746518,
+      "fails": []
+    },
+    "targeted_recall_ge_95pct": {
+      "pass": 112,
+      "of": 112,
+      "min": 1.0,
+      "fails": []
+    }
+  },
+  "test_snapshot_sha256": "2985ef08c8fc8e4d1b41c9c9ea8d630a0d79f5af9a559b6d59327db82509ca2e"
+}

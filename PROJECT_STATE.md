@@ -3,7 +3,7 @@
 **Last update:** 2026-12-14
 **Stage:** M1–M4 done. **Study A is scored, once.** H1 (CKD) is not confirmed: ΔAUC +0.011 [−0.001, +0.025]. H2: the 1.0 diabetes null replicated. Results: `10_ML_DL_AI_Models/Results/study_a/STUDY_A_RESULTS.md`.
 **Decision:** CONDITIONAL GO on a narrowed scope. See `RESEARCH_BLUEPRINT.md` §6.
-**Scope approved by the user on 2026-12-14** ("يلا نبدأ"). **Paper 2.0 on Study A is built** (IEEE Word + PDF, 9 pages): `12_Paper_Draft/`. **Next:** M5 (trust layer, S1), M6 (Egyptian nutrition) or M7 (app 2.0). The user chooses.
+**Scope approved by the user on 2026-12-14** ("يلا نبدأ"). **Paper 2.0 on Study A is built** (IEEE Word + PDF, 9 pages): `12_Paper_Draft/`. **Trust layer S1 (M5) is built and tested**: `11_Application_Backend/Clinical_Engine/trust_engine.py`, results in `10_ML_DL_AI_Models/Results/trust/TRUST_RESULTS.md`. **Next:** M6 (Egyptian nutrition) or M7 (app 2.0). The user chooses.
 
 ---
 
@@ -86,5 +86,6 @@ The original M1 plan:
 
 | 2026-12-14 | M4: Study A | `study_a.py` committed before the run (`0940aa3`); dry run on 2013–14 reproduced 1.0 AUCs (diabetes 0.788, MetS 0.872); one-shot 2011–12 run; `RESULTS_LOCK` written; 2 figures; results report | Numbers in the report checked against the CSV files | XGBoost cholesterol M2 − M1 passes Holm in its own family; reported as exploratory only |
 | 2026-12-14 | M8a: paper 2.0 | `12_Paper_Draft/source/` builds the IEEE manuscript from the locked results and both databases (no number typed by hand); 5 figures, 11 tables, 47 references (12 new ones checked on PubMed/Crossref, journal articles); Gold dictionary for `gold.person_rhythm` and `gold.vw_study_a` (`04_Gold/Gold_Dictionary/`) | PDF text checked: no unresolved placeholders, key numbers match `RESULTS_LOCK`; 0 AI-name hits | Built `.docx`/`.pdf` are kept out of git because the author block is read from the private students file |
+| 2026-12-14 | M5: trust layer (S1) | Protocol frozen first (`7b03308`), then engine + 16 pytest tests + evaluation (`1fe0ed9`); dry run on 2013-14, one final run on 2011-12 with synthetic faults injected into real records | False abstention 0.5 % (M1) / 1.9 % (M3), 16/16 cells <= 5 %; targeted faults caught 112/112 cells (100 %); the risk-coverage order by distance to threshold does not work (reported as a negative result) | Faults come from a fixed list; severity-3 rule sends 16.8 % to clinician review (mostly stage 2 BP), not yet reviewed by a clinician |
 
 (The earlier one-database plan was replaced by decision D8: one database per cycle, the same code for both.)
