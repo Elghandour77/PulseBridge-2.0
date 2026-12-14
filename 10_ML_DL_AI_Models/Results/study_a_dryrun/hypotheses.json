@@ -1,0 +1,36 @@
+{
+  "label": "DRY RUN (2013-2014 only)",
+  "protocol_commit": "b1c8397",
+  "run_at": "2026-12-14T18:30:09",
+  "train": "NHANES 2013-2014 (pb2_h)",
+  "test": "2013-2014 out-of-fold (dry run)",
+  "H1": {
+    "delta_auc": 0.012637685773538743,
+    "ci": [
+      0.000585987290296497,
+      0.025330797027997096
+    ],
+    "result": "SUPPORTED"
+  },
+  "H2": {
+    "M2-M1": {
+      "delta_auc": -0.002766850707375257,
+      "ci": [
+        -0.008476546517292323,
+        0.002538383583885725
+      ]
+    },
+    "M3-M1": {
+      "delta_auc": 0.0013590890484130869,
+      "ci": [
+        -0.008355358235440905,
+        0.011344904153321206
+      ]
+    },
+    "result": "1.0 NULL REPLICATED"
+  },
+  "snapshots_sha256": {
+    "study_a_2013_2014.csv": "98a2674cd4db6f421dc0a483d570ba2232189d6a7a8dfc49ce33b731bfc897db"
+  },
+  "script_sha256": "592a43c4f475dae32c8d6d839cbac5d27e3dfcf6199c3d43f4399c74d1e5c177"
+}

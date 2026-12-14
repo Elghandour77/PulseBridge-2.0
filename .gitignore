@@ -15,5 +15,4 @@
 .env
 *.secret
 __pycache__/
-RESULTS_LOCK
 15_Reproducibility_And_Documentation/Reproduction_Scripts/logs/
