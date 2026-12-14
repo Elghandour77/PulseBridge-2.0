@@ -1,9 +1,9 @@
 # PulseBridge 2.0: Project State
 
 **Last update:** 2026-12-14
-**Stage:** M1, M2 and M3 done. Both cycles are built with the identical 1.0 rules, and the rhythm features are in Gold. Study A analysis sets: 3,085 (2013–14) and 3,048 (2011–12).
+**Stage:** M1–M4 done. **Study A is scored, once.** H1 (CKD) is not confirmed: ΔAUC +0.011 [−0.001, +0.025]. H2: the 1.0 diabetes null replicated. Results: `10_ML_DL_AI_Models/Results/study_a/STUDY_A_RESULTS.md`.
 **Decision:** CONDITIONAL GO on a narrowed scope. See `RESEARCH_BLUEPRINT.md` §6.
-**Scope approved by the user on 2026-12-14** ("يلا نبدأ"). **Next:** M4, the one-shot Study A run.
+**Scope approved by the user on 2026-12-14** ("يلا نبدأ"). **Next:** M5 (trust layer, S1) or M8 (paper 2.0 on Study A). The user chooses.
 
 ---
 
@@ -84,6 +84,6 @@ The original M1 plan:
 
 | 2026-12-14 | M3: rhythm in Gold | `60_rhythm.sql`, `build_rhythm.py`, `gold.vw_study_a` per cycle; 6 pytest tests | 6/6 tests; output byte-identical to the pilot; R1–R7 pass in both cycles; 1.0 gate still 69/69 | none |
 
-**Next milestone: M4.** Write the Study A scoring script exactly as the protocol says (§5–§9), test it on 2013–14 only (cross-validation), then score 2011–12 **once** and write `RESULTS_LOCK`.
+| 2026-12-14 | M4: Study A | `study_a.py` committed before the run (`0940aa3`); dry run on 2013–14 reproduced 1.0 AUCs (diabetes 0.788, MetS 0.872); one-shot 2011–12 run; `RESULTS_LOCK` written; 2 figures; results report | Numbers in the report checked against the CSV files | XGBoost cholesterol M2 − M1 passes Holm in its own family; reported as exploratory only |
 
 (The earlier one-database plan was replaced by decision D8: one database per cycle, the same code for both.)

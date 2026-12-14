@@ -1,0 +1,37 @@
+{
+  "label": "FINAL one-shot test on 2011-2012",
+  "protocol_commit": "b1c8397",
+  "run_at": "2026-12-14T18:35:24",
+  "train": "NHANES 2013-2014 (pb2_h)",
+  "test": "NHANES 2011-2012 (pb2_g)",
+  "H1": {
+    "delta_auc": 0.0112210532736845,
+    "ci": [
+      -0.001333417430788697,
+      0.02496626790424254
+    ],
+    "result": "NOT CONFIRMED"
+  },
+  "H2": {
+    "M2-M1": {
+      "delta_auc": 0.0030724620261721736,
+      "ci": [
+        -0.0009608250082806135,
+        0.007303551655170234
+      ]
+    },
+    "M3-M1": {
+      "delta_auc": 0.004475978705609562,
+      "ci": [
+        -0.00381628767819821,
+        0.012895939337107106
+      ]
+    },
+    "result": "1.0 NULL REPLICATED"
+  },
+  "snapshots_sha256": {
+    "study_a_2013_2014.csv": "98a2674cd4db6f421dc0a483d570ba2232189d6a7a8dfc49ce33b731bfc897db",
+    "study_a_2011_2012.csv": "2985ef08c8fc8e4d1b41c9c9ea8d630a0d79f5af9a559b6d59327db82509ca2e"
+  },
+  "script_sha256": "592a43c4f475dae32c8d6d839cbac5d27e3dfcf6199c3d43f4399c74d1e5c177"
+}
