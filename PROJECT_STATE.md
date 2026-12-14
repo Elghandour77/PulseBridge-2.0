@@ -1,0 +1,70 @@
+# PulseBridge 2.0: Project State
+
+**Last update:** 2026-12-14
+**Stage:** Phase 0 (audit) and Phase 1 (research and feasibility) done. **No implementation code has been written.**
+**Decision:** CONDITIONAL GO on a narrowed scope. See `RESEARCH_BLUEPRINT.md` §6.
+**Waiting on:** the user's approval of the narrowed scope and of three CDC downloads (§5).
+
+---
+
+## 1. Preservation of PulseBridge 1.0
+
+| Item | State |
+|---|---|
+| Git tag `v1.0-frozen` on `warehouse` `main` | Created 2026-12-14. Local only, not pushed. |
+| Commits not pushed to `origin/main` | 8 |
+| Untracked in git | `9_paper.zip`, which by rule stays out of git |
+| Manuscript `.docx` SHA-256 (first 16 characters) | `c1c5507e24e235ce` |
+| Manuscript `.pdf` SHA-256 (first 16 characters) | `31f89b1f333b369f` |
+| App `app/PulseBridge.html` SHA-256 (first 16 characters) | `c27a1f05c559a252` |
+| `PulseBridge_Submission.zip` SHA-256 (first 16 characters) | `23bc2b547fd57604` |
+| Defense of 1.0 | **Not held yet.** 1.0 must not change before it is held. |
+
+PulseBridge 2.0 lives in this separate folder, `PULSEBRIDGE_2.0/`. Nothing in `warehouse/`, `SUBMISSION/` or `app/` was modified.
+
+## 2. Inventory: what really exists
+
+"Verified" means it was checked on 2026-12-14 by running a command against the real file or database. It does not mean "read in a report".
+
+| Component | Existing state | Verified? | Weakness | Recommended action |
+|---|---|---|---|---|
+| SQL Server warehouse | SQL Server 2022 Express (16.0.1000.6, RTM). Schemas: `bronze` 21 tables; `silver` 7 tables, 1 view; `gold` 10 tables, 9 views; `audit` 6 tables, 2 views; `meta` 4; `ml` 4 | Yes, by querying `sys.objects` | Express edition caps memory and database size. RTM build has had no cumulative update. | Keep it. Extend with a `cycle` key (2011–12 and 2013–14) instead of making a new database. |
+| Quality gates | `audit.quality_gate`: Silver 70 rows (2 batches × 35), Gold 16. All pass. | Yes | Gates are checked per load, but there is no test runner outside SQL. | Reuse the same 51 gates per cycle. Add a cycle-equality gate. |
+| Raw landing area `C:\PulseBridgeData\landing` | 49 files. Includes 22 NHANES 2011–12 (`_G`) files and the 2011–12 mortality file. `_manifest.csv` holds source and landing SHA-256 values. | Yes, listed | `DR1TOT_G` (diet), `ALB_CR_G` (urine albumin) and `KIQ_U_G` (kidney questions) are **missing** for 2011–12. | Download the 3 files, with permission. Record them in the manifest. |
+| Minute-level steps (PhysioNet) | `data/inbox/nhanes_steps_2011_2014/csv/nhanes_1440_scsslsteps.csv.xz`, 31 MB. Both cycles. | Yes | Not loaded into SQL. Used only by a scratch pilot. | Load to Bronze as a cycle-aware table. |
+| Python pipeline | About 5,600 lines: extract, reports, ML, paper analysis, delivery | Yes, line count | **No automated test suite** (no `tests/` directory, no `test_*.py`). | Add `pytest` checks for every new 2.0 module. |
+| ML results 1.0 | `ml_outputs/` holds metrics, models compared, SHAP, calibration and screening figures; `ml.importance` in SQL | Yes, file list | Fixed to 2013–14. No external sample. | Frozen. 2.0 tests them once on 2011–12 (Study A). |
+| App | `app/PulseBridge.html`, a single 180 KB file. Arabic and English (`lang`/`dir` switches), `localStorage`, print stylesheet, model coefficients embedded. | Partly: static inspection only | Loads Google Fonts from the internet, so it is not fully offline in its look. No device data, no lab import, no tests. Nutrition is basic. | Treat as the 1.0 prototype. The 2.0 app is new work (Phase 3+). |
+| `product/` | `build_dataset.py`, `train_models.py`, `fetch_steps.py`, `model/model.json`, `results/validation.*` | Yes, file list | Separate from `warehouse/`, so there are two pipelines. | Document it. Merge into `10_ML_DL_AI_Models` later. |
+| Paper 1.0 | `SUBMISSION/12_Paper_Latest`: 14 pages, IEEE style | Yes, earlier in this session | None blocking | Frozen. |
+| Fitbit (Zenodo 53894) | In the warehouse as `fitbit_daily_steps` and `fitbit_sleep` | Yes, the files exist | Separate people from NHANES, never linked | Keep as an engineering test set only. |
+| Rhythm pilot (12 features) | Scratch folder only. On 2013–14: CKD ΔAUC +0.014 [+0.001, +0.025]; diabetes +0.003, CI through 0 | Run once, earlier in this session | One look at 8 outcomes without correction, so it may be a false positive. | **Not a finding.** It only sets the pre-registered hypothesis for the 2011–12 test. |
+| Downloaded Kaggle zips (`archive (4)/(5)/(6)/(8)`) | Examined earlier in this session | Yes | (6) and (4) look synthetic. (8) has unknown provenance. (5) is a catalog, not data. | Rejected. See `DATASET_ADMISSION_REPORT.md`. |
+| Old copies `old_version/` (945 MB), `backups/` (249 MB) | Present | Sizes only | Large duplicates | Leave them. Do not copy into 2.0. |
+
+## 3. What 1.0 does not have (so it must not be claimed)
+
+- Any device API connection: HealthKit, WHOOP, Fitbit or Health Connect.
+- Personal baselines over time. NHANES gives about 7 days per person, once.
+- A lab report upload or OCR.
+- A food database, recipe database, meal optimizer or food scanner.
+- Any language-model feature.
+- A user study. Only an SUS pilot exists, kept outside git.
+
+## 4. Folder skeleton
+
+The 15 required folders and their subfolders were created empty, matching the structure in the prompt. They will be filled milestone by milestone. Raw data is **not** copied in. `01_Raw_Datasets/Data_Manifests` will point to `C:\PulseBridgeData` by path and SHA-256.
+
+## 5. Next milestone (M1), not started
+
+M1 starts only after the user approves. See `IMPLEMENTATION_ROADMAP` in `RESEARCH_BLUEPRINT.md` §8.
+
+1. Freeze the Study A pre-registration (`14_Research_Protocol_And_Ethics/Research_Protocol/`). Record its hash in git **before** any 2011–12 outcome is computed.
+2. Download 3 CDC files, after explicit permission: `DR1TOT_G`, `ALB_CR_G`, `KIQ_U_G`. Then hash them.
+3. Build the dataset registry and the manifests.
+
+## 6. Milestone log
+
+| Date | Milestone | Done | Tested | Open issues |
+|---|---|---|---|---|
+| 2026-12-14 | M0: audit and feasibility | Inventory; v1.0 tag; folder skeleton; literature check; dataset check; decision | DB queries, file lists, hashes | Waiting for the user's approval of scope and downloads |

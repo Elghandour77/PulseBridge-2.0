@@ -1,0 +1,18 @@
+# raw and derived data stay outside git (manifests and hashes are tracked instead)
+*.xz
+*.XPT
+*.xpt
+*.dat
+*.parquet
+02_Bronze/CSV/
+03_Silver/CSV/
+04_Gold/CSV/
+05_Flatten_Gold_Dataset/CSV/
+05_Flatten_Gold_Dataset/Final_Datasets/
+# private
+13_Requirements_Related_To_Paper/Students_Information/
+13_Requirements_Related_To_Paper/References_PDF/
+.env
+*.secret
+__pycache__/
+RESULTS_LOCK
