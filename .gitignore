@@ -16,3 +16,8 @@
 *.secret
 __pycache__/
 15_Reproducibility_And_Documentation/Reproduction_Scripts/logs/
+# paper build: npm packages, intermediate files, and the built manuscript (its author block is filled from the private students file)
+12_Paper_Draft/source/node_modules/
+12_Paper_Draft/source/build/
+12_Paper_Draft/IEEE_Word/*.docx
+12_Paper_Draft/PDF/*.pdf

@@ -7,3 +7,4 @@
 - M2: both NHANES cycles built into pb2_h and pb2_g by code generated from v1.0-frozen; pb2_h equals 1.0 (69 checks, 0 differences); 51/51 gates per cycle; 2011-12 codebook 104/104.
 - M3: rhythm features in Gold for both cycles (60_rhythm.sql, gates R1-R7 pass); 6 pytest tests pass; frozen output byte-identical to the pilot; Study A sets 3,085 (2013-14) and 3,048 (2011-12).
 - M4: Study A scored once on 2011-12 (script committed first, 0940aa3). H1 (CKD, M3-M1) +0.011 [-0.001, +0.025]: not confirmed. H2: 1.0 diabetes null replicated. No logistic contrast survives Holm. Upper 95% bound of any rhythm gain <= +0.033 AUC.
+- M8a: paper 2.0 on Study A (IEEE Word + PDF, 9 pages) built by 12_Paper_Draft/source/build_paper.py from the locked results; supplementary tables (xlsx) and figures (zip); Gold dictionary for gold.person_rhythm and gold.vw_study_a.

@@ -3,7 +3,7 @@
 **Last update:** 2026-12-14
 **Stage:** M1–M4 done. **Study A is scored, once.** H1 (CKD) is not confirmed: ΔAUC +0.011 [−0.001, +0.025]. H2: the 1.0 diabetes null replicated. Results: `10_ML_DL_AI_Models/Results/study_a/STUDY_A_RESULTS.md`.
 **Decision:** CONDITIONAL GO on a narrowed scope. See `RESEARCH_BLUEPRINT.md` §6.
-**Scope approved by the user on 2026-12-14** ("يلا نبدأ"). **Next:** M5 (trust layer, S1) or M8 (paper 2.0 on Study A). The user chooses.
+**Scope approved by the user on 2026-12-14** ("يلا نبدأ"). **Paper 2.0 on Study A is built** (IEEE Word + PDF, 9 pages): `12_Paper_Draft/`. **Next:** M5 (trust layer, S1), M6 (Egyptian nutrition) or M7 (app 2.0). The user chooses.
 
 ---
 
@@ -85,5 +85,6 @@ The original M1 plan:
 | 2026-12-14 | M3: rhythm in Gold | `60_rhythm.sql`, `build_rhythm.py`, `gold.vw_study_a` per cycle; 6 pytest tests | 6/6 tests; output byte-identical to the pilot; R1–R7 pass in both cycles; 1.0 gate still 69/69 | none |
 
 | 2026-12-14 | M4: Study A | `study_a.py` committed before the run (`0940aa3`); dry run on 2013–14 reproduced 1.0 AUCs (diabetes 0.788, MetS 0.872); one-shot 2011–12 run; `RESULTS_LOCK` written; 2 figures; results report | Numbers in the report checked against the CSV files | XGBoost cholesterol M2 − M1 passes Holm in its own family; reported as exploratory only |
+| 2026-12-14 | M8a: paper 2.0 | `12_Paper_Draft/source/` builds the IEEE manuscript from the locked results and both databases (no number typed by hand); 5 figures, 11 tables, 47 references (12 new ones checked on PubMed/Crossref, journal articles); Gold dictionary for `gold.person_rhythm` and `gold.vw_study_a` (`04_Gold/Gold_Dictionary/`) | PDF text checked: no unresolved placeholders, key numbers match `RESULTS_LOCK`; 0 AI-name hits | Built `.docx`/`.pdf` are kept out of git because the author block is read from the private students file |
 
 (The earlier one-database plan was replaced by decision D8: one database per cycle, the same code for both.)
