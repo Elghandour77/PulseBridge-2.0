@@ -1,9 +1,9 @@
 # PulseBridge 2.0: Project State
 
 **Last update:** 2026-12-14
-**Stage:** Phase 0 (audit) and Phase 1 (research and feasibility) done. **No implementation code has been written.**
+**Stage:** M1 (pre-registration and data registry) done, except the 3 downloads, which wait for the user's permission.
 **Decision:** CONDITIONAL GO on a narrowed scope. See `RESEARCH_BLUEPRINT.md` §6.
-**Waiting on:** the user's approval of the narrowed scope and of three CDC downloads (§5).
+**Scope approved by the user on 2026-12-14** ("يلا نبدأ"). **Waiting on:** permission for 3 CDC downloads (13.5 MB in total).
 
 ---
 
@@ -55,9 +55,18 @@ PulseBridge 2.0 lives in this separate folder, `PULSEBRIDGE_2.0/`. Nothing in `w
 
 The 15 required folders and their subfolders were created empty, matching the structure in the prompt. They will be filled milestone by milestone. Raw data is **not** copied in. `01_Raw_Datasets/Data_Manifests` will point to `C:\PulseBridgeData` by path and SHA-256.
 
-## 5. Next milestone (M1), not started
+## 5. M1 status
 
-M1 starts only after the user approves. See `IMPLEMENTATION_ROADMAP` in `RESEARCH_BLUEPRINT.md` §8.
+| Item | State |
+|---|---|
+| Pre-registration `STUDY_A_PREREGISTRATION.md` | Frozen in git commit `b1c8397`; SHA-256 `5671ebcf348d9571…` |
+| Feature code `rhythm_features_frozen.py` | Frozen in the same commit; SHA-256 `ea04458173bd055d…` |
+| 2011–12 outcomes looked at? | **No** |
+| Raw-file integrity | 48 of 48 landing files match the recorded SHA-256; minute-steps file hashed (`348d7be60203dbae…`) |
+| Dataset registry, source links, licences | `01_Raw_Datasets/` |
+| 3 CDC files | Sizes read from server headers; **not downloaded** |
+
+The original M1 plan:
 
 1. Freeze the Study A pre-registration (`14_Research_Protocol_And_Ethics/Research_Protocol/`). Record its hash in git **before** any 2011–12 outcome is computed.
 2. Download 3 CDC files, after explicit permission: `DR1TOT_G`, `ALB_CR_G`, `KIQ_U_G`. Then hash them.
@@ -67,4 +76,7 @@ M1 starts only after the user approves. See `IMPLEMENTATION_ROADMAP` in `RESEARC
 
 | Date | Milestone | Done | Tested | Open issues |
 |---|---|---|---|---|
-| 2026-12-14 | M0: audit and feasibility | Inventory; v1.0 tag; folder skeleton; literature check; dataset check; decision | DB queries, file lists, hashes | Waiting for the user's approval of scope and downloads |
+| 2026-12-14 | M0: audit and feasibility | Inventory; v1.0 tag; folder skeleton; literature check; dataset check; decision | DB queries, file lists, hashes | Approved |
+| 2026-12-14 | M1: protocol and registry | Pre-registration frozen; 2.0 git repo; registry; integrity check | SHA-256 of 48 raw files against the manifest: 48 OK | 3 downloads wait for permission |
+
+**Next milestone: M2.** Add the 2011–12 cycle to a separate 2.0 database (`pulsebridge2`) with a `cycle` key, reusing the 1.0 SQL and gates. The 2013–14 numbers must match 1.0 exactly. 1.0's database stays untouched.
