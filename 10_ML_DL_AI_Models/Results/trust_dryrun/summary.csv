@@ -1,0 +1,27 @@
+block,set,fault,synthetic,n,abstain_rate,caught_rate,silent_rate
+M1,clean,,False,22463,0.008502871388505542,,0.507234118327917
+M1,real_missing_input,,False,495,1.0,,0.0
+M1,F1a,waist entered in inches (waist / 2.54),True,22463,1.0,1.0,0.0
+M1,F1b,BMI from pounds (BMI x 2.2046),True,22463,1.0,1.0,0.0
+M1,F2a,impossible value (BMI = 0),True,22463,1.0,1.0,0.0
+M1,F2b,survey code typed as a value (waist = 9999),True,22463,1.0,1.0,0.0
+M1,F3a,body block missing,True,22463,1.0,1.0,0.0
+M1,F4a,age 15,True,22463,1.0,1.0,0.0
+M1,F4b,age 85,True,22463,1.0,1.0,0.0
+M1,F4c,age 95,True,22463,1.0,1.0,0.0
+M1,F6,"body measures that do not fit (BMI 45, waist 60 cm)",True,22463,1.0,1.0,0.0
+M3,clean,,False,22463,0.02252593153185238,,0.420068557182923
+M3,real_missing_input,,False,495,1.0,,0.0
+M3,F1a,waist entered in inches (waist / 2.54),True,22463,1.0,1.0,0.0
+M3,F1b,BMI from pounds (BMI x 2.2046),True,22463,0.9887815518853226,0.9887815518853226,0.00373948270489249
+M3,F2a,impossible value (BMI = 0),True,22463,1.0,1.0,0.0
+M3,F2b,survey code typed as a value (waist = 9999),True,22463,1.0,1.0,0.0
+M3,F3a,body block missing,True,22463,1.0,1.0,0.0
+M3,F3b,rhythm block missing,True,22463,1.0,1.0,0.0
+M3,F3c,too little wear (n_days = 2),True,22463,1.0,1.0,0.0
+M3,F4a,age 15,True,22463,1.0,1.0,0.0
+M3,F4b,age 85,True,22463,1.0,1.0,0.0
+M3,F4c,age 95,True,22463,1.0,1.0,0.0
+M3,F5a,"device reports 10x steps (peak30, peak1 x 10)",True,22463,1.0,1.0,0.0
+M3,F5b,broken rhythm export (IS = 1.5),True,22463,1.0,1.0,0.0
+M3,F6,"body measures that do not fit (BMI 45, waist 60 cm)",True,22463,1.0,1.0,0.0

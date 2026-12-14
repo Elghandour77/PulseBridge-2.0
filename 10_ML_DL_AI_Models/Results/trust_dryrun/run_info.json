@@ -1,0 +1,23 @@
+{
+  "label": "DRY RUN (2013-2014 only, 5 folds)",
+  "protocol_commit": "7b03308",
+  "run_at": "2026-12-14T23:51:16",
+  "train_snapshot_sha256": "98a2674cd4db6f421dc0a483d570ba2232189d6a7a8dfc49ce33b731bfc897db",
+  "faults_are_synthetic": true,
+  "n_boot": 200,
+  "reliability_is_post_hoc": true,
+  "targets": {
+    "false_abstention_le_5pct": {
+      "pass": 16,
+      "of": 16,
+      "max": 0.023145712782745922,
+      "fails": []
+    },
+    "targeted_recall_ge_95pct": {
+      "pass": 112,
+      "of": 112,
+      "min": 1.0,
+      "fails": []
+    }
+  }
+}
