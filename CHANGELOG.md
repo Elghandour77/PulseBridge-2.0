@@ -4,3 +4,4 @@
 - M0: audit of 1.0; tag `v1.0-frozen` in `warehouse` (local); 2.0 folder skeleton; feasibility decision (CONDITIONAL GO, narrowed).
 - M1: Study A pre-registration and frozen feature code committed (`b1c8397`) before any 2011–12 outcome was computed; dataset registry, source links, licence notes; raw-file integrity check (48/48 OK).
 - M1 closed: 3 CDC 2011-12 files downloaded with the user's permission (13.5 MB), hashed, and checked: every column used by 1.0 exists in all 16 needed 2011-12 files.
+- M2: both NHANES cycles built into pb2_h and pb2_g by code generated from v1.0-frozen; pb2_h equals 1.0 (69 checks, 0 differences); 51/51 gates per cycle; 2011-12 codebook 104/104.

@@ -2,3 +2,6 @@ file,url,downloaded_utc_date,bytes,sha256,rows,columns,stored_at,approved_by_use
 ALB_CR_G.XPT,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/ALB_CR_G.xpt,2026-12-14,377040,46c5733d0bdb1d4bbe841614a3e6ef6b9dab8501f455af4f841cc43a312e579d,7821,6,data/inbox/cdc,yes (2026-12-14)
 KIQ_U_G.XPT,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/KIQ_U_G.xpt,2026-12-14,714640,eb9b52d4071ee1d16c8c4a4ecd125e8a5e8fae72a889703ecd51160d8960dde9,5560,16,data/inbox/cdc,yes (2026-12-14)
 DR1TOT_G.XPT,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DR1TOT_G.xpt,2026-12-14,12424880,d5589de4cd987eef86dd13b3b2bc3db9186ab80a87c96a3968421ddef9235c57,9338,166,data/inbox/cdc,yes (2026-12-14)
+ALB_CR_G.htm,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/ALB_CR_G.htm,2026-12-14,13074,531f6b605674755d6b48d2fdff958fa793bbf6b55946ea30386ca325982b23a8,,,data/inbox/codebooks,yes (2026-12-14)
+KIQ_U_G.htm,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/KIQ_U_G.htm,2026-12-14,57912,76de24796de869604e9fcb40ea72bb6e8a6993cb82dd9f2a4bcdbb71f46808d2,,,data/inbox/codebooks,yes (2026-12-14)
+DR1TOT_G.htm,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DR1TOT_G.htm,2026-12-14,455083,91880aaaa3d765782d2d0d05a682e6c18b7b9dbbf207a04449ee1ed9a74e6ea3,,,data/inbox/codebooks,yes (2026-12-14)

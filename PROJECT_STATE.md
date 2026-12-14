@@ -1,9 +1,9 @@
 # PulseBridge 2.0: Project State
 
 **Last update:** 2026-12-14
-**Stage:** M1 (pre-registration and data registry) done, except the 3 downloads, which wait for the user's permission.
+**Stage:** M1 and M2 done. Both NHANES cycles are built with the identical 1.0 rules; the 2013–14 rebuild equals 1.0 exactly.
 **Decision:** CONDITIONAL GO on a narrowed scope. See `RESEARCH_BLUEPRINT.md` §6.
-**Scope approved by the user on 2026-12-14** ("يلا نبدأ"). **Waiting on:** permission for 3 CDC downloads (13.5 MB in total).
+**Scope approved by the user on 2026-12-14** ("يلا نبدأ"). **Next:** M3 (rhythm features in Gold, with tests).
 
 ---
 
@@ -79,4 +79,9 @@ The original M1 plan:
 | 2026-12-14 | M0: audit and feasibility | Inventory; v1.0 tag; folder skeleton; literature check; dataset check; decision | DB queries, file lists, hashes | Approved |
 | 2026-12-14 | M1: protocol and registry | Pre-registration frozen; 2.0 git repo; registry; integrity check | SHA-256 of 48 raw files against the manifest: 48 OK | 3 downloads wait for permission |
 
-**Next milestone: M2.** Add the 2011–12 cycle to a separate 2.0 database (`pulsebridge2`) with a `cycle` key, reusing the 1.0 SQL and gates. The 2013–14 numbers must match 1.0 exactly. 1.0's database stays untouched.
+| 2026-12-14 | M1 closed | 3 data files and 3 codebook pages downloaded with permission, hashed | All 1.0 columns present in the 16 needed 2011–12 files | none |
+| 2026-12-14 | M2: both cycles | `pb2_h` and `pb2_g` built by generated code (`make_cycle_code.py`, `build_cycle.py`) | `compare_with_v1.py`: 69 checks, 0 differences; 51/51 gates per cycle; 2011–12 codebook 104/104 | none |
+
+**Next milestone: M3.** Minute steps to a rhythm Gold table for both cycles (frozen formulas), with `pytest` checks. Then M4: score 2011–12 once.
+
+~~Old M2 note:~~ Add the 2011–12 cycle to a separate 2.0 database (`pulsebridge2`) with a `cycle` key, reusing the 1.0 SQL and gates. The 2013–14 numbers must match 1.0 exactly. 1.0's database stays untouched.
