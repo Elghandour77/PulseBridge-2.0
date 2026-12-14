@@ -5,3 +5,4 @@
 - M1: Study A pre-registration and frozen feature code committed (`b1c8397`) before any 2011–12 outcome was computed; dataset registry, source links, licence notes; raw-file integrity check (48/48 OK).
 - M1 closed: 3 CDC 2011-12 files downloaded with the user's permission (13.5 MB), hashed, and checked: every column used by 1.0 exists in all 16 needed 2011-12 files.
 - M2: both NHANES cycles built into pb2_h and pb2_g by code generated from v1.0-frozen; pb2_h equals 1.0 (69 checks, 0 differences); 51/51 gates per cycle; 2011-12 codebook 104/104.
+- M3: rhythm features in Gold for both cycles (60_rhythm.sql, gates R1-R7 pass); 6 pytest tests pass; frozen output byte-identical to the pilot; Study A sets 3,085 (2013-14) and 3,048 (2011-12).

@@ -1,9 +1,9 @@
 # PulseBridge 2.0: Project State
 
 **Last update:** 2026-12-14
-**Stage:** M1 and M2 done. Both NHANES cycles are built with the identical 1.0 rules; the 2013–14 rebuild equals 1.0 exactly.
+**Stage:** M1, M2 and M3 done. Both cycles are built with the identical 1.0 rules, and the rhythm features are in Gold. Study A analysis sets: 3,085 (2013–14) and 3,048 (2011–12).
 **Decision:** CONDITIONAL GO on a narrowed scope. See `RESEARCH_BLUEPRINT.md` §6.
-**Scope approved by the user on 2026-12-14** ("يلا نبدأ"). **Next:** M3 (rhythm features in Gold, with tests).
+**Scope approved by the user on 2026-12-14** ("يلا نبدأ"). **Next:** M4, the one-shot Study A run.
 
 ---
 
@@ -82,6 +82,8 @@ The original M1 plan:
 | 2026-12-14 | M1 closed | 3 data files and 3 codebook pages downloaded with permission, hashed | All 1.0 columns present in the 16 needed 2011–12 files | none |
 | 2026-12-14 | M2: both cycles | `pb2_h` and `pb2_g` built by generated code (`make_cycle_code.py`, `build_cycle.py`) | `compare_with_v1.py`: 69 checks, 0 differences; 51/51 gates per cycle; 2011–12 codebook 104/104 | none |
 
-**Next milestone: M3.** Minute steps to a rhythm Gold table for both cycles (frozen formulas), with `pytest` checks. Then M4: score 2011–12 once.
+| 2026-12-14 | M3: rhythm in Gold | `60_rhythm.sql`, `build_rhythm.py`, `gold.vw_study_a` per cycle; 6 pytest tests | 6/6 tests; output byte-identical to the pilot; R1–R7 pass in both cycles; 1.0 gate still 69/69 | none |
+
+**Next milestone: M4.** Write the Study A scoring script exactly as the protocol says (§5–§9), test it on 2013–14 only (cross-validation), then score 2011–12 **once** and write `RESULTS_LOCK`.
 
 (The earlier one-database plan was replaced by decision D8: one database per cycle, the same code for both.)
