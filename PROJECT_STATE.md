@@ -84,4 +84,4 @@ The original M1 plan:
 
 **Next milestone: M3.** Minute steps to a rhythm Gold table for both cycles (frozen formulas), with `pytest` checks. Then M4: score 2011–12 once.
 
-~~Old M2 note:~~ Add the 2011–12 cycle to a separate 2.0 database (`pulsebridge2`) with a `cycle` key, reusing the 1.0 SQL and gates. The 2013–14 numbers must match 1.0 exactly. 1.0's database stays untouched.
+(The earlier one-database plan was replaced by decision D8: one database per cycle, the same code for both.)
