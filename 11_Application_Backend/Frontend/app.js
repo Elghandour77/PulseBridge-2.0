@@ -267,13 +267,151 @@
       <div class="banner">${esc(t.honest)}</div>`;
   }
 
-  // ---------- food (M6 not built: say so, show nothing fake) ----------
-  function renderFood() {
-    const f = L.food;
-    $("#panel-food").innerHTML = `
+  // ---------- food: the S2 Egyptian meal planner ----------
+  const food = { steps: "", allergies: new Set(), vegetarian: false, pref: {}, day: 0 };
+  let dishes = null, foodReport = null, plan = null, planWhy = null;
+  const ALLERGY_KEYS = ["gluten", "milk", "egg", "fish", "sesame", "tree_nut", "g6pd"];
+  const dishName = id => { const d = dishes && dishes.find(x => x.dish_id === id); return d ? (lang === "ar" ? d.name_ar : d.name_en) : id; };
+  const half = v => { const w = Math.floor(v); return (w ? nf(w) : "") + (v - w > 0 ? "½" : ""); };
+
+  async function renderFood() {
+    const f = L.food, c = L.check, P = $("#panel-food");
+    if (!dishes) {
+      P.innerHTML = `<p class="loading">${esc(L.common.loading)}</p>`;
+      try { dishes = (await api("/api/food/dishes")).dishes; foodReport = await api("/api/food/report"); }
+      catch (e) { P.innerHTML = `<div class="banner">${esc(e.message)}</div>`; return; }
+    }
+    if (tab !== "food") return;
+    const R = foodReport;
+    P.innerHTML = `
       <div><h1>${esc(f.title)}</h1><p class="lede">${esc(f.lede)}</p></div>
-      <div class="card"><span class="pill s-INSUFFICIENT_DATA">${svg("INSUFFICIENT_DATA")}${esc(f.status)}</span><p class="body2">${esc(f.statusBody)}</p></div>
-      <div class="card"><h3>${esc(f.plan)}</h3><ul class="reasons" style="color:var(--label)">${[f.p1, f.p2, f.p3, f.p4].map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>`;
+      ${R && R.ready ? `<div class="card hero"><div class="eyebrow">${esc(f.testTitle)}</div>
+        <div class="stats">
+          <div class="stat"><span class="n">${nf(R.violations_total)}</span><span class="t">${esc(f.statViol).replace("{d}", nf(R.plan_days_checked))}</span></div>
+          <div class="stat"><span class="n">${nf(R.plans_returned)}/${nf(R.profiles)}</span><span class="t">${esc(f.statPlans)}</span></div>
+          <div class="stat"><span class="n">${nf(R.infeasible + R.no_solution_in_time)}</span><span class="t">${esc(f.statNone)}</span></div>
+        </div><p class="small muted">${esc(f.testFoot)}</p></div>` : ""}
+      <div>
+        <p class="sectionLabel">${esc(f.you)}</p>
+        <div class="group">
+          ${numRow("f_age", c.age, c.years, f.ageHint, form.age)}
+          <div class="row"><span>${esc(c.sex)}</span><span class="seg" role="group" aria-label="${esc(c.sex)}">
+            <button type="button" data-fsex="female" aria-pressed="${form.sex === "female"}">${esc(c.female)}</button>
+            <button type="button" data-fsex="male" aria-pressed="${form.sex === "male"}">${esc(c.male)}</button></span></div>
+          ${numRow("f_weight_kg", c.weight, c.kg, "", form.weight_kg)}
+          ${numRow("f_height_cm", c.height, c.cm, "", form.height_cm)}
+          ${numRow("f_steps", f.steps, f.stepsUnit, f.stepsHint, food.steps)}
+        </div>
+      </div>
+      <div class="group" style="padding:12px 16px;display:grid;gap:10px">
+        <span style="font-weight:600">${esc(f.allergies)}</span>
+        <div class="chips" role="group" aria-label="${esc(f.allergies)}">${ALLERGY_KEYS.map(k =>
+          `<button type="button" class="chip" data-allergy="${k}" aria-pressed="${food.allergies.has(k)}">${esc(f.A[k])}</button>`).join("")}</div>
+        <p class="foot" style="padding:0;margin:0">${esc(f.allergyFoot)}</p>
+        <div class="row" style="padding-inline:0"><label for="f_veg">${esc(f.veg)}</label>
+          <input type="checkbox" id="f_veg" class="switch" ${food.vegetarian ? "checked" : ""} aria-label="${esc(f.veg)}"></div>
+      </div>
+      <details class="group" ${Object.values(food.pref).some(Boolean) ? "open" : ""}>
+        <summary><span>${esc(f.taste)}</span><span class="chev">${svg("chev")}</span></summary>
+        <p class="foot" style="margin:0 0 6px">${esc(f.tasteHint)}</p>
+        ${dishes.map(d => `<div class="row"><span>${esc(lang === "ar" ? d.name_ar : d.name_en)}</span><span class="seg" role="group" aria-label="${esc(lang === "ar" ? d.name_ar : d.name_en)}">
+          ${["like", "", "dislike"].map(v => `<button type="button" data-pref="${d.dish_id}" data-v="${v}" aria-pressed="${(food.pref[d.dish_id] || "") === v}">${esc(v === "like" ? f.like : v === "dislike" ? f.dislike : f.neutral)}</button>`).join("")}
+        </span></div>`).join("")}
+      </details>
+      <button class="primary" id="fgo" type="button">${esc(f.go)}</button>
+      <p class="foot">${esc(f.privacy)}</p>
+      <div id="fout" aria-live="polite"></div>`;
+    const map = { f_age: "age", f_weight_kg: "weight_kg", f_height_cm: "height_cm" };
+    P.querySelectorAll("input[type=number]").forEach(inp => inp.addEventListener("input", () => { if (inp.id === "f_steps") food.steps = inp.value; else form[map[inp.id]] = inp.value; }));
+    P.querySelectorAll("[data-fsex]").forEach(b => b.onclick = () => { form.sex = b.dataset.fsex; P.querySelectorAll("[data-fsex]").forEach(x => x.setAttribute("aria-pressed", x === b)); });
+    P.querySelectorAll("[data-allergy]").forEach(b => b.onclick = () => {
+      const k = b.dataset.allergy; food.allergies.has(k) ? food.allergies.delete(k) : food.allergies.add(k); b.setAttribute("aria-pressed", food.allergies.has(k)); });
+    $("#f_veg").onchange = e => { food.vegetarian = e.target.checked; };
+    P.querySelectorAll("[data-pref]").forEach(b => b.onclick = () => {
+      food.pref[b.dataset.pref] = b.dataset.v; P.querySelectorAll(`[data-pref="${b.dataset.pref}"]`).forEach(x => x.setAttribute("aria-pressed", x === b)); });
+    $("#fgo").onclick = runFood;
+    if (plan) renderPlan();
+  }
+
+  const foodBody = () => ({ age: num(form.age), sex: form.sex, weight_kg: num(form.weight_kg), height_cm: num(form.height_cm), steps: num(food.steps),
+    allergies: [...food.allergies], vegetarian: food.vegetarian,
+    likes: Object.keys(food.pref).filter(k => food.pref[k] === "like"), dislikes: Object.keys(food.pref).filter(k => food.pref[k] === "dislike") });
+
+  async function runFood() {
+    const f = L.food, btn = $("#fgo"), out = $("#fout");
+    const body = foodBody();
+    if ([body.age, body.weight_kg, body.height_cm, body.steps].some(v => v == null)) { out.innerHTML = `<div class="banner">${esc(f.needAll)}</div>`; return; }
+    if (body.age < 20 || body.age > 79) { out.innerHTML = `<div class="banner">${esc(f.ageOnly)}</div>`; return; }
+    btn.disabled = true; btn.textContent = f.going; out.innerHTML = `<p class="loading">${esc(f.goingLong)}</p>`;
+    try { plan = await api("/api/food/plan", body); planWhy = null; food.day = 0; renderPlan(); }
+    catch (e) { out.innerHTML = `<div class="banner">${esc(L.check.err + e.message)}</div>`; }
+    btn.disabled = false; btn.textContent = f.go;
+  }
+
+  function meter(label, value, shown, max, limitAt, limitTxt, ok, band) {
+    const pos = v => `${Math.max(0, Math.min(100, 100 * v / max)).toFixed(2)}%`;
+    return `<div class="meter" data-tip="${esc(`<b>${esc(label)}</b><br>${shown}<br>${esc(limitTxt)}`)}">
+      <div class="mline"><span>${esc(label)}</span><span class="mval">${shown} <span class="${ok ? "ok" : "bad"}">${ok ? svg("SUPPORTED", 2.6) : svg("REQUIRES_CLINICIAN_REVIEW", 2.6)}</span></span></div>
+      <div class="mtrack" role="img" aria-label="${esc(`${label}: ${shown}. ${limitTxt}`)}">
+        ${band ? `<span class="mband" style="inset-inline-start:${pos(band[0])};width:calc(${pos(band[1])} - ${pos(band[0])})"></span>` : ""}
+        <span class="mfill" style="width:${pos(value)}"></span>
+        ${limitAt != null ? `<span class="mlimit" style="inset-inline-start:${pos(limitAt)}"></span>` : ""}</div>
+      <div class="small muted">${esc(limitTxt)}</div></div>`;
+  }
+
+  function dishCard(m) {
+    const f = L.food, d = dishes.find(x => x.dish_id === m.dish_id);
+    const used = d.lines.filter(l => !l.omitted), left = d.lines.filter(l => l.omitted);
+    return `<details class="dish"><summary><span class="dname">${esc(dishName(m.dish_id))}</span>
+        <span class="muted small">${esc((m.servings > 1 ? f.servPl : f.serv).replace("{n}", half(m.servings)))} · ${nf(d.kcal * m.servings)} ${esc(f.kcal)}</span></summary>
+      <div class="dbody">
+        ${d.label ? `<p class="small muted" style="margin:0">${esc(d.label)}</p>` : ""}
+        <table class="data"><thead><tr><th>${esc(f.ing)}</th><th class="n">${esc(f.gramsAll).replace("{n}", nf(d.servings))}</th></tr></thead><tbody>
+          ${used.map(l => `<tr><td><bdi>${esc(l.src_text || l.description)}</bdi><div class="small muted"><bdi>${esc(l.description)}</bdi>${l.rule ? ` · <bdi>${esc(l.rule)}</bdi>` : ""}</div></td><td class="n">${nf(l.grams, l.grams < 10 ? 1 : 0)}</td></tr>`).join("")}
+          ${left.length ? `<tr><td colspan="2" class="small muted" style="font-weight:600">${esc(f.leftOut)}</td></tr>` : ""}
+          ${left.map(l => `<tr class="left"><td><bdi>${esc(l.src_text)}</bdi> <span class="small"><bdi>${esc(l.rule)}</bdi></span></td><td class="n">—</td></tr>`).join("")}
+        </tbody></table>
+        <p class="small" style="margin:0">${d.source_url ? `${esc(f.source)}: <a href="${esc(d.source_url)}" target="_blank" rel="noopener noreferrer">The Mediterranean Dish</a> · ` : ""}${esc(f.usda)}</p>
+      </div></details>`;
+  }
+
+  function renderPlan() {
+    const f = L.food, out = $("#fout"); if (!out || !plan) return;
+    const T = plan.target, lim = plan.limits;
+    const how = f.how.replace("{bmr}", nf(T.bmr)).replace("{f}", nf(T.factor, 3)).replace("{act}", f.act[T.activity_level] || T.activity_level)
+      .replace("{chg}", T.plan === "lose_weight" ? f.lose : f.keep);   // rule ids stay Latin inside the sentence
+    const head = `<div class="card hero"><div class="eyebrow">${esc(f.target)}</div>
+      <p class="big">${nf(T.target)} <span style="font-size:17px;font-weight:600">${esc(f.kday)}</span></p>
+      <p class="body2">${esc(how)}</p></div>`;
+    if (plan.status !== "ok") {
+      out.innerHTML = `<div style="display:grid;gap:16px">${head}
+        <div class="card"><span class="pill s-REQUIRES_CLINICIAN_REVIEW">${svg("REQUIRES_CLINICIAN_REVIEW")}${esc(plan.status === "infeasible" ? f.none : f.noTime)}</span>
+          <p class="body2">${esc(plan.status === "infeasible" ? f.noneBody : f.noTimeBody)}</p>
+          ${planWhy ? `<ul class="reasons">${planWhy.map(h => `<li>${esc(f.H[h] || h)}</li>`).join("") || `<li>${esc(f.whyNone)}</li>`}</ul>`
+            : `<button class="ghost" id="fwhy" type="button">${esc(f.why)}</button>`}</div></div>`;
+      const w = $("#fwhy"); if (w) w.onclick = async () => { w.disabled = true; w.textContent = f.whyGoing; planWhy = (await api("/api/food/why", foodBody())).binding; renderPlan(); };
+      return;
+    }
+    const tot = plan.day_totals[food.day], day = plan.plan[food.day];
+    const v = plan.check.violations;
+    out.innerHTML = `<div style="display:grid;gap:16px">${head}
+      <div class="card"><span class="pill s-${v.length ? "REQUIRES_CLINICIAN_REVIEW" : "SUPPORTED"}">${svg(v.length ? "REQUIRES_CLINICIAN_REVIEW" : "SUPPORTED")}${esc(v.length ? f.bad : f.checked)}</span>
+        <p class="body2">${esc(f.checkedBody)}</p>${plan.stage === 1 ? `<p class="small muted" style="margin:0">${esc(f.stage1)}</p>` : ""}</div>
+      <div class="seg days" role="group" aria-label="${esc(f.week)}">${plan.plan.map((_, i) =>
+        `<button type="button" data-day="${i}" aria-pressed="${i === food.day}" aria-label="${esc(f.day)} ${nf(i + 1)}">${nf(i + 1)}</button>`).join("")}</div>
+      <div class="card"><h3>${esc(f.day)} ${nf(food.day + 1)}</h3>
+        ${["breakfast", "lunch", "dinner"].map(s => `<div class="meal"><div class="eyebrow">${esc(f.meals[s])}</div>${day.meals[s].map(dishCard).join("")}</div>`).join("")}
+      </div>
+      <div class="card"><h3>${esc(f.limitsTitle)} · ${esc(f.day)} ${nf(food.day + 1)}</h3>
+        ${meter(f.m_kcal, tot.kcal, `${nf(tot.kcal)} ${esc(f.kcal)}`, T.target * 1.3, null, f.kcalBand.replace("{lo}", nf(0.9 * T.target)).replace("{hi}", nf(1.1 * T.target)), Math.abs(tot.kcal - T.target) <= 0.1 * T.target, [0.9 * T.target, 1.1 * T.target])}
+        ${meter(f.m_na, tot.sodium_mg, `${nf(tot.sodium_mg)} ${esc(f.mg)}`, lim.sodium_mg_below * 1.3, lim.sodium_mg_below, f.naLim.replace("{n}", nf(lim.sodium_mg_below)), tot.sodium_mg < lim.sodium_mg_below)}
+        ${meter(f.m_sf, tot.satfat_pct, lang === "ar" ? `${nf(tot.satfat_pct, 1)}٪` : `${nf(tot.satfat_pct, 1)} %`, lim.satfat_pct_below * 1.5, lim.satfat_pct_below, f.sfLim.replace("{n}", nf(lim.satfat_pct_below)), tot.satfat_pct < lim.satfat_pct_below)}
+        ${meter(f.m_fib, tot.fiber_per_1000, `${nf(tot.fiber_per_1000, 1)} ${esc(f.g)}`, Math.max(30, tot.fiber_per_1000 * 1.1), lim.fiber_g_per_1000kcal_min, f.fibLim.replace("{n}", nf(lim.fiber_g_per_1000kcal_min)), tot.fiber_per_1000 >= lim.fiber_g_per_1000kcal_min)}
+        <details class="prov"><summary>${esc(f.weekTable)}</summary><table class="data"><thead><tr><th>${esc(f.day)}</th><th class="n">${esc(f.kcal)}</th><th class="n">${esc(f.m_na)}</th><th class="n">${esc(f.m_sf)}</th><th class="n">${esc(f.m_fib)}</th></tr></thead><tbody>
+          ${plan.day_totals.map((t, i) => `<tr><td>${nf(i + 1)}</td><td class="n">${nf(t.kcal)}</td><td class="n">${nf(t.sodium_mg)}</td><td class="n">${nf(t.satfat_pct, 1)}</td><td class="n">${nf(t.fiber_per_1000, 1)}</td></tr>`).join("")}</tbody></table></details>
+      </div>
+      <div class="banner">${esc(f.honest)}</div></div>`;
+    out.querySelectorAll("[data-day]").forEach(b => b.onclick = () => { food.day = +b.dataset.day; renderPlan(); });
   }
 
   // ---------- start ----------

@@ -1,4 +1,4 @@
-"""PulseBridge App 2.0 backend: the S1 trust layer behind a small local API, plus the locked study results.
+"""PulseBridge App 2.0 backend: the S1 trust layer and the S2 meal planner behind a small local API, plus the locked results.
 
     python -m uvicorn app:app --app-dir 11_Application_Backend/Backend --host 127.0.0.1 --port 8020
 
@@ -21,7 +21,9 @@ from pydantic import BaseModel, Field
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE.parent / "Clinical_Engine"))
+sys.path.insert(0, str(HERE.parent / "Nutrition_Engine"))
 import trust_engine as te  # noqa: E402
+import meal_planner as mp  # noqa: E402
 
 SNAP = ROOT / "05_Flatten_Gold_Dataset" / "Final_Datasets" / "study_a_2013_2014.csv"
 RES = ROOT / "10_ML_DL_AI_Models" / "Results"
@@ -161,6 +163,84 @@ def trust_report():
     rel = pd.read_csv(RES / "trust" / "reliability_by_state.csv")
     return {"lock": {k: lock[k] for k in ("label", "protocol_commit", "run_at", "targets", "faults_are_synthetic")},
             "summary": json.loads(s.to_json(orient="records")), "reliability": json.loads(rel.to_json(orient="records"))}
+
+
+# ---------- S2 Egyptian meal planner ----------
+FOOD = {"tables": None, "facts": None}
+FOOD_LOCK = threading.Lock()            # separate from LOCK, so food never waits for the model warm-up
+
+
+def food_tables():
+    with FOOD_LOCK:
+        if FOOD["tables"] is None:
+            FOOD["tables"] = mp.load_tables()
+            FOOD["facts"] = mp.dish_facts(FOOD["tables"])
+    return FOOD["tables"], FOOD["facts"]
+
+
+class FoodRequest(BaseModel):
+    age: int = Field(..., ge=20, le=79)              # the planner was tested on adults aged 20-79 only
+    sex: Literal["male", "female"]
+    weight_kg: float = Field(..., ge=25, le=300)
+    height_cm: float = Field(..., ge=120, le=230)
+    steps: float = Field(..., ge=0, le=60000)
+    allergies: list[Literal["gluten", "milk", "egg", "fish", "sesame", "tree_nut", "g6pd"]] = Field(default_factory=list)
+    vegetarian: bool = False
+    likes: list[str] = Field(default_factory=list)
+    dislikes: list[str] = Field(default_factory=list)
+
+
+def _profile(r: FoodRequest) -> mp.Profile:
+    t, _ = food_tables()
+    unknown = (set(r.likes) | set(r.dislikes)) - set(t.dishes.index)
+    if unknown:
+        raise HTTPException(422, f"unknown dishes: {sorted(unknown)}")
+    return mp.Profile(r.age, r.sex == "male", r.height_cm, r.weight_kg, r.steps, frozenset(r.allergies), r.vegetarian,
+                      frozenset(r.likes), frozenset(r.dislikes) - set(r.likes))
+
+
+@app.get("/api/food/dishes")
+def food_dishes():
+    t, _ = food_tables()
+    d = t.dishes.reset_index()
+    lines = t.lines.copy()
+    lines["omitted"] = lines.fdc_id.isna()
+    out = []
+    for r in json.loads(d.to_json(orient="records")):
+        L = lines[lines.dish_id == r["dish_id"]]
+        r["lines"] = json.loads(L[["src_text", "description", "grams", "rule", "omitted"]].to_json(orient="records"))
+        out.append(r)
+    return {"dishes": out, "limits": t.limits, "sr_legacy": "USDA FoodData Central, SR Legacy (April 2018), CC0",
+            "recipe_site": "The Mediterranean Dish (Suzy Karadsheh)"}
+
+
+@app.post("/api/food/plan")
+def food_plan(r: FoodRequest):
+    import time
+    t, facts = food_tables()
+    p = _profile(r)
+    s = time.perf_counter()
+    res = mp.plan(p, t)
+    sec = time.perf_counter() - s
+    viol = mp.check_plan(res, p, t, facts)
+    return {"status": res["status"], "stage": res.get("stage"), "seconds": round(sec, 2), "target": res["target"],
+            "limits": t.limits, "excluded_tags": res["excluded_tags"], "items_allowed": res["items_allowed"],
+            "plan": res["plan"], "day_totals": mp.day_totals(res, t), "check": {"violations": viol, "checker": "independent recomputation"},
+            "solver": res["solver"]}
+
+
+@app.post("/api/food/why")
+def food_why(r: FoodRequest):
+    t, _ = food_tables()
+    return {"binding": mp.diagnose(_profile(r), t)}
+
+
+@app.get("/api/food/report")
+def food_report():
+    f = RES / "nutrition" / "RESULTS_LOCK"
+    if not f.exists():
+        return {"ready": False}
+    return {"ready": True, **json.loads(f.read_text())}
 
 
 @app.get("/")

@@ -1,0 +1,344 @@
+{
+ "profile": 0,
+ "target": {
+  "bmr": 1673.5,
+  "activity_level": "active",
+  "factor": 1.725,
+  "need": 2886.7875000000004,
+  "bmi": 33.102982406848355,
+  "plan": "lose_weight",
+  "change": -500.0,
+  "target": 2386.7875000000004
+ },
+ "plan": [
+  {
+   "day": 1,
+   "meals": {
+    "breakfast": [
+     {
+      "dish_id": "foul",
+      "servings": 2.0
+     },
+     {
+      "dish_id": "yogurt",
+      "servings": 1.5
+     },
+     {
+      "dish_id": "apple",
+      "servings": 2.0
+     }
+    ],
+    "lunch": [
+     {
+      "dish_id": "rice_vermicelli",
+      "servings": 2.0
+     },
+     {
+      "dish_id": "yogurt",
+      "servings": 0.5
+     },
+     {
+      "dish_id": "roast_chicken",
+      "servings": 2.0
+     }
+    ],
+    "dinner": [
+     {
+      "dish_id": "yogurt",
+      "servings": 2.0
+     },
+     {
+      "dish_id": "boiled_eggs",
+      "servings": 2.0
+     },
+     {
+      "dish_id": "apple",
+      "servings": 2.0
+     }
+    ]
+   }
+  },
+  {
+   "day": 2,
+   "meals": {
+    "breakfast": [
+     {
+      "dish_id": "bissara",
+      "servings": 2.0
+     },
+     {
+      "dish_id": "apple",
+      "servings": 2.0
+     },
+     {
+      "dish_id": "green_salad",
+      "servings": 2.0
+     }
+    ],
+    "lunch": [
+     {
+      "dish_id": "bread_baladi",
+      "servings": 2.0
+     },
+     {
+      "dish_id": "yogurt",
+      "servings": 2.0
+     },
+     {
+      "dish_id": "roast_chicken",
+      "servings": 2.0
+     }
+    ],
+    "dinner": [
+     {
+      "dish_id": "hawawshi",
+      "servings": 2.0
+     },
+     {
+      "dish_id": "yogurt",
+      "servings": 2.0
+     },
+     {
+      "dish_id": "orange",
+      "servings": 2.0
+     }
+    ]
+   }
+  },
+  {
+   "day": 3,
+   "meals": {
+    "breakfast": [
+     {
+      "dish_id": "yogurt",
+      "servings": 2.0
+     },
+     {
+      "dish_id": "taameya",
+      "servings": 1.5
+     },
+     {
+      "dish_id": "apple",
+      "servings": 2.0
+     }
+    ],
+    "lunch": [
+     {
+      "dish_id": "potato_casserole",
+      "servings": 2.0
+     },
+     {
+      "dish_id": "rice_vermicelli",
+      "servings": 2.0
+     },
+     {
+      "dish_id": "yogurt",
+      "servings": 0.5
+     }
+    ],
+    "dinner": [
+     {
+      "dish_id": "yogurt",
+      "servings": 0.5
+     },
+     {
+      "dish_id": "boiled_eggs",
+      "servings": 0.5
+     },
+     {
+      "dish_id": "apple",
+      "servings": 2.0
+     }
+    ]
+   }
+  },
+  {
+   "day": 4,
+   "meals": {
+    "breakfast": [
+     {
+      "dish_id": "yogurt",
+      "servings": 0.5
+     },
+     {
+      "dish_id": "boiled_eggs",
+      "servings": 2.0
+     },
+     {
+      "dish_id": "orange",
+      "servings": 2.0
+     }
+    ],
+    "lunch": [
+     {
+      "dish_id": "koshari",
+      "servings": 1.0
+     },
+     {
+      "dish_id": "yogurt",
+      "servings": 2.0
+     },
+     {
+      "dish_id": "green_salad",
+      "servings": 0.5
+     }
+    ],
+    "dinner": [
+     {
+      "dish_id": "beid_mezalil",
+      "servings": 0.5
+     },
+     {
+      "dish_id": "bread_baladi",
+      "servings": 1.0
+     },
+     {
+      "dish_id": "apple",
+      "servings": 2.0
+     }
+    ]
+   }
+  },
+  {
+   "day": 5,
+   "meals": {
+    "breakfast": [
+     {
+      "dish_id": "yogurt",
+      "servings": 2.0
+     },
+     {
+      "dish_id": "boiled_eggs",
+      "servings": 2.0
+     },
+     {
+      "dish_id": "apple",
+      "servings": 2.0
+     }
+    ],
+    "lunch": [
+     {
+      "dish_id": "lentil_soup",
+      "servings": 1.0
+     },
+     {
+      "dish_id": "roast_chicken",
+      "servings": 2.0
+     },
+     {
+      "dish_id": "green_salad",
+      "servings": 2.0
+     }
+    ],
+    "dinner": [
+     {
+      "dish_id": "bread_baladi",
+      "servings": 2.0
+     },
+     {
+      "dish_id": "taameya",
+      "servings": 2.0
+     },
+     {
+      "dish_id": "apple",
+      "servings": 2.0
+     }
+    ]
+   }
+  },
+  {
+   "day": 6,
+   "meals": {
+    "breakfast": [
+     {
+      "dish_id": "beid_mezalil",
+      "servings": 0.5
+     },
+     {
+      "dish_id": "yogurt",
+      "servings": 2.0
+     },
+     {
+      "dish_id": "orange",
+      "servings": 2.0
+     }
+    ],
+    "lunch": [
+     {
+      "dish_id": "koshari",
+      "servings": 1.0
+     },
+     {
+      "dish_id": "yogurt",
+      "servings": 0.5
+     },
+     {
+      "dish_id": "green_salad",
+      "servings": 0.5
+     }
+    ],
+    "dinner": [
+     {
+      "dish_id": "yogurt",
+      "servings": 2.0
+     },
+     {
+      "dish_id": "taameya",
+      "servings": 1.5
+     },
+     {
+      "dish_id": "orange",
+      "servings": 2.0
+     }
+    ]
+   }
+  },
+  {
+   "day": 7,
+   "meals": {
+    "breakfast": [
+     {
+      "dish_id": "yogurt",
+      "servings": 2.0
+     },
+     {
+      "dish_id": "taameya",
+      "servings": 2.0
+     },
+     {
+      "dish_id": "apple",
+      "servings": 2.0
+     }
+    ],
+    "lunch": [
+     {
+      "dish_id": "potato_casserole",
+      "servings": 1.0
+     },
+     {
+      "dish_id": "lentil_soup",
+      "servings": 1.0
+     },
+     {
+      "dish_id": "green_salad",
+      "servings": 1.5
+     }
+    ],
+    "dinner": [
+     {
+      "dish_id": "bissara",
+      "servings": 1.0
+     },
+     {
+      "dish_id": "hawawshi",
+      "servings": 1.5
+     },
+     {
+      "dish_id": "apple",
+      "servings": 2.0
+     }
+    ]
+   }
+  }
+ ]
+}

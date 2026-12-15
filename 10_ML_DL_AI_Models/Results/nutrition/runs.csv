@@ -1,0 +1,301 @@
+profile,status,stage,violations,violation_text,seconds,solver_message,target_kcal,activity,plan,excluded,items_allowed,binding,liked_uses,disliked_uses
+0,ok,2,0,,10.349,Time limit reached. (HiGHS Status 13: Time limit reached),2386.8,active,lose_weight,,24,,29.0,0.0
+1,ok,2,0,,4.068,Optimization terminated successfully. (HiGHS Status 7: Optimal),1617.4,sedentary,lose_weight,,24,,28.0,0.0
+2,ok,2,0,,3.816,Optimization terminated successfully. (HiGHS Status 7: Optimal),2420.8,active,keep_weight,,24,,14.0,0.0
+3,ok,2,0,,1.25,Optimization terminated successfully. (HiGHS Status 7: Optimal),2068.3,low_active,lose_weight,,24,,0.0,0.0
+4,infeasible,1,0,,0.013,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2885.5,active,keep_weight,egg;fish;gluten;meat;unknown,10,,,
+5,infeasible,1,0,,0.053,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),3229.3,somewhat_active,lose_weight,milk;sesame;unknown,17,H1;H2;H6,,
+6,ok,2,0,,10.573,Time limit reached. (HiGHS Status 13: Time limit reached),2590.9,somewhat_active,lose_weight,,24,,2.0,0.0
+7,infeasible,1,0,,44.111,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),1268.8,low_active,lose_weight,egg;gluten;unknown,14,H1;H3;H6;PATTERN,,
+8,ok,2,0,,2.574,Optimization terminated successfully. (HiGHS Status 7: Optimal),1299.0,sedentary,keep_weight,fish;tree_nut;unknown,19,,0.0,0.0
+9,ok,2,0,,10.377,Time limit reached. (HiGHS Status 13: Time limit reached),2396.2,somewhat_active,lose_weight,,24,,6.0,0.0
+10,ok,2,0,,10.759,Time limit reached. (HiGHS Status 13: Time limit reached),2444.3,somewhat_active,keep_weight,milk;unknown,17,,0.0,0.0
+11,ok,2,0,,10.711,Time limit reached. (HiGHS Status 13: Time limit reached),2107.2,low_active,lose_weight,fish;unknown,19,,48.0,0.0
+12,ok,2,0,,2.276,Optimization terminated successfully. (HiGHS Status 7: Optimal),2189.4,somewhat_active,lose_weight,,24,,0.0,0.0
+13,ok,2,0,,10.47,Time limit reached. (HiGHS Status 13: Time limit reached),2405.7,somewhat_active,lose_weight,,24,,21.0,0.0
+14,ok,2,0,,2.068,Optimization terminated successfully. (HiGHS Status 7: Optimal),1434.0,somewhat_active,lose_weight,fish;unknown,19,,21.0,0.0
+15,ok,2,0,,1.979,Optimization terminated successfully. (HiGHS Status 7: Optimal),1594.5,low_active,lose_weight,,24,,14.0,0.0
+16,ok,2,0,,1.98,Optimization terminated successfully. (HiGHS Status 7: Optimal),1444.1,sedentary,lose_weight,,24,,0.0,0.0
+17,ok,2,0,,2.572,Optimization terminated successfully. (HiGHS Status 7: Optimal),2047.8,somewhat_active,lose_weight,,24,,18.0,0.0
+18,ok,2,0,,1.056,Optimization terminated successfully. (HiGHS Status 7: Optimal),1584.8,sedentary,lose_weight,egg;fava;unknown,16,,0.0,0.0
+19,ok,2,0,,2.486,Optimization terminated successfully. (HiGHS Status 7: Optimal),1818.4,somewhat_active,lose_weight,fava;sesame;unknown,18,,4.0,0.0
+20,ok,2,0,,11.37,Time limit reached. (HiGHS Status 13: Time limit reached),2544.2,somewhat_active,lose_weight,,24,,2.0,0.0
+21,ok,2,0,,4.252,Optimization terminated successfully. (HiGHS Status 7: Optimal),1341.5,low_active,lose_weight,gluten;unknown,16,,0.0,0.0
+22,ok,2,0,,1.859,Optimization terminated successfully. (HiGHS Status 7: Optimal),2143.1,somewhat_active,lose_weight,,24,,2.0,0.0
+23,ok,2,0,,3.075,Optimization terminated successfully. (HiGHS Status 7: Optimal),2230.8,low_active,lose_weight,,24,,2.0,0.0
+24,ok,2,0,,24.919,Time limit reached. (HiGHS Status 13: Time limit reached),2908.6,active,lose_weight,,24,,0.0,0.0
+25,ok,2,0,,3.337,Optimization terminated successfully. (HiGHS Status 7: Optimal),1395.5,somewhat_active,lose_weight,,24,,23.0,0.0
+26,ok,2,0,,14.258,Time limit reached. (HiGHS Status 13: Time limit reached),2183.2,somewhat_active,lose_weight,egg;unknown,18,,0.0,8.0
+27,ok,2,0,,11.978,Time limit reached. (HiGHS Status 13: Time limit reached),2398.6,active,lose_weight,sesame;unknown,20,,35.0,0.0
+28,ok,2,0,,10.652,Time limit reached. (HiGHS Status 13: Time limit reached),2620.9,active,keep_weight,,24,,0.0,0.0
+29,infeasible,1,0,,0.017,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),911.2,sedentary,lose_weight,fish;meat;unknown,15,H6,,
+30,infeasible,1,0,,0.016,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2956.3,active,lose_weight,fava;fish;gluten;meat;unknown,10,,,
+31,ok,2,0,,2.17,Optimization terminated successfully. (HiGHS Status 7: Optimal),1206.5,sedentary,lose_weight,,24,,0.0,0.0
+32,ok,2,0,,10.394,Time limit reached. (HiGHS Status 13: Time limit reached),1671.1,sedentary,lose_weight,gluten;sesame;unknown,16,,0.0,0.0
+33,ok,1,0,,35.102,soft-goal solve found no plan in time; hard-constraints-only plan returned. Optimization terminated successfully. (HiGHS Status 7: Optimal),2295.4,active,lose_weight,egg;unknown,18,,0.0,13.0
+34,ok,2,0,,10.277,Time limit reached. (HiGHS Status 13: Time limit reached),1597.3,somewhat_active,lose_weight,gluten;unknown,16,,11.0,0.0
+35,ok,2,0,,15.875,Time limit reached. (HiGHS Status 13: Time limit reached),2204.6,active,lose_weight,egg;unknown,18,,0.0,0.0
+36,ok,2,0,,1.564,Optimization terminated successfully. (HiGHS Status 7: Optimal),1583.1,sedentary,keep_weight,fava;unknown,18,,0.0,0.0
+37,infeasible,1,0,,0.041,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2357.4,somewhat_active,lose_weight,gluten;unknown,16,H1;H6,,
+38,ok,2,0,,1.284,Optimization terminated successfully. (HiGHS Status 7: Optimal),1444.8,somewhat_active,keep_weight,,24,,0.0,0.0
+39,ok,2,0,,1.447,Optimization terminated successfully. (HiGHS Status 7: Optimal),1733.0,sedentary,lose_weight,,24,,0.0,0.0
+40,ok,2,0,,2.0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1916.6,low_active,lose_weight,fava;unknown,18,,21.0,0.0
+41,ok,2,0,,3.192,Optimization terminated successfully. (HiGHS Status 7: Optimal),2166.8,low_active,keep_weight,,24,,0.0,0.0
+42,ok,2,0,,10.779,Time limit reached. (HiGHS Status 13: Time limit reached),2124.6,active,lose_weight,,24,,21.0,0.0
+43,ok,2,0,,2.084,Optimization terminated successfully. (HiGHS Status 7: Optimal),1599.9,somewhat_active,lose_weight,,24,,2.0,0.0
+44,ok,2,0,,12.334,Time limit reached. (HiGHS Status 13: Time limit reached),2710.2,somewhat_active,keep_weight,,24,,9.0,0.0
+45,ok,2,0,,2.565,Optimization terminated successfully. (HiGHS Status 7: Optimal),2147.2,active,lose_weight,fava;unknown,18,,2.0,0.0
+46,ok,2,0,,10.532,Time limit reached. (HiGHS Status 13: Time limit reached),2483.8,active,keep_weight,,24,,18.0,0.0
+47,infeasible,1,0,,0.038,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2738.2,active,keep_weight,fish;meat,18,H6,,
+48,ok,2,0,,1.325,Optimization terminated successfully. (HiGHS Status 7: Optimal),1601.0,low_active,lose_weight,fava;fish;unknown,17,,14.0,0.0
+49,ok,2,0,,10.405,Time limit reached. (HiGHS Status 13: Time limit reached),1590.0,low_active,lose_weight,gluten;unknown,16,,0.0,0.0
+50,infeasible,1,0,,0.825,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),3124.4,active,lose_weight,fava;unknown,18,H1;H2;H6,,
+51,ok,1,0,,31.465,soft-goal solve found no plan in time; hard-constraints-only plan returned. Optimization terminated successfully. (HiGHS Status 7: Optimal),2301.4,active,lose_weight,egg;fish;unknown,17,,0.0,2.0
+52,ok,2,0,,10.929,Time limit reached. (HiGHS Status 13: Time limit reached),2321.7,low_active,lose_weight,fish;unknown,19,,0.0,0.0
+53,ok,2,0,,10.607,Time limit reached. (HiGHS Status 13: Time limit reached),2482.4,low_active,lose_weight,,24,,2.0,0.0
+54,ok,2,0,,12.218,Time limit reached. (HiGHS Status 13: Time limit reached),2630.4,active,lose_weight,,24,,2.0,0.0
+55,ok,2,0,,1.486,Optimization terminated successfully. (HiGHS Status 7: Optimal),1600.6,sedentary,keep_weight,,24,,7.0,0.0
+56,infeasible,1,0,,0.792,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),3334.6,active,keep_weight,,24,H1;H2;H6,,
+57,ok,2,0,,1.821,Optimization terminated successfully. (HiGHS Status 7: Optimal),1235.8,sedentary,lose_weight,fava;tree_nut;unknown,18,,0.0,0.0
+58,ok,2,0,,1.374,Optimization terminated successfully. (HiGHS Status 7: Optimal),1599.5,sedentary,keep_weight,,24,,0.0,0.0
+59,ok,2,0,,1.485,Optimization terminated successfully. (HiGHS Status 7: Optimal),1713.0,sedentary,keep_weight,,24,,0.0,0.0
+60,ok,2,0,,10.826,Time limit reached. (HiGHS Status 13: Time limit reached),2466.9,somewhat_active,lose_weight,,24,,0.0,0.0
+61,ok,2,0,,4.326,Optimization terminated successfully. (HiGHS Status 7: Optimal),2132.6,low_active,keep_weight,fava;unknown,18,,0.0,0.0
+62,infeasible,1,0,,0.037,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2687.1,low_active,lose_weight,fish;meat,18,H6,,
+63,ok,2,0,,10.622,Time limit reached. (HiGHS Status 13: Time limit reached),2555.8,low_active,lose_weight,,24,,0.0,0.0
+64,ok,2,0,,2.635,Optimization terminated successfully. (HiGHS Status 7: Optimal),2035.2,low_active,lose_weight,,24,,35.0,0.0
+65,ok,2,0,,0.995,Optimization terminated successfully. (HiGHS Status 7: Optimal),1224.4,sedentary,lose_weight,,24,,14.0,0.0
+66,ok,2,0,,7.458,Optimization terminated successfully. (HiGHS Status 7: Optimal),2312.4,active,lose_weight,,24,,0.0,0.0
+67,ok,2,0,,2.245,Optimization terminated successfully. (HiGHS Status 7: Optimal),2078.8,low_active,keep_weight,,24,,2.0,0.0
+68,ok,2,0,,2.425,Optimization terminated successfully. (HiGHS Status 7: Optimal),1070.2,sedentary,lose_weight,,24,,28.0,0.0
+69,ok,2,0,,11.943,Time limit reached. (HiGHS Status 13: Time limit reached),2507.2,somewhat_active,lose_weight,,24,,0.0,0.0
+70,ok,2,0,,2.079,Optimization terminated successfully. (HiGHS Status 7: Optimal),1915.4,low_active,lose_weight,fish;unknown,19,,23.0,0.0
+71,ok,2,0,,1.873,Optimization terminated successfully. (HiGHS Status 7: Optimal),2174.6,active,lose_weight,,24,,16.0,0.0
+72,infeasible,1,0,,0.017,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),1872.1,somewhat_active,lose_weight,fava;fish;meat;unknown,13,H6,,
+73,infeasible,1,0,,0.043,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),3580.5,active,lose_weight,milk;unknown,17,H1;H6,,
+74,infeasible,1,0,,0.023,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2152.5,low_active,lose_weight,fish;meat;unknown,15,H6,,
+75,ok,2,0,,10.779,Time limit reached. (HiGHS Status 13: Time limit reached),2533.0,active,lose_weight,,24,,46.0,0.0
+76,infeasible,1,0,,0.029,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),1711.9,low_active,lose_weight,egg;milk;unknown,16,H6;PATTERN,,
+77,ok,2,0,,1.914,Optimization terminated successfully. (HiGHS Status 7: Optimal),2153.6,somewhat_active,lose_weight,,24,,0.0,0.0
+78,infeasible,1,0,,0.034,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),1958.7,low_active,lose_weight,fish;meat,18,H6,,
+79,ok,2,0,,2.684,Optimization terminated successfully. (HiGHS Status 7: Optimal),1929.4,sedentary,keep_weight,,24,,2.0,0.0
+80,infeasible,1,0,,0.14,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),3043.1,somewhat_active,lose_weight,milk;unknown,17,H1;H2;H6,,
+81,ok,2,0,,1.129,Optimization terminated successfully. (HiGHS Status 7: Optimal),2031.7,active,lose_weight,fish;milk;unknown,16,,0.0,0.0
+82,ok,2,0,,1.583,Optimization terminated successfully. (HiGHS Status 7: Optimal),1863.8,somewhat_active,lose_weight,,24,,0.0,0.0
+83,ok,2,0,,2.107,Optimization terminated successfully. (HiGHS Status 7: Optimal),1860.9,sedentary,keep_weight,,24,,25.0,0.0
+84,ok,2,0,,2.419,Optimization terminated successfully. (HiGHS Status 7: Optimal),1457.1,sedentary,keep_weight,,24,,16.0,0.0
+85,infeasible,1,0,,0.023,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2024.8,somewhat_active,lose_weight,fish;meat;tree_nut;unknown,15,H6,,
+86,ok,2,0,,10.917,Time limit reached. (HiGHS Status 13: Time limit reached),2416.1,somewhat_active,lose_weight,sesame;unknown,20,,0.0,0.0
+87,ok,2,0,,10.934,Time limit reached. (HiGHS Status 13: Time limit reached),2198.4,somewhat_active,lose_weight,sesame;unknown,20,,2.0,0.0
+88,infeasible,1,0,,0.022,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),1845.1,low_active,lose_weight,fish;meat;tree_nut;unknown,15,H6,,
+89,infeasible,1,0,,0.028,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),1799.0,active,lose_weight,fish;meat,18,H6,,
+90,ok,2,0,,0.983,Optimization terminated successfully. (HiGHS Status 7: Optimal),1416.8,sedentary,keep_weight,fish;unknown,19,,16.0,0.0
+91,ok,2,0,,5.032,Optimization terminated successfully. (HiGHS Status 7: Optimal),2291.9,somewhat_active,lose_weight,,24,,9.0,0.0
+92,ok,2,0,,1.903,Optimization terminated successfully. (HiGHS Status 7: Optimal),1870.8,active,lose_weight,,24,,16.0,0.0
+93,ok,2,0,,10.788,Time limit reached. (HiGHS Status 13: Time limit reached),2532.3,active,keep_weight,milk;unknown,17,,2.0,0.0
+94,ok,2,0,,0.877,Optimization terminated successfully. (HiGHS Status 7: Optimal),1716.5,sedentary,lose_weight,milk;unknown,17,,0.0,0.0
+95,ok,2,0,,10.403,Time limit reached. (HiGHS Status 13: Time limit reached),1648.1,low_active,lose_weight,gluten;unknown,16,,2.0,0.0
+96,infeasible,1,0,,0.034,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2475.2,active,lose_weight,fish;meat,18,H6,,
+97,ok,2,0,,10.727,Time limit reached. (HiGHS Status 13: Time limit reached),2523.3,active,lose_weight,milk;unknown,17,,0.0,0.0
+98,infeasible,1,0,,0.012,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),1936.2,sedentary,lose_weight,egg;fava;gluten;milk;unknown,10,,,
+99,ok,2,0,,1.874,Optimization terminated successfully. (HiGHS Status 7: Optimal),1993.9,low_active,lose_weight,,24,,2.0,0.0
+100,ok,2,0,,2.01,Optimization terminated successfully. (HiGHS Status 7: Optimal),1396.8,low_active,lose_weight,fish;unknown,19,,0.0,0.0
+101,ok,2,0,,1.637,Optimization terminated successfully. (HiGHS Status 7: Optimal),1087.5,sedentary,lose_weight,,24,,14.0,0.0
+102,ok,2,0,,1.528,Optimization terminated successfully. (HiGHS Status 7: Optimal),1462.1,low_active,lose_weight,,24,,0.0,0.0
+103,infeasible,1,0,,0.034,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2380.9,somewhat_active,lose_weight,fish;meat,18,H6,,
+104,ok,2,0,,10.719,Time limit reached. (HiGHS Status 13: Time limit reached),2496.6,low_active,lose_weight,fava;sesame;unknown,18,,16.0,0.0
+105,ok,2,0,,10.508,Time limit reached. (HiGHS Status 13: Time limit reached),2432.5,active,lose_weight,,24,,0.0,0.0
+106,infeasible,1,0,,0.036,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),1422.5,somewhat_active,keep_weight,fish;meat,18,H6,,
+107,infeasible,1,0,,0.024,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2486.5,low_active,lose_weight,fish;meat;sesame;unknown,15,H6,,
+108,infeasible,1,0,,0.035,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),1924.7,low_active,keep_weight,fish;meat,18,H6,,
+109,infeasible,1,0,,0.022,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),1631.9,active,lose_weight,fish;meat;unknown,15,H6,,
+110,infeasible,1,0,,0.036,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2574.2,somewhat_active,lose_weight,fish;meat,18,H6,,
+111,ok,2,0,,10.636,Time limit reached. (HiGHS Status 13: Time limit reached),2495.8,low_active,keep_weight,,24,,0.0,0.0
+112,infeasible,1,0,,0.042,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2560.1,somewhat_active,lose_weight,gluten;unknown,16,H1;H6,,
+113,ok,2,0,,13.546,Time limit reached. (HiGHS Status 13: Time limit reached),2526.4,somewhat_active,lose_weight,tree_nut;unknown,20,,16.0,0.0
+114,ok,2,0,,2.698,Optimization terminated successfully. (HiGHS Status 7: Optimal),1448.9,somewhat_active,lose_weight,,24,,21.0,0.0
+115,ok,2,0,,10.606,Time limit reached. (HiGHS Status 13: Time limit reached),2607.6,active,lose_weight,,24,,5.0,0.0
+116,ok,2,0,,1.326,Optimization terminated successfully. (HiGHS Status 7: Optimal),1364.3,low_active,keep_weight,tree_nut;unknown,20,,0.0,0.0
+117,ok,2,0,,1.524,Optimization terminated successfully. (HiGHS Status 7: Optimal),1246.6,sedentary,lose_weight,,24,,14.0,0.0
+118,ok,2,0,,2.522,Optimization terminated successfully. (HiGHS Status 7: Optimal),1879.8,low_active,lose_weight,fish;unknown,19,,0.0,0.0
+119,ok,2,0,,10.657,Time limit reached. (HiGHS Status 13: Time limit reached),2304.6,active,lose_weight,tree_nut;unknown,20,,18.0,2.0
+120,infeasible,1,0,,0.033,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),1908.0,low_active,lose_weight,fish;meat,18,H6,,
+121,infeasible,1,0,,0.037,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),1829.8,low_active,keep_weight,egg;gluten;unknown,14,H1;H3;H6,,
+122,infeasible,1,0,,0.042,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2266.9,sedentary,keep_weight,gluten;unknown,16,H1;H6,,
+123,infeasible,1,0,,0.02,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2194.7,low_active,lose_weight,fava;fish;meat;unknown,13,H6,,
+124,ok,1,0,,10.41,soft-goal solve found no plan in time; hard-constraints-only plan returned. Optimization terminated successfully. (HiGHS Status 7: Optimal),1684.7,somewhat_active,lose_weight,gluten;unknown,16,,1.0,1.0
+125,ok,2,0,,3.389,Optimization terminated successfully. (HiGHS Status 7: Optimal),1866.2,active,keep_weight,,24,,0.0,0.0
+126,ok,2,0,,4.228,Optimization terminated successfully. (HiGHS Status 7: Optimal),2315.4,active,keep_weight,,24,,0.0,0.0
+127,infeasible,1,0,,0.019,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2272.5,low_active,keep_weight,fish;gluten;meat;unknown,12,H6,,
+128,ok,2,0,,5.095,Optimization terminated successfully. (HiGHS Status 7: Optimal),2134.0,somewhat_active,lose_weight,,24,,2.0,0.0
+129,ok,2,0,,4.136,Optimization terminated successfully. (HiGHS Status 7: Optimal),2158.7,low_active,lose_weight,,24,,0.0,0.0
+130,ok,2,0,,3.109,Optimization terminated successfully. (HiGHS Status 7: Optimal),2206.3,somewhat_active,lose_weight,,24,,0.0,0.0
+131,ok,2,0,,14.237,Time limit reached. (HiGHS Status 13: Time limit reached),2492.5,somewhat_active,lose_weight,sesame;unknown,20,,2.0,4.0
+132,ok,2,0,,13.42,Time limit reached. (HiGHS Status 13: Time limit reached),2710.0,active,lose_weight,,24,,25.0,0.0
+133,ok,2,0,,1.669,Optimization terminated successfully. (HiGHS Status 7: Optimal),1777.3,somewhat_active,lose_weight,fava;unknown,18,,14.0,0.0
+134,no_solution_in_time,1,0,,120.03,Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is At lower/fixed bound),2370.5,low_active,keep_weight,egg;unknown,18,,,
+135,infeasible,1,0,,0.036,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2474.9,active,keep_weight,fish;meat,18,H6,,
+136,ok,2,0,,1.363,Optimization terminated successfully. (HiGHS Status 7: Optimal),834.8,sedentary,lose_weight,egg;unknown,18,,0.0,0.0
+137,ok,2,0,,1.698,Optimization terminated successfully. (HiGHS Status 7: Optimal),1827.7,low_active,lose_weight,sesame;unknown,20,,0.0,0.0
+138,ok,2,0,,4.901,Optimization terminated successfully. (HiGHS Status 7: Optimal),2256.0,somewhat_active,keep_weight,,24,,0.0,0.0
+139,ok,2,0,,1.47,Optimization terminated successfully. (HiGHS Status 7: Optimal),1623.5,somewhat_active,lose_weight,,24,,14.0,0.0
+140,ok,2,0,,6.84,Optimization terminated successfully. (HiGHS Status 7: Optimal),2200.0,low_active,keep_weight,,24,,21.0,0.0
+141,ok,2,0,,1.479,Optimization terminated successfully. (HiGHS Status 7: Optimal),1364.4,sedentary,keep_weight,,24,,14.0,0.0
+142,ok,2,0,,2.659,Optimization terminated successfully. (HiGHS Status 7: Optimal),2110.1,low_active,lose_weight,tree_nut;unknown,20,,0.0,0.0
+143,ok,2,0,,2.133,Optimization terminated successfully. (HiGHS Status 7: Optimal),1774.4,low_active,lose_weight,,24,,7.0,0.0
+144,infeasible,1,0,,0.036,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2431.4,somewhat_active,lose_weight,fish;meat,18,H6,,
+145,ok,1,0,,11.419,soft-goal solve found no plan in time; hard-constraints-only plan returned. Optimization terminated successfully. (HiGHS Status 7: Optimal),2697.3,somewhat_active,lose_weight,,24,,4.0,0.0
+146,infeasible,1,0,,0.035,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),1526.8,low_active,keep_weight,fish;meat,18,H6,,
+147,ok,2,0,,1.705,Optimization terminated successfully. (HiGHS Status 7: Optimal),1782.3,low_active,lose_weight,,24,,0.0,0.0
+148,ok,2,0,,1.245,Optimization terminated successfully. (HiGHS Status 7: Optimal),1593.3,active,lose_weight,,24,,0.0,0.0
+149,ok,2,0,,1.456,Optimization terminated successfully. (HiGHS Status 7: Optimal),1579.7,active,lose_weight,,24,,0.0,0.0
+150,infeasible,1,0,,0.012,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),3127.8,somewhat_active,lose_weight,fish;gluten;meat;unknown,12,,,
+151,ok,2,0,,1.475,Optimization terminated successfully. (HiGHS Status 7: Optimal),1764.9,somewhat_active,lose_weight,,24,,23.0,0.0
+152,ok,2,0,,10.697,Time limit reached. (HiGHS Status 13: Time limit reached),2349.3,low_active,lose_weight,,24,,2.0,0.0
+153,ok,2,0,,2.216,Optimization terminated successfully. (HiGHS Status 7: Optimal),1273.8,sedentary,lose_weight,sesame;unknown,20,,0.0,0.0
+154,infeasible,1,0,,0.022,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2232.2,active,lose_weight,fish;meat;sesame;unknown,15,H6,,
+155,ok,2,0,,10.729,Time limit reached. (HiGHS Status 13: Time limit reached),2455.8,active,lose_weight,fish;unknown,19,,0.0,0.0
+156,infeasible,1,0,,0.017,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2516.4,active,lose_weight,fish;gluten;meat;unknown,12,,,
+157,ok,2,0,,10.73,Time limit reached. (HiGHS Status 13: Time limit reached),2542.1,somewhat_active,lose_weight,,24,,2.0,0.0
+158,ok,2,0,,2.003,Optimization terminated successfully. (HiGHS Status 7: Optimal),1746.7,sedentary,lose_weight,tree_nut;unknown,20,,7.0,0.0
+159,ok,1,0,,12.94,soft-goal solve found no plan in time; hard-constraints-only plan returned. Optimization terminated successfully. (HiGHS Status 7: Optimal),2580.6,active,keep_weight,fish;unknown,19,,6.0,0.0
+160,infeasible,1,0,,0.034,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),1723.1,somewhat_active,lose_weight,fish;meat,18,H6,,
+161,ok,2,0,,3.949,Optimization terminated successfully. (HiGHS Status 7: Optimal),2364.8,active,keep_weight,,24,,2.0,0.0
+162,infeasible,1,0,,9.861,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2473.5,somewhat_active,lose_weight,egg;fish;unknown,17,H1;H2;H6;PATTERN,,
+163,ok,1,0,,15.026,soft-goal solve found no plan in time; hard-constraints-only plan returned. Optimization terminated successfully. (HiGHS Status 7: Optimal),2237.1,active,lose_weight,egg;unknown,18,,0.0,0.0
+164,ok,2,0,,1.515,Optimization terminated successfully. (HiGHS Status 7: Optimal),1579.6,sedentary,lose_weight,sesame;unknown,20,,14.0,0.0
+165,infeasible,1,0,,0.035,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2002.6,sedentary,lose_weight,fish;meat,18,H6,,
+166,ok,2,0,,10.742,Optimization terminated successfully. (HiGHS Status 7: Optimal),2113.8,active,keep_weight,sesame;unknown,20,,37.0,0.0
+167,ok,2,0,,1.104,Optimization terminated successfully. (HiGHS Status 7: Optimal),1591.5,low_active,lose_weight,,24,,0.0,0.0
+168,ok,2,0,,1.854,Optimization terminated successfully. (HiGHS Status 7: Optimal),1760.2,low_active,lose_weight,egg;unknown,18,,21.0,0.0
+169,ok,2,0,,6.931,Optimization terminated successfully. (HiGHS Status 7: Optimal),2103.4,low_active,lose_weight,sesame;unknown,20,,2.0,0.0
+170,infeasible,1,0,,0.023,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2917.7,active,lose_weight,fish;meat;tree_nut;unknown,15,H6,,
+171,ok,2,0,,1.599,Optimization terminated successfully. (HiGHS Status 7: Optimal),1536.0,sedentary,keep_weight,,24,,14.0,0.0
+172,ok,2,0,,1.012,Optimization terminated successfully. (HiGHS Status 7: Optimal),1050.2,sedentary,lose_weight,,24,,4.0,0.0
+173,ok,2,0,,1.679,Optimization terminated successfully. (HiGHS Status 7: Optimal),1541.5,sedentary,keep_weight,sesame;tree_nut;unknown,20,,16.0,0.0
+174,ok,2,0,,1.225,Optimization terminated successfully. (HiGHS Status 7: Optimal),1707.1,sedentary,keep_weight,,24,,16.0,0.0
+175,ok,2,0,,10.394,Time limit reached. (HiGHS Status 13: Time limit reached),2522.8,active,lose_weight,milk;unknown,17,,22.0,0.0
+176,ok,2,0,,2.154,Optimization terminated successfully. (HiGHS Status 7: Optimal),1515.5,sedentary,lose_weight,,24,,0.0,0.0
+177,ok,2,0,,1.63,Optimization terminated successfully. (HiGHS Status 7: Optimal),1311.8,sedentary,keep_weight,,24,,7.0,0.0
+178,infeasible,1,0,,0.02,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2087.4,low_active,keep_weight,fava;fish;meat;unknown,13,H6,,
+179,ok,2,0,,1.44,Optimization terminated successfully. (HiGHS Status 7: Optimal),1493.2,sedentary,lose_weight,tree_nut;unknown,20,,2.0,0.0
+180,ok,2,0,,1.817,Optimization terminated successfully. (HiGHS Status 7: Optimal),1439.8,sedentary,keep_weight,,24,,2.0,0.0
+181,ok,2,0,,2.61,Optimization terminated successfully. (HiGHS Status 7: Optimal),1613.0,sedentary,keep_weight,tree_nut;unknown,20,,9.0,0.0
+182,ok,2,0,,10.556,Time limit reached. (HiGHS Status 13: Time limit reached),2482.5,active,lose_weight,,24,,4.0,0.0
+183,ok,2,0,,1.764,Optimization terminated successfully. (HiGHS Status 7: Optimal),1948.2,somewhat_active,lose_weight,,24,,0.0,0.0
+184,ok,1,0,,33.336,soft-goal solve found no plan in time; hard-constraints-only plan returned. Optimization terminated successfully. (HiGHS Status 7: Optimal),2987.1,active,lose_weight,,24,,0.0,0.0
+185,ok,1,0,,17.149,soft-goal solve found no plan in time; hard-constraints-only plan returned. Optimization terminated successfully. (HiGHS Status 7: Optimal),2850.6,active,keep_weight,,24,,2.0,3.0
+186,infeasible,1,0,,0.037,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2087.1,somewhat_active,lose_weight,fish;meat,18,H6,,
+187,infeasible,1,0,,0.018,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),1908.5,somewhat_active,lose_weight,egg;fava;fish;meat;unknown,11,H6,,
+188,ok,2,0,,1.524,Optimization terminated successfully. (HiGHS Status 7: Optimal),1053.8,sedentary,lose_weight,,24,,0.0,0.0
+189,ok,2,0,,0.865,Optimization terminated successfully. (HiGHS Status 7: Optimal),1366.7,low_active,lose_weight,fish;unknown,19,,0.0,0.0
+190,infeasible,1,0,,0.036,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2272.5,low_active,lose_weight,fish;meat,18,H6,,
+191,ok,2,0,,10.442,Time limit reached. (HiGHS Status 13: Time limit reached),1301.8,sedentary,lose_weight,gluten;unknown,16,,0.0,4.0
+192,ok,2,0,,2.195,Optimization terminated successfully. (HiGHS Status 7: Optimal),1554.7,active,lose_weight,,24,,14.0,0.0
+193,ok,2,0,,1.541,Optimization terminated successfully. (HiGHS Status 7: Optimal),2000.1,low_active,lose_weight,,24,,18.0,0.0
+194,ok,2,0,,0.828,Optimization terminated successfully. (HiGHS Status 7: Optimal),1476.2,somewhat_active,lose_weight,fava;milk;tree_nut;unknown,15,,21.0,12.0
+195,infeasible,1,0,,0.046,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),1655.7,low_active,lose_weight,fava;fish;meat;unknown,13,H6,,
+196,ok,2,0,,1.613,Optimization terminated successfully. (HiGHS Status 7: Optimal),1761.7,active,lose_weight,,24,,7.0,0.0
+197,ok,2,0,,9.005,Optimization terminated successfully. (HiGHS Status 7: Optimal),2429.4,somewhat_active,keep_weight,,24,,0.0,0.0
+198,ok,2,0,,10.41,Time limit reached. (HiGHS Status 13: Time limit reached),1806.7,sedentary,lose_weight,egg;unknown,18,,23.0,0.0
+199,ok,2,0,,1.789,Optimization terminated successfully. (HiGHS Status 7: Optimal),1603.6,active,lose_weight,milk;tree_nut;unknown,17,,0.0,0.0
+200,ok,2,0,,2.078,Optimization terminated successfully. (HiGHS Status 7: Optimal),1899.2,somewhat_active,lose_weight,egg;sesame;unknown,18,,0.0,0.0
+201,infeasible,1,0,,0.019,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2232.1,somewhat_active,lose_weight,egg;fish;meat;unknown,13,H6,,
+202,ok,1,0,,13.614,soft-goal solve found no plan in time; hard-constraints-only plan returned. Optimization terminated successfully. (HiGHS Status 7: Optimal),2210.5,low_active,lose_weight,egg;unknown,18,,0.0,3.0
+203,ok,2,0,,2.609,Optimization terminated successfully. (HiGHS Status 7: Optimal),1989.3,low_active,lose_weight,,24,,16.0,0.0
+204,ok,2,0,,1.529,Optimization terminated successfully. (HiGHS Status 7: Optimal),1532.9,sedentary,lose_weight,fava;fish;unknown,17,,37.0,0.0
+205,ok,2,0,,1.268,Optimization terminated successfully. (HiGHS Status 7: Optimal),1526.6,low_active,keep_weight,milk;unknown,17,,0.0,0.0
+206,ok,2,0,,1.873,Optimization terminated successfully. (HiGHS Status 7: Optimal),1537.2,low_active,lose_weight,,24,,0.0,0.0
+207,ok,2,0,,2.948,Optimization terminated successfully. (HiGHS Status 7: Optimal),2052.6,sedentary,keep_weight,,24,,35.0,0.0
+208,ok,2,0,,10.75,Time limit reached. (HiGHS Status 13: Time limit reached),2386.0,low_active,lose_weight,,24,,6.0,0.0
+209,infeasible,1,0,,0.71,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2076.2,low_active,lose_weight,gluten;unknown,16,H1;H3;H6,,
+210,ok,2,0,,10.856,Time limit reached. (HiGHS Status 13: Time limit reached),2453.6,active,keep_weight,sesame;unknown,20,,0.0,0.0
+211,ok,2,0,,19.479,Time limit reached. (HiGHS Status 13: Time limit reached),2852.6,somewhat_active,keep_weight,,24,,2.0,0.0
+212,ok,2,0,,1.27,Optimization terminated successfully. (HiGHS Status 7: Optimal),1744.3,low_active,lose_weight,sesame;unknown,20,,0.0,0.0
+213,ok,2,0,,0.834,Optimization terminated successfully. (HiGHS Status 7: Optimal),972.0,sedentary,lose_weight,fava;unknown,18,,0.0,0.0
+214,infeasible,1,0,,0.029,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2066.5,low_active,keep_weight,fish;gluten;milk;unknown,12,H1;H6,,
+215,infeasible,1,0,,0.152,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2040.3,low_active,keep_weight,gluten;unknown,16,H1;H3;H6,,
+216,ok,2,0,,3.21,Optimization terminated successfully. (HiGHS Status 7: Optimal),2129.0,somewhat_active,lose_weight,,24,,0.0,0.0
+217,ok,2,0,,1.052,Optimization terminated successfully. (HiGHS Status 7: Optimal),1558.7,somewhat_active,keep_weight,milk;unknown,17,,0.0,0.0
+218,ok,2,0,,1.807,Optimization terminated successfully. (HiGHS Status 7: Optimal),1389.8,sedentary,keep_weight,,24,,0.0,0.0
+219,ok,2,0,,10.683,Time limit reached. (HiGHS Status 13: Time limit reached),2761.8,active,lose_weight,,24,,2.0,0.0
+220,infeasible,1,0,,0.035,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2665.4,active,lose_weight,fava;gluten;unknown,14,H1,,
+221,ok,2,0,,1.474,Optimization terminated successfully. (HiGHS Status 7: Optimal),1592.1,low_active,keep_weight,,24,,0.0,0.0
+222,ok,1,0,,11.579,soft-goal solve found no plan in time; hard-constraints-only plan returned. Optimization terminated successfully. (HiGHS Status 7: Optimal),2771.9,somewhat_active,lose_weight,tree_nut;unknown,20,,0.0,0.0
+223,no_solution_in_time,1,0,,120.031,Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is At lower/fixed bound),2906.7,somewhat_active,lose_weight,fava;unknown,18,,,
+224,ok,2,0,,3.061,Optimization terminated successfully. (HiGHS Status 7: Optimal),2107.7,low_active,keep_weight,,24,,0.0,0.0
+225,infeasible,1,0,,0.214,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2027.1,somewhat_active,lose_weight,gluten;unknown,16,H1;H3;H6,,
+226,ok,2,0,,2.908,Optimization terminated successfully. (HiGHS Status 7: Optimal),2166.2,active,lose_weight,,24,,37.0,0.0
+227,ok,2,0,,10.657,Time limit reached. (HiGHS Status 13: Time limit reached),2625.7,active,lose_weight,,24,,2.0,0.0
+228,ok,2,0,,10.595,Time limit reached. (HiGHS Status 13: Time limit reached),2339.8,sedentary,keep_weight,sesame;unknown,20,,0.0,0.0
+229,ok,2,0,,1.699,Optimization terminated successfully. (HiGHS Status 7: Optimal),1726.0,somewhat_active,lose_weight,,24,,21.0,0.0
+230,infeasible,1,0,,0.042,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2322.8,sedentary,lose_weight,gluten;unknown,16,H1;H6,,
+231,infeasible,1,0,,0.042,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2183.0,low_active,lose_weight,gluten;unknown,16,H1;H3;H6,,
+232,ok,2,0,,10.788,Time limit reached. (HiGHS Status 13: Time limit reached),2419.8,low_active,lose_weight,fava;sesame;unknown,18,,35.0,0.0
+233,ok,2,0,,4.966,Optimization terminated successfully. (HiGHS Status 7: Optimal),2268.3,somewhat_active,lose_weight,,24,,0.0,0.0
+234,infeasible,1,0,,0.032,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2055.3,low_active,lose_weight,fish;meat,18,H6,,
+235,ok,2,0,,10.931,Time limit reached. (HiGHS Status 13: Time limit reached),2547.7,low_active,keep_weight,fava;unknown,18,,16.0,1.0
+236,ok,2,0,,10.896,Time limit reached. (HiGHS Status 13: Time limit reached),2342.8,active,keep_weight,,24,,0.0,0.0
+237,no_solution_in_time,1,0,,120.031,Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is At lower/fixed bound),3076.8,somewhat_active,lose_weight,,24,,,
+238,ok,2,0,,4.137,Optimization terminated successfully. (HiGHS Status 7: Optimal),2086.2,somewhat_active,lose_weight,fish;unknown,19,,4.0,0.0
+239,ok,2,0,,0.987,Optimization terminated successfully. (HiGHS Status 7: Optimal),969.2,sedentary,lose_weight,milk;unknown,17,,2.0,0.0
+240,ok,2,0,,2.083,Optimization terminated successfully. (HiGHS Status 7: Optimal),1821.9,sedentary,keep_weight,,24,,16.0,0.0
+241,ok,2,0,,3.85,Optimization terminated successfully. (HiGHS Status 7: Optimal),1992.5,somewhat_active,keep_weight,egg;fish;unknown,17,,0.0,0.0
+242,ok,1,0,,33.537,soft-goal solve found no plan in time; hard-constraints-only plan returned. Optimization terminated successfully. (HiGHS Status 7: Optimal),2734.8,active,lose_weight,fish;unknown,19,,0.0,12.0
+243,ok,2,0,,10.831,Time limit reached. (HiGHS Status 13: Time limit reached),2537.0,somewhat_active,lose_weight,,24,,0.0,0.0
+244,no_solution_in_time,1,0,,120.036,Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is At lower/fixed bound),2321.5,active,lose_weight,egg;unknown,18,,,
+245,ok,2,0,,3.542,Optimization terminated successfully. (HiGHS Status 7: Optimal),2206.3,somewhat_active,lose_weight,,24,,0.0,0.0
+246,ok,2,0,,4.133,Optimization terminated successfully. (HiGHS Status 7: Optimal),2227.2,somewhat_active,lose_weight,,24,,0.0,0.0
+247,ok,2,0,,12.176,Time limit reached. (HiGHS Status 13: Time limit reached),2660.8,somewhat_active,lose_weight,,24,,0.0,0.0
+248,ok,2,0,,3.255,Optimization terminated successfully. (HiGHS Status 7: Optimal),2217.4,sedentary,lose_weight,,24,,0.0,0.0
+249,ok,2,0,,10.543,Time limit reached. (HiGHS Status 13: Time limit reached),2664.3,active,lose_weight,,24,,0.0,1.0
+250,ok,2,0,,1.567,Optimization terminated successfully. (HiGHS Status 7: Optimal),1487.2,sedentary,lose_weight,tree_nut;unknown,20,,0.0,0.0
+251,ok,2,0,,10.821,Time limit reached. (HiGHS Status 13: Time limit reached),2226.1,active,lose_weight,tree_nut;unknown,20,,4.0,0.0
+252,ok,2,0,,3.429,Optimization terminated successfully. (HiGHS Status 7: Optimal),2147.1,sedentary,keep_weight,,24,,0.0,0.0
+253,ok,2,0,,5.239,Optimization terminated successfully. (HiGHS Status 7: Optimal),1366.9,low_active,lose_weight,sesame;unknown,20,,21.0,0.0
+254,infeasible,1,0,,0.035,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),1530.2,sedentary,lose_weight,fish;meat,18,H6,,
+255,ok,2,0,,1.701,Optimization terminated successfully. (HiGHS Status 7: Optimal),1554.8,somewhat_active,keep_weight,,24,,0.0,0.0
+256,ok,2,0,,10.657,Time limit reached. (HiGHS Status 13: Time limit reached),2329.8,low_active,lose_weight,fish;unknown,19,,9.0,0.0
+257,ok,2,0,,1.487,Optimization terminated successfully. (HiGHS Status 7: Optimal),1523.0,low_active,keep_weight,egg;fish;unknown,17,,2.0,8.0
+258,infeasible,1,0,,3.65,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),1974.1,active,lose_weight,gluten;unknown,16,H1;H3;H6,,
+259,ok,2,0,,2.712,Optimization terminated successfully. (HiGHS Status 7: Optimal),2014.5,somewhat_active,lose_weight,fish;tree_nut;unknown,19,,0.0,6.0
+260,infeasible,1,0,,0.022,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2752.5,active,lose_weight,fish;meat;sesame;unknown,15,H6,,
+261,ok,2,0,,1.147,Optimization terminated successfully. (HiGHS Status 7: Optimal),1769.6,low_active,lose_weight,,24,,4.0,0.0
+262,infeasible,1,0,,0.015,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),1771.7,low_active,lose_weight,fava;fish;meat;unknown,13,H6,,
+263,ok,2,0,,10.514,Time limit reached. (HiGHS Status 13: Time limit reached),2412.4,somewhat_active,keep_weight,sesame;unknown,20,,3.0,0.0
+264,ok,2,0,,2.038,Optimization terminated successfully. (HiGHS Status 7: Optimal),1945.0,sedentary,lose_weight,,24,,0.0,0.0
+265,infeasible,1,0,,0.013,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),1615.9,active,keep_weight,fish;meat;milk;unknown,12,H6,,
+266,ok,2,0,,2.525,Optimization terminated successfully. (HiGHS Status 7: Optimal),1931.2,sedentary,lose_weight,,24,,0.0,0.0
+267,infeasible,1,0,,2.553,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),3266.3,active,lose_weight,,24,H1;H2;H6,,
+268,infeasible,1,0,,0.028,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2449.3,active,lose_weight,fish;meat,18,H6,,
+269,ok,2,0,,10.935,Time limit reached. (HiGHS Status 13: Time limit reached),2492.3,low_active,lose_weight,fava;unknown,18,,0.0,0.0
+270,ok,2,0,,13.335,Time limit reached. (HiGHS Status 13: Time limit reached),2752.0,active,keep_weight,,24,,2.0,0.0
+271,ok,1,0,,23.052,soft-goal solve found no plan in time; hard-constraints-only plan returned. Optimization terminated successfully. (HiGHS Status 7: Optimal),2841.3,somewhat_active,keep_weight,,24,,5.0,2.0
+272,infeasible,1,0,,48.956,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),3029.1,active,lose_weight,fish;unknown,19,H1;H2;H6,,
+273,ok,2,0,,8.16,Optimization terminated successfully. (HiGHS Status 7: Optimal),1946.0,somewhat_active,keep_weight,,24,,28.0,0.0
+274,infeasible,1,0,,3.128,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),1978.6,somewhat_active,keep_weight,gluten;unknown,16,H1;H3;H6,,
+275,ok,2,0,,12.025,Time limit reached. (HiGHS Status 13: Time limit reached),2595.0,somewhat_active,lose_weight,,24,,7.0,0.0
+276,ok,2,0,,0.879,Optimization terminated successfully. (HiGHS Status 7: Optimal),1533.9,sedentary,keep_weight,egg;unknown,18,,0.0,0.0
+277,ok,2,0,,1.487,Optimization terminated successfully. (HiGHS Status 7: Optimal),1452.5,somewhat_active,keep_weight,,24,,0.0,0.0
+278,ok,2,0,,2.152,Optimization terminated successfully. (HiGHS Status 7: Optimal),2069.7,low_active,lose_weight,,24,,0.0,0.0
+279,ok,2,0,,3.084,Optimization terminated successfully. (HiGHS Status 7: Optimal),1446.7,sedentary,lose_weight,fish;unknown,19,,0.0,0.0
+280,ok,2,0,,1.084,Optimization terminated successfully. (HiGHS Status 7: Optimal),1553.5,sedentary,lose_weight,,24,,18.0,0.0
+281,ok,2,0,,1.272,Optimization terminated successfully. (HiGHS Status 7: Optimal),1537.2,low_active,lose_weight,,24,,0.0,0.0
+282,ok,2,0,,2.812,Optimization terminated successfully. (HiGHS Status 7: Optimal),1616.0,sedentary,lose_weight,,24,,2.0,0.0
+283,infeasible,1,0,,3.323,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),1965.0,active,lose_weight,gluten;unknown,16,H1;H3;H6,,
+284,ok,2,0,,10.605,Time limit reached. (HiGHS Status 13: Time limit reached),1668.7,sedentary,lose_weight,gluten;unknown,16,,10.0,0.0
+285,ok,2,0,,11.179,Time limit reached. (HiGHS Status 13: Time limit reached),2708.1,active,lose_weight,,24,,0.0,0.0
+286,infeasible,1,0,,0.019,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2560.6,active,lose_weight,fish;gluten;meat;unknown,12,,,
+287,ok,2,0,,1.352,Optimization terminated successfully. (HiGHS Status 7: Optimal),1916.1,somewhat_active,lose_weight,,24,,0.0,0.0
+288,ok,2,0,,10.745,Time limit reached. (HiGHS Status 13: Time limit reached),2430.3,low_active,lose_weight,,24,,20.0,0.0
+289,ok,2,0,,1.27,Optimization terminated successfully. (HiGHS Status 7: Optimal),1610.5,low_active,lose_weight,,24,,0.0,0.0
+290,ok,2,0,,2.252,Optimization terminated successfully. (HiGHS Status 7: Optimal),1952.1,sedentary,keep_weight,,24,,0.0,0.0
+291,ok,2,0,,1.495,Optimization terminated successfully. (HiGHS Status 7: Optimal),1552.8,somewhat_active,lose_weight,egg;fish;unknown,17,,2.0,0.0
+292,infeasible,1,0,,0.037,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2484.5,active,lose_weight,fish;meat,18,H6,,
+293,ok,2,0,,1.15,Optimization terminated successfully. (HiGHS Status 7: Optimal),1391.5,sedentary,lose_weight,,24,,0.0,0.0
+294,ok,2,0,,10.513,Time limit reached. (HiGHS Status 13: Time limit reached),1876.4,active,keep_weight,,24,,25.0,0.0
+295,ok,2,0,,2.139,Optimization terminated successfully. (HiGHS Status 7: Optimal),1403.9,low_active,lose_weight,,24,,4.0,0.0
+296,ok,2,0,,3.405,Optimization terminated successfully. (HiGHS Status 7: Optimal),1966.9,active,keep_weight,,24,,14.0,0.0
+297,ok,2,0,,2.65,Optimization terminated successfully. (HiGHS Status 7: Optimal),1851.0,sedentary,keep_weight,sesame;tree_nut;unknown,20,,0.0,0.0
+298,infeasible,1,0,,0.036,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),2033.8,sedentary,lose_weight,fish;meat,18,H6,,
+299,ok,2,0,,10.444,Time limit reached. (HiGHS Status 13: Time limit reached),2434.9,active,lose_weight,milk;unknown,17,,0.0,0.0

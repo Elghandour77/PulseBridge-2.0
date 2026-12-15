@@ -146,5 +146,32 @@ table.data td.n, table.data th.n { text-align: end; font-variant-numeric: tabula
 .tab[aria-selected="true"] { color: var(--blue); background: var(--fill); }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 
+/* food */
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { border: 1px solid var(--sep); background: transparent; border-radius: 999px; padding: 6px 14px; font-size: 15px; cursor: pointer; min-height: 36px; }
+.chip[aria-pressed="true"] { background: color-mix(in srgb, var(--red) 14%, transparent); border-color: color-mix(in srgb, var(--red) 45%, transparent); font-weight: 600; }
+.chip[aria-pressed="true"]::before { content: "✕ "; color: var(--red); }
+.switch { width: 22px; height: 22px; accent-color: var(--blue); }
+.seg.days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); min-width: 0; }
+.meal { display: grid; gap: 6px; }
+.meal + .meal { border-top: .5px solid var(--sep); padding-top: 10px; }
+details.dish { background: var(--card2); border-radius: 12px; }
+details.dish > summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 12px; flex-wrap: wrap; }
+details.dish > summary::-webkit-details-marker { display: none; }
+details.dish .dname { font-weight: 600; }
+details.dish .dbody { padding: 0 12px 12px; display: grid; gap: 8px; }
+details.dish a { color: var(--blue); }
+details.dish tr.left td { color: var(--label3); font-size: 13px; }
+.meter { display: grid; gap: 4px; }
+.mline { display: flex; justify-content: space-between; gap: 8px; font-size: 15px; }
+.mval { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.mval svg { width: 16px; height: 16px; }
+.mval .ok svg path { stroke: var(--green); }
+.mval .bad svg path { stroke: var(--red); }
+.mtrack { position: relative; height: 10px; border-radius: 5px; background: var(--fill2); }
+.mfill { position: absolute; inset-inline-start: 0; top: 0; bottom: 0; border-radius: 5px; background: var(--series); }
+.mband { position: absolute; top: -3px; bottom: -3px; border-radius: 4px; background: color-mix(in srgb, var(--green) 22%, transparent); }
+.mlimit { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--label); opacity: .75; }
+
 /* grid children may shrink below their content width (mobile) */
-.col > *, [role="tabpanel"] > *, #out, #out > div > *, .stat, .crow > * { min-width: 0; }
+.col > *, [role="tabpanel"] > *, #out, #out > div > *, #fout, #fout > div > *, .stat, .crow > * { min-width: 0; }

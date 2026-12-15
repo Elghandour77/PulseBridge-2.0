@@ -92,3 +92,34 @@ def test_study_and_trust_reports(client):
     assert a["lock"]["H1"]["result"] == "NOT CONFIRMED" and a["contrasts"] and a["auc"]
     t = client.get("/api/trust-report").json()
     assert t["lock"]["faults_are_synthetic"] is True and t["lock"]["targets"]["targeted_recall_ge_95pct"]["pass"] == 112
+
+
+# ---- S2 food endpoints ----------------------------------------------------------------------------------------------
+FOOD_OK = {"age": 35, "sex": "male", "weight_kg": 80, "height_cm": 175, "steps": 8000}
+
+
+def test_food_dishes_have_sources_and_lines(client):
+    d = client.get("/api/food/dishes").json()
+    assert len(d["dishes"]) == 24 and d["limits"]["sodium_mg_below"] == 2300
+    for x in d["dishes"]:
+        assert x["lines"]
+        if x["kind"] == "recipe":
+            assert x["source_url"].startswith("https://www.themediterraneandish.com/")
+
+
+def test_food_plan_has_zero_violations(client):
+    r = client.post("/api/food/plan", json={**FOOD_OK, "allergies": ["g6pd"], "likes": ["koshari"]}).json()
+    assert r["status"] == "ok" and r["check"]["violations"] == [] and len(r["plan"]) == 7
+    ids = {m["dish_id"] for d in r["plan"] for meal in d["meals"].values() for m in meal}
+    assert not ids & {"foul", "bissara", "taameya", "molokhia", "peas_stew", "lentil_soup"}   # fava + unknown removed
+    assert all(t["sodium_mg"] < 2300 for t in r["day_totals"])
+
+
+@pytest.mark.parametrize("bad", [{"age": 15}, {"age": 85}, {"steps": -1}, {"allergies": ["peanut"]}, {"likes": ["pizza"]}])
+def test_food_bad_input_is_422(client, bad):
+    assert client.post("/api/food/plan", json={**FOOD_OK, **bad}).status_code == 422
+
+
+def test_food_report(client):
+    r = client.get("/api/food/report").json()
+    assert "ready" in r

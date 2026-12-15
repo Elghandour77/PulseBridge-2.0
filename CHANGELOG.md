@@ -10,3 +10,10 @@
 - M8a: paper 2.0 on Study A (IEEE Word + PDF, 9 pages) built by 12_Paper_Draft/source/build_paper.py from the locked results; supplementary tables (xlsx) and figures (zip); Gold dictionary for gold.person_rhythm and gold.vw_study_a.
 - M5: trust layer S1. Six states with reasons and provenance to Bronze; rules read from meta.measure and gold.dim_level. Protocol frozen before any run (7b03308). Final run on 2011-12 with synthetic faults: false abstention 0.5 % (M1) / 1.9 % (M3); targeted faults 100 % caught; SUPPORTED records more accurate than SUPPORTED_WITH_UNCERTAINTY; risk-coverage by distance to threshold fails (negative result, reported).
 - M7: app 2.0, Arabic RTL first. Local FastAPI API over the S1 trust engine plus the locked Study A and trust results; 4 screens (Check, Study, Trust, Food placeholder until M6). 31 tests pass; checked in the browser in Arabic and English, desktop and mobile, light and dark.
+- M6: Egyptian meal optimizer (S2).
+  - Protocol frozen before the build. Amendments A1–A11 were committed before the 300-profile run.
+  - Nutrients come from USDA SR Legacy (April 2018, CC0; zip hash and row counts checked). There are 12 standardized recipes from one published Egyptian author; every line is mapped to an SR food and portion, or left out by a named rule.
+  - The planner is a HiGHS MILP (scipy), used instead of OR-Tools because OR-Tools is not installed. Hard limits come from gold.dim_level 61–66 and the energy target from rules E1/E2.
+  - 300 synthetic profiles: 226 plans, 0 violations in 1,582 plan-days.
+  - Negative results: vegetarians 0/45 (H6 with 3 vegetarian mains), wheat allergy 8/24, targets above 3,000 kcal 0/8. Plans sit near the limits.
+  - The Food screen is live, with 4 API endpoints. 78 tests pass.

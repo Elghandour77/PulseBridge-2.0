@@ -10,6 +10,7 @@ from __future__ import annotations
 import datetime
 import hashlib
 import json
+import os
 import subprocess
 import sys
 import time
@@ -25,36 +26,50 @@ OUT = ROOT / "10_ML_DL_AI_Models" / "Results" / "nutrition"
 N, SEED = 300, 20261215
 
 
+_T = {}
+
+
+def run_one(k: int) -> dict:
+    """One profile: plan, independent check, and (when infeasible) the binding constraints. Runs in a worker process."""
+    if not _T:
+        _T["t"] = mp.load_tables(); _T["f"] = mp.dish_facts(_T["t"])
+        _T["p"] = mp.synthetic_profiles(N, SEED, list(_T["t"].dishes.index))
+    t, facts, p = _T["t"], _T["f"], _T["p"][k]
+    s = time.perf_counter()
+    r = mp.plan(p, t)
+    sec = time.perf_counter() - s
+    v = mp.check_plan(r, p, t, facts)
+    b = mp.diagnose(p, t) if r["status"] == "infeasible" else []
+    tg = r["target"]
+    run = {"profile": k, "status": r["status"], "stage": r["stage"], "violations": len(v), "violation_text": " | ".join(v),
+           "seconds": round(sec, 3), "solver_message": r["solver_message"], "target_kcal": round(tg["target"], 1),
+           "activity": tg["activity_level"], "plan": tg["plan"], "excluded": ";".join(r["excluded_tags"]),
+           "items_allowed": r["items_allowed"], "binding": ";".join(b)}
+    days = []
+    if r["status"] == "ok":
+        for d, tot in enumerate(mp.day_totals(r, t)):
+            days.append({"profile": k, "day": d + 1, **{c: round(x, 3) for c, x in tot.items()}, "target_kcal": round(tg["target"], 1)})
+        uses = [m["dish_id"] for day in r["plan"] for meal in day["meals"].values() for m in meal]
+        run.update(liked_uses=sum(u in p.likes for u in uses), disliked_uses=sum(u in p.dislikes for u in uses))
+    example = {"profile": k, "target": tg, "plan": r["plan"]} if r["status"] == "ok" and not p.allergies and not p.vegetarian else None
+    return {"run": run, "days": days, "binding": [{"profile": k, "constraint": h} for h in b], "example": example}
+
+
 def main():
+    from concurrent.futures import ProcessPoolExecutor
     OUT.mkdir(parents=True, exist_ok=True)
     t = mp.load_tables()
-    facts = mp.dish_facts(t)
     profiles = mp.synthetic_profiles(N, SEED, list(t.dishes.index))
-    runs, days, binding = [], [], []
-    example = None
-    for k, p in enumerate(profiles):
-        s = time.perf_counter()
-        r = mp.plan(p, t)
-        sec = time.perf_counter() - s
-        v = mp.check_plan(r, p, t, facts)
-        b = mp.diagnose(p, t) if r["status"] == "infeasible" else []
-        tg = r["target"]
-        runs.append({"profile": k, "status": r["status"], "stage": r["stage"], "violations": len(v), "violation_text": " | ".join(v),
-                     "seconds": round(sec, 3), "solver_message": r["solver_message"], "target_kcal": round(tg["target"], 1),
-                     "activity": tg["activity_level"], "plan": tg["plan"], "excluded": ";".join(r["excluded_tags"]),
-                     "items_allowed": r["items_allowed"], "binding": ";".join(b)})
-        for h in b:
-            binding.append({"profile": k, "constraint": h})
-        if r["status"] == "ok":
-            for d, tot in enumerate(mp.day_totals(r, t)):
-                days.append({"profile": k, "day": d + 1, **{c: round(x, 3) for c, x in tot.items()},
-                             "target_kcal": round(tg["target"], 1)})
-            liked = sum(m["dish_id"] in p.likes for day in r["plan"] for meal in day["meals"].values() for m in meal)
-            disliked = sum(m["dish_id"] in p.dislikes for day in r["plan"] for meal in day["meals"].values() for m in meal)
-            runs[-1].update(liked_uses=liked, disliked_uses=disliked)
-            if example is None and not p.allergies and not p.vegetarian:
-                example = {"profile": k, "target": tg, "plan": r["plan"]}
-        print(f"{k:3d} {r['status']:20s} {sec:5.2f}s viol={len(v)} {';'.join(b)}", flush=True)
+    workers = max(1, (os.cpu_count() or 2) - 4)
+    with ProcessPoolExecutor(workers) as ex:
+        res = []
+        for out in ex.map(run_one, range(N)):
+            r = out["run"]; res.append(out)
+            print(f"{r['profile']:3d} {r['status']:20s} {r['seconds']:6.2f}s viol={r['violations']} {r['binding']}", flush=True)
+    runs = [o["run"] for o in res]
+    days = [d for o in res for d in o["days"]]
+    binding = [b for o in res for b in o["binding"]]
+    example = next((o["example"] for o in res if o["example"]), None)
 
     prof = pd.DataFrame([{"profile": k, "age": p.age, "sex": "male" if p.male else "female", "height_cm": p.height_cm,
                           "weight_kg": p.weight_kg, "steps": p.steps, "allergies": ";".join(sorted(p.allergies)),
@@ -65,7 +80,7 @@ def main():
     days = pd.DataFrame(days)
     ok = runs[runs.status == "ok"]
     summary = {
-        "profiles": N, "seed": SEED,
+        "profiles": N, "seed": SEED, "parallel_workers": workers,
         "plans_returned": int((runs.status == "ok").sum()),
         "infeasible": int((runs.status == "infeasible").sum()),
         "no_solution_in_time": int((runs.status == "no_solution_in_time").sum()),
