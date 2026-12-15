@@ -1,0 +1,23 @@
+{
+ "built_at": "2026-12-15T15:48:37",
+ "sr_legacy": {
+  "release": "April 2018",
+  "licence": "CC0",
+  "zip_sha256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+  "row_counts": {
+   "food.csv": 7793,
+   "food_nutrient.csv": 644125,
+   "food_portion.csv": 14449
+  }
+ },
+ "foods_used": 52,
+ "dishes": 24,
+ "recipe_lines": 162,
+ "lines_mapped": 101,
+ "lines_left_out": 74,
+ "filled_zero": [],
+ "nutrient_gaps": [
+  "168419 fiber_g",
+  "172455 fiber_g"
+ ]
+}

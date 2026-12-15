@@ -1,0 +1,176 @@
+dish_id,src,src_text,fdc_id,description,amount,unit,portion_id,portion_text,grams,rule
+koshari,0.0,"1 large onion, sliced into thin rings",170000.0,"Onions, raw",1,,85858.0,1 large = 150 g (SR food 170000),150.0,
+koshari,1.0,Salt,,,,,,,0.0,U1
+koshari,2.0,1/3 cup all-purpose flour,168894.0,"Wheat flour, white, all-purpose, enriched, bleached",1/3,,83944.0,1 cup = 125 g (SR food 168894),41.67,
+koshari,3.0,1/2 cup cooking oil,171029.0,"Oil, corn, industrial and retail, all purpose salad or cooking",1/2,,87810.0,1 cup = 218 g (SR food 171029),109.0,U7
+koshari,4.0,Cooking oil,171029.0,"Oil, corn, industrial and retail, all purpose salad or cooking",1,,87809.0,1 tbsp = 13.6 g (SR food 171029),13.6,U1b
+koshari,5.0,"1 small onion, grated",170000.0,"Onions, raw",1,,85862.0,1 small = 70 g (SR food 170000),70.0,
+koshari,6.0,"4 garlic cloves, minced",169230.0,"Garlic, raw",4,,84480.0,1 clove = 3 g (SR food 169230),12.0,
+koshari,7.0,1 tsp ground coriander,,,,,,,0.0,U3
+koshari,8.0,1/2 -1 tsp crushed red pepper flakes (optional),,,,,,,0.0,U2
+koshari,9.0,1 can 28-oz tomato sauce,170054.0,"Tomato products, canned, sauce",28,oz,,,793.79,U5
+koshari,10.0,Salt and pepper,,,,,,,0.0,U1
+koshari,11.0,1-2 tbsp distilled white vinegar,172237.0,"Vinegar, distilled",3/2,,90136.0,1 tbsp = 14.9 g (SR food 172237),22.35,U4
+koshari,12.0,"1 1/2 cup brown lentils, picked over and well-rinsed",172420.0,"Lentils, raw",3/2,,90594.0,1 cup = 192 g (SR food 172420),288.0,
+koshari,13.0,"1 1/2 cup medium-grain rice, rinsed, soaked in water for 15 minutes, drained",168879.0,"Rice, white, medium-grain, raw, enriched",3/2,,83929.0,1 cup = 195 g (SR food 168879),292.5,
+koshari,14.0,1/2 tsp each salt and pepper,173468.0,"Salt, table",1/2,,92594.0,1 tsp = 6 g (SR food 173468),3.0,U3 (the pepper)
+koshari,15.0,1/2 tsp coriander,,,,,,,0.0,U3
+koshari,16.0,2 cups elbow pasta,169736.0,"Pasta, dry, enriched",2,,85414.0,1 cup elbows = 122 g (SR food 169736),244.0,
+koshari,17.0,Cooking oil,,,,,,,0.0,A6
+koshari,18.0,Water,,,,,,,0.0,U1
+koshari,19.0,"1 15-oz can chickpeas, rinsed, drained and warmed",175206.0,"Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, solids and liquids",15,oz,,,425.24,U6
+foul,0.0,"2 cans plain fava beans, (13 to 15 ounces each can (see notes if using dry fava beans))",173754.0,"Broadbeans (fava beans), mature seeds, canned",28,oz,,,793.79,U4
+foul,1.0,½ cup water,,,,,,,0.0,U1
+foul,2.0,Kosher salt,,,,,,,0.0,U1
+foul,3.0,½ to 1 tsp ground cumin,,,,,,,0.0,U3
+foul,4.0,"1 to 2 hot peppers, (chopped (jalapenos will work here))",168576.0,"Peppers, jalapeno, raw",3/2,,83357.0,1 pepper = 14 g (SR food 168576),21.0,U4
+foul,5.0,"2 garlic cloves, (chopped)",169230.0,"Garlic, raw",2,,84480.0,1 clove = 3 g (SR food 169230),6.0,
+foul,6.0,"1 large lemon, (juice of)",167747.0,"Lemon juice, raw",1,,81889.0,1 lemon yields = 48 g (SR food 167747),48.0,
+foul,7.0,"Extra virgin olive oil,",171413.0,"Oil, olive, salad or cooking",1,,88667.0,1 tablespoon = 13.5 g (SR food 171413),13.5,U1b
+foul,8.0,1 cup chopped parsley,170416.0,"Parsley, fresh",1,,86607.0,1 cup chopped = 60 g (SR food 170416),60.0,
+foul,9.0,"1 tomato, (diced)",170457.0,"Tomatoes, red, ripe, raw, year round average",1,,86686.0,"1 medium whole (2-3/5"" dia) = 123 g (SR food 170457)",123.0,A1
+foul,10.0,Warm (pita bread),,,,,,,0.0,U2
+foul,11.0,Sliced tomatoes,,,,,,,0.0,U2
+foul,12.0,Sliced cucumbers,,,,,,,0.0,U2
+foul,13.0,Green onions,,,,,,,0.0,U2
+foul,14.0,Olives,,,,,,,0.0,U2
+molokhia,0.0,6 cups chicken stock,174536.0,"Soup, chicken broth, ready-to-serve",6,,94531.0,1 cup = 249 g (SR food 174536),1494.0,U8
+molokhia,1.0,1 14-ounce package frozen minced molokhia ((400g)),168419.0,"Jute, potherb, raw",400,g,,,400.0,U5
+molokhia,2.0,"1 tablespoon extra virgin olive oil, (ghee, butter, or a combination)",171413.0,"Oil, olive, salad or cooking",1,,88667.0,1 tablespoon = 13.5 g (SR food 171413),13.5,A3
+molokhia,3.0,"5 large garlic cloves, (minced)",169230.0,"Garlic, raw",5,,84480.0,1 clove = 3 g (SR food 169230),15.0,
+molokhia,4.0,1 teaspoon ground coriander,,,,,,,0.0,U3
+molokhia,5.0,1 teaspoon fine salt (plus more if needed),173468.0,"Salt, table",1,,92594.0,1 tsp = 6 g (SR food 173468),6.0,
+molokhia,6.0,"Freshly ground black pepper, (to taste)",,,,,,,0.0,U3
+molokhia,7.0,"Vermecelli Rice, (to serve (optional))",,,,,,,0.0,U2
+molokhia,8.0,"Lemon wedges, (to serve (optional))",,,,,,,0.0,U2
+bissara,0.0,1 1/4 cups dried split fava beans or dried white beans ((8 ounces) ),175205.0,"Broadbeans (fava beans), mature seeds, raw",8,oz,,,226.8,"U5, A3"
+bissara,1.0,"1 medium onion, (peeled and quartered)",170000.0,"Onions, raw",1,,85860.0,"1 medium (2-1/2"" dia) = 110 g (SR food 170000)",110.0,
+bissara,2.0,"3 garlic cloves, (peeled)",169230.0,"Garlic, raw",3,,84480.0,1 clove = 3 g (SR food 169230),9.0,
+bissara,3.0,"3 cups water, (plus more if needed)",,,,,,,0.0,U1
+bissara,4.0,1 packed cup fresh dill (fronds and tender stems (1 ounce)),172233.0,"Dill weed, fresh",1,oz,,,28.35,U5
+bissara,5.0,1 packed cup fresh parsley (leaves and tender stems (1 ounce)),170416.0,"Parsley, fresh",1,oz,,,28.35,U5
+bissara,6.0,1 packed cup fresh cilantro ( leaves and tender stems (1 ounce)),169997.0,"Coriander (cilantro) leaves, raw",1,oz,,,28.35,U5
+bissara,7.0,1 teaspoon fine salt,173468.0,"Salt, table",1,,92594.0,1 tsp = 6 g (SR food 173468),6.0,
+bissara,8.0,1/2 teaspoon freshly ground black pepper,,,,,,,0.0,U3
+bissara,9.0,"3 tablespoons extra virgin olive oil, (divided)",171413.0,"Oil, olive, salad or cooking",3,,88667.0,1 tablespoon = 13.5 g (SR food 171413),40.5,
+bissara,10.0,"1 shallot, (finely sliced)",170499.0,"Shallots, raw",1,,85862.0,1 small = 70 g (SR food 170000),70.0,A2
+bissara,11.0,1/2 teaspoon Aleppo pepper ((optional)),,,,,,,0.0,U2
+moussaka,0.0,"3 small globe eggplants ((about 2 pounds), sliced into ¼-inch rounds)",169228.0,"Eggplant, raw",2,lb,,,907.18,U5
+moussaka,1.0,Kosher salt,,,,,,,0.0,U1
+moussaka,2.0,1 large yellow onion,170000.0,"Onions, raw",1,,85858.0,1 large = 150 g (SR food 170000),150.0,
+moussaka,3.0,2 green bell peppers,170427.0,"Peppers, sweet, green, raw",2,,86627.0,"1 medium (approx 2-3/4"" long, 2-1/2"" dia) = 119 g (SR food 170427)",238.0,A1
+moussaka,4.0,3 to 4 large garlic cloves,169230.0,"Garlic, raw",7/2,,84480.0,1 clove = 3 g (SR food 169230),10.5,U4
+moussaka,5.0,Extra virgin olive oil,171413.0,"Oil, olive, salad or cooking",1,,88667.0,1 tablespoon = 13.5 g (SR food 171413),13.5,U1b
+moussaka,6.0,1 pound lean ground beef,174030.0,"Beef, ground, 90% lean meat / 10% fat, raw",1,lb,,,453.59,U5
+moussaka,7.0,1 teaspoon coriander,,,,,,,0.0,U3
+moussaka,8.0,1/2 teaspoon sweet paprika,,,,,,,0.0,U3
+moussaka,9.0,1/2 teaspoon red pepper flakes,,,,,,,0.0,U3
+moussaka,10.0,Black pepper,,,,,,,0.0,U3
+moussaka,11.0,1 (28-ounce) can whole San Marzano tomatoes with their juices,170051.0,"Tomatoes, red, ripe, canned, packed in tomato juice",28,oz,,,793.79,U5
+moussaka,12.0,1/2 cup chopped fresh parsley,170416.0,"Parsley, fresh",1/2,,86607.0,1 cup chopped = 60 g (SR food 170416),30.0,
+moussaka,13.0,1/4 cup pine nuts or sliced almonds ((optional)),,,,,,,0.0,U2
+moussaka,14.0,"Pita bread (or rice, for serving (optional))",,,,,,,0.0,U2
+potato_casserole,0.0,2 tbsp Private Reserve Greek extra virgin olive oil,171413.0,"Oil, olive, salad or cooking",2,,88667.0,1 tablespoon = 13.5 g (SR food 171413),27.0,
+potato_casserole,1.0,1 cup chopped yellow onion,170000.0,"Onions, raw",1,,85855.0,"1 cup, chopped = 160 g (SR food 170000)",160.0,
+potato_casserole,2.0,"3 garlic cloves, minced",169230.0,"Garlic, raw",3,,84480.0,1 clove = 3 g (SR food 169230),9.0,
+potato_casserole,3.0,"1 lb lean organic ground beef (or ground Turkey, if you prefer)",174030.0,"Beef, ground, 90% lean meat / 10% fat, raw",1,lb,,,453.59,"U5, A3"
+potato_casserole,4.0,1 1/2 tsp ground allspice,,,,,,,0.0,U3
+potato_casserole,5.0,1 1/2 tsp coriander,,,,,,,0.0,U3
+potato_casserole,6.0,1/2 tsp sweet Spanish paprika,,,,,,,0.0,U3
+potato_casserole,7.0,Salt and pepper,,,,,,,0.0,U1
+potato_casserole,8.0,1 28-oz can peeled tomato,170051.0,"Tomatoes, red, ripe, canned, packed in tomato juice",28,oz,,,793.79,U5
+potato_casserole,9.0,1/2 cup water,,,,,,,0.0,U1
+potato_casserole,10.0,"1 1/2 lb gold potatoes, peeled and cut into wedges",170026.0,"Potatoes, flesh and skin, raw",3/2,lb,,,680.39,U5
+potato_casserole,11.0,"3 large carrots, peeled, halved length-wise, then cut into 2-inch pieces",170393.0,"Carrots, raw",3,,86558.0,"1 large (7-1/4"" to 8-/1/2"" long) = 72 g (SR food 170393)",216.0,
+potato_casserole,12.0,"1 green bell pepper, cored and sliced into wide strips",170427.0,"Peppers, sweet, green, raw",1,,86627.0,"1 medium (approx 2-3/4"" long, 2-1/2"" dia) = 119 g (SR food 170427)",119.0,A1
+potato_casserole,13.0,Salt and pepper,,,,,,,0.0,U1
+potato_casserole,14.0,3/4 tsp allspice,,,,,,,0.0,U3
+potato_casserole,15.0,3/4 tsp coriander,,,,,,,0.0,U3
+potato_casserole,16.0,Water,,,,,,,0.0,U1
+potato_casserole,17.0,1/2 cup chopped fresh parsley,170416.0,"Parsley, fresh",1/2,,86607.0,1 cup chopped = 60 g (SR food 170416),30.0,
+peas_stew,0.0,Private Reserve Extra Virgin Olive Oil,171413.0,"Oil, olive, salad or cooking",1,,88667.0,1 tablespoon = 13.5 g (SR food 171413),13.5,U1b
+peas_stew,1.0,"1 medium yellow onion, chopped",170000.0,"Onions, raw",1,,85860.0,"1 medium (2-1/2"" dia) = 110 g (SR food 170000)",110.0,
+peas_stew,2.0,"1 garlic clove, minced",169230.0,"Garlic, raw",1,,84480.0,1 clove = 3 g (SR food 169230),3.0,
+peas_stew,3.0,"3 carrots, chopped or diced small",170393.0,"Carrots, raw",3,,86559.0,1 medium = 61 g (SR food 170393),183.0,A1
+peas_stew,4.0,1 lb frozen sweet peas,170016.0,"Peas, green, frozen, unprepared (Includes foods for USDA's Food Distribution Program)",1,lb,,,453.59,U5
+peas_stew,5.0,Salt,,,,,,,0.0,U1
+peas_stew,6.0,1 tsp coriander,,,,,,,0.0,U3
+peas_stew,7.0,1/2 tsp black pepper,,,,,,,0.0,U3
+peas_stew,8.0,1/2 tsp sweet Spanish paprika,,,,,,,0.0,U3
+peas_stew,9.0,15-oz can tomato sauce,170054.0,"Tomato products, canned, sauce",15,oz,,,425.24,U5
+peas_stew,10.0,2 cups quality vegetable broth,171583.0,"Soup, vegetable broth, ready to serve",2,,89026.0,1 cup = 221 g (SR food 171583),442.0,U8
+peas_stew,11.0,"Fresh parsley for garnish, optional",,,,,,,0.0,U2
+peas_stew,12.0,"jalapeno peppers for garnish, optional",,,,,,,0.0,U2
+peas_stew,13.0,Lebanese rice recipe,,,,,,,0.0,U2
+peas_stew,14.0,Fattoush salad or simple Mediterranean salad,,,,,,,0.0,U2
+peas_stew,15.0,Roasted red pepper hummus or,,,,,,,0.0,U2
+peas_stew,16.0,Mezze platter,,,,,,,0.0,U2
+beid_mezalil,0.0,"6 large eggs, (more as needed)",173424.0,"Egg, whole, cooked, hard-boiled",6,,92500.0,1 large = 50 g (SR food 173424),300.0,
+beid_mezalil,1.0,Kosher salt and black pepper,,,,,,,0.0,U1
+beid_mezalil,2.0,2 tablespoons ghee or butter,173412.0,"Butter oil, anhydrous",2,,92464.0,1 tbsp = 12.8 g (SR food 173412),25.6,A3
+beid_mezalil,3.0,"1 tablespoon Extra virgin olive oil, (optional)",,,,,,,0.0,U2
+beid_mezalil,4.0,"Sliced vegetables, or",,,,,,,0.0,U2
+beid_mezalil,5.0,"Kalamata olives, (optional)",,,,,,,0.0,U2
+beid_mezalil,6.0,"Feta cheese, (optional)",,,,,,,0.0,U2
+hawawshi,0.0,1 large yellow onion (quartered),170000.0,"Onions, raw",1,,85858.0,1 large = 150 g (SR food 170000),150.0,
+hawawshi,1.0,2 garlic cloves,169230.0,"Garlic, raw",2,,84480.0,1 clove = 3 g (SR food 169230),6.0,
+hawawshi,2.0,1 green bell pepper (cored and cut into large chunks),170427.0,"Peppers, sweet, green, raw",1,,86627.0,"1 medium (approx 2-3/4"" long, 2-1/2"" dia) = 119 g (SR food 170427)",119.0,A1
+hawawshi,3.0,1 jalapeno (halved and seeded (leave some of the seed if you like heat)),168576.0,"Peppers, jalapeno, raw",1,,83357.0,1 pepper = 14 g (SR food 168576),14.0,
+hawawshi,4.0,½ ounce fresh parsley (stems trimmed (cut most of the stem but leave some for extra flavor)),170416.0,"Parsley, fresh",1/2,oz,,,14.17,U5
+hawawshi,5.0,2 lbs lean ground beef,174030.0,"Beef, ground, 90% lean meat / 10% fat, raw",2,lb,,,907.18,U5
+hawawshi,6.0,3 tbsp tomato paste,170459.0,"Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",3,,86698.0,1 tbsp = 16 g (SR food 170459),48.0,
+hawawshi,7.0,Kosher salt,,,,,,,0.0,U1
+hawawshi,8.0,Extra virgin olive oil,171413.0,"Oil, olive, salad or cooking",1,,88667.0,1 tablespoon = 13.5 g (SR food 171413),13.5,U1b
+hawawshi,9.0,6 loaves of pita bread (you need the kind with pockets),174915.0,"Bread, pita, white, enriched",6,,95146.0,"1 pita, large (6-1/2"" dia) = 60 g (SR food 174915)",360.0,A1
+hawawshi,10.0,1 tsp coriander,,,,,,,0.0,U3
+hawawshi,11.0,1 tsp allspice,,,,,,,0.0,U3
+hawawshi,12.0,1 tsp paprika,,,,,,,0.0,U3
+hawawshi,13.0,1 tsp black pepper,,,,,,,0.0,U3
+hawawshi,14.0,½ tsp cumin,,,,,,,0.0,U3
+hawawshi,15.0,3/4 tsp cardamom,,,,,,,0.0,U3
+hawawshi,16.0,¼ tsp cinnamon,,,,,,,0.0,U3
+bamya,0.0,Extra virgin olive oil,171413.0,"Oil, olive, salad or cooking",1,,88667.0,1 tablespoon = 13.5 g (SR food 171413),13.5,U1b
+bamya,1.0,"1 small onion, (chopped (1 cup chopped onion))",170000.0,"Onions, raw",1,,85862.0,1 small = 70 g (SR food 170000),70.0,A4
+bamya,2.0,"4 garlic cloves, (minced)",169230.0,"Garlic, raw",4,,84480.0,1 clove = 3 g (SR food 169230),12.0,
+bamya,3.0,2 small green chiles such as jalapeno (chopped),168576.0,"Peppers, jalapeno, raw",2,,83357.0,1 pepper = 14 g (SR food 168576),28.0,
+bamya,4.0,"1 pound frozen or fresh cut okra (sliced into rounds (or small whole okra, trimmed) )",169262.0,"Okra, frozen, unprepared",1,lb,,,453.59,"U5, A3"
+bamya,5.0,Salt and pepper,,,,,,,0.0,U1
+bamya,6.0,1 teaspoon ground allspice,,,,,,,0.0,U3
+bamya,7.0,1/2 teaspoon coriander,,,,,,,0.0,U3
+bamya,8.0,1/2 teaspoon paprika,,,,,,,0.0,U3
+bamya,9.0,1 1/2 cup crushed tomatoes,170501.0,"Tomatoes, crushed, canned",3/2,,86769.0,0.5 cup = 121 g (SR food 170501),363.0,
+bamya,10.0,1/2 cup water,,,,,,,0.0,U1
+bamya,11.0,"1 tomato, (sliced into rounds)",170457.0,"Tomatoes, red, ripe, raw, year round average",1,,86686.0,"1 medium whole (2-3/5"" dia) = 123 g (SR food 170457)",123.0,A1
+bamya,12.0,Juice of 1/2 lime (more to your liking),168156.0,"Lime juice, raw",1/2,,82574.0,1 lime yields = 44 g (SR food 168156),22.0,
+rice_vermicelli,0.0,2 cups long grain or medium grain rice,168877.0,"Rice, white, long-grain, regular, raw, enriched",2,,83927.0,1 cup = 185 g (SR food 168877),370.0,A3
+rice_vermicelli,1.0,Water,,,,,,,0.0,U1
+rice_vermicelli,2.0,1 cup broken vermicelli pasta,169736.0,"Pasta, dry, enriched",1,,85412.0,1 cup spaghetti = 91 g (SR food 169736),91.0,A2
+rice_vermicelli,3.0,2 1/2 tbsp olive oil,171413.0,"Oil, olive, salad or cooking",5/2,,88667.0,1 tablespoon = 13.5 g (SR food 171413),33.75,
+rice_vermicelli,4.0,Salt,,,,,,,0.0,U1
+rice_vermicelli,5.0,"1/2 cup toasted pine nuts, (optional to finish)",,,,,,,0.0,U2
+lentil_soup,0.0,5 tablespoons extra virgin olive oil,171413.0,"Oil, olive, salad or cooking",5,,88667.0,1 tablespoon = 13.5 g (SR food 171413),67.5,
+lentil_soup,1.0,"1 medium yellow onion, (chopped)",170000.0,"Onions, raw",1,,85860.0,"1 medium (2-1/2"" dia) = 110 g (SR food 170000)",110.0,
+lentil_soup,2.0,"3 garlic cloves, (minced, divided)",169230.0,"Garlic, raw",3,,84480.0,1 clove = 3 g (SR food 169230),9.0,
+lentil_soup,3.0,"2 to 3 carrots, (peeled and chopped)",170393.0,"Carrots, raw",5/2,,86559.0,1 medium = 61 g (SR food 170393),152.5,"U4, A1"
+lentil_soup,4.0,"1 medium russet potato, (peeled and small diced or chopped)",170027.0,"Potatoes, russet, flesh and skin, raw (Includes foods for USDA's Food Distribution Program)",1,,85923.0,"1 Potato medium (2-1/4"" to 3-1/4"" dia) = 213 g (SR food 170027)",213.0,
+lentil_soup,5.0,Kosher salt,,,,,,,0.0,U1
+lentil_soup,6.0,2 tablespoons tomato paste,170459.0,"Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",2,,86698.0,1 tbsp = 16 g (SR food 170459),32.0,
+lentil_soup,7.0,6 cups low-sodium vegetable broth,171583.0,"Soup, vegetable broth, ready to serve",6,,89026.0,1 cup = 221 g (SR food 171583),1326.0,U8
+lentil_soup,8.0,"2 teaspoons Aleppo pepper, (divided)",,,,,,,0.0,U3
+lentil_soup,9.0,1 teaspoon cumin,,,,,,,0.0,U3
+lentil_soup,10.0,½ teaspoon coriander,,,,,,,0.0,U3
+lentil_soup,11.0,"1 cup red lentils, (picked over and rinsed)",174284.0,"Lentils, pink or red, raw",1,,94081.0,1 cup = 192 g (SR food 174284),192.0,
+lentil_soup,12.0,"1 large lemon, (cut into wedges)",,,,,,,0.0,U2
+bread_baladi,,,174916.0,"Bread, pita, whole-wheat",1,,95148.0,"1 pita, large (6-1/2"" dia) = 64 g (SR food 174916)",64.0,
+white_cheese,,,173420.0,"Cheese, feta",2,,92490.0,1 oz = 28.35 g (SR food 173420),56.7,
+yogurt,,,171284.0,"Yogurt, plain, whole milk",1,,88362.0,1 container (6 oz) = 170 g (SR food 171284),170.0,
+boiled_eggs,,,173424.0,"Egg, whole, cooked, hard-boiled",2,,92500.0,1 large = 50 g (SR food 173424),100.0,
+taameya,,,172455.0,"Falafel, home-prepared",4,,90653.0,"1 patty (approx 2-1/4"" dia) = 17 g (SR food 172455)",68.0,
+grilled_tilapia,,,175177.0,"Fish, tilapia, cooked, dry heat",1,,95804.0,1 fillet = 87 g (SR food 175177),87.0,
+roast_chicken,,,171477.0,"Chicken, broilers or fryers, breast, meat only, cooked, roasted",1/2,,88819.0,"0.5 breast, bone and skin removed = 86 g (SR food 171477)",86.0,
+orange,,,169097.0,"Oranges, raw, all commercial varieties",1,,84230.0,"1 fruit (2-5/8"" dia) = 131 g (SR food 169097)",131.0,
+guava,,,173044.0,"Guavas, common, raw",2,,91859.0,"1 fruit, without refuse = 55 g (SR food 173044)",110.0,
+dates,,,171726.0,"Dates, deglet noor",3,,89265.0,"1 date, pitted = 7.1 g (SR food 171726)",21.3,
+apple,,,171688.0,"Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",1,,89193.0,"1 medium (3"" dia) = 182 g (SR food 171688)",182.0,
+green_salad,,,170457.0,"Tomatoes, red, ripe, raw, year round average",1,,86686.0,"1 medium whole (2-3/5"" dia) = 123 g (SR food 170457)",123.0,
+green_salad,,,168409.0,"Cucumber, with peel, raw",1/2,,83050.0,"1 cucumber (8-1/4"") = 301 g (SR food 168409)",150.5,

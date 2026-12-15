@@ -111,3 +111,19 @@ Every plan is checked by an **independent checker**: it recomputes the nutrients
   - Random allergies, G6PD and vegetarian flags.
 - **Done when:** zero hard-constraint violations in all returned plans, and every infeasible profile is reported as infeasible, never as a plan.
 - **Reported:** the share of profiles that are infeasible, and which constraint binds.
+
+## 6. Amendments
+
+These were made while the dish table was being built (2026-12-15). They were committed before any optimizer run or constraint test. They only cover cases the source recipes raised and that §2 did not settle.
+
+| Id | Amendment |
+|---|---|
+| A1 | When the size is not given, the SR "medium" portion is used. When SR has no medium portion, the larger one is used (pita: "large"). |
+| A2 | When SR has no portion for the stated unit, the closest SR portion is used, and the dish table says so:<ul><li>1 shallot → the SR "1 small" onion portion (70 g);</li><li>1 cup broken vermicelli → the SR "1 cup spaghetti" pasta portion (91 g).</li></ul> |
+| A3 | "X or Y" uses the first one named. Examples: ghee, not butter; long-grain rice; beef, not turkey; frozen okra; split fava beans; olive oil, not ghee, for molokhia. |
+| A4 | When a line gives two measures and neither is a weight, the first is used. Example: "1 small onion (1 cup chopped)" counts as 1 small onion. |
+| A5 | Fetched but **not used**:<ul><li>the Egyptian fried fish sandwich: its frying oil has no amount (U1b);</li><li>shakshuka and baba ganoush: the source labels them Tunisian or Middle Eastern.</li></ul> |
+| A6 | When one recipe has several oil lines with no amount, they share the single tablespoon of U1b. It is counted once. |
+| A7 | The serving sizes of single foods are our design choices: 1 loaf, 2 oz cheese, 6 oz yogurt, 2 eggs, 4 taameya, 1 fillet, half a breast, 1 orange, 2 guavas, 3 dates, 1 apple. So is the meal-slot list of each item. |
+| A8 | SR Legacy has no fiber value for "Jute, potherb, raw" (168419) or "Falafel, home-prepared" (172455). Their fiber counts as 0 g. This is a lower bound, so H4 (fiber minimum) is checked conservatively. No other nutrient used by a hard constraint is missing. |
+| A9 | Composite SR foods whose ingredients are not listed are tagged "unknown":<ul><li>chicken broth ready-to-serve (174536);</li><li>vegetable broth ready-to-serve (171583);</li><li>falafel (172455).</li></ul>A dish containing one of them is excluded whenever any allergy or G6PD is set. |

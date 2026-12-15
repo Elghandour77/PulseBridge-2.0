@@ -1,0 +1,131 @@
+{
+ "source": "pb2_h: gold.dim_level (keys 55-66) JOIN gold.dim_measure; meta.cleaning_rule E1, E2, D1",
+ "exported_at": "2026-12-15T15:48:37",
+ "levels": [
+  {
+   "level_key": 55,
+   "measure": "Activity level (from steps)",
+   "level": "sedentary",
+   "low": null,
+   "high": 5000.0,
+   "factor": 1.2,
+   "meaning": "Under 5,000 steps a day: sedentary; calories needed = resting calories x 1.2",
+   "source": "Steps: Tudor-Locke C, Bassett DR. How many steps/day are enough? Sports Med 2004;34(1):1-8. Factor: the usual activity multiplier, paired with the step group by PulseBridge (our rule)"
+  },
+  {
+   "level_key": 56,
+   "measure": "Activity level (from steps)",
+   "level": "low_active",
+   "low": 5000.0,
+   "high": 7500.0,
+   "factor": 1.375,
+   "meaning": "5,000 to 7,499 steps: low active; resting calories x 1.375",
+   "source": "Steps: Tudor-Locke C, Bassett DR. How many steps/day are enough? Sports Med 2004;34(1):1-8. Factor: the usual activity multiplier, paired with the step group by PulseBridge (our rule)"
+  },
+  {
+   "level_key": 57,
+   "measure": "Activity level (from steps)",
+   "level": "somewhat_active",
+   "low": 7500.0,
+   "high": 10000.0,
+   "factor": 1.55,
+   "meaning": "7,500 to 9,999 steps: somewhat active; resting calories x 1.55",
+   "source": "Steps: Tudor-Locke C, Bassett DR. How many steps/day are enough? Sports Med 2004;34(1):1-8. Factor: the usual activity multiplier, paired with the step group by PulseBridge (our rule)"
+  },
+  {
+   "level_key": 58,
+   "measure": "Activity level (from steps)",
+   "level": "active",
+   "low": 10000.0,
+   "high": null,
+   "factor": 1.725,
+   "meaning": "10,000 steps a day or more: active; resting calories x 1.725",
+   "source": "Steps: Tudor-Locke C, Bassett DR. How many steps/day are enough? Sports Med 2004;34(1):1-8. Factor: the usual activity multiplier, paired with the step group by PulseBridge (our rule)"
+  },
+  {
+   "level_key": 59,
+   "measure": "Calorie plan (from BMI)",
+   "level": "keep_weight",
+   "low": null,
+   "high": 25.0,
+   "factor": 0.0,
+   "meaning": "BMI below 25: eat about the calories needed",
+   "source": "NHLBI. Clinical Guidelines on the Identification, Evaluation, and Treatment of Overweight and Obesity in Adults. NIH Publication 98-4083, 1998"
+  },
+  {
+   "level_key": 60,
+   "measure": "Calorie plan (from BMI)",
+   "level": "lose_weight",
+   "low": 25.0,
+   "high": null,
+   "factor": -500.0,
+   "meaning": "BMI 25 or more: eat 500 kcal a day less than needed (about half a kilo a week)",
+   "source": "NHLBI. Clinical Guidelines on the Identification, Evaluation, and Treatment of Overweight and Obesity in Adults. NIH Publication 98-4083, 1998"
+  },
+  {
+   "level_key": 61,
+   "measure": "Sodium (salt)",
+   "level": "within",
+   "low": null,
+   "high": 2300.0,
+   "factor": null,
+   "meaning": "Less than 2,300 mg of sodium (salt) a day",
+   "source": "U.S. Department of Agriculture and U.S. Department of Health and Human Services. Dietary Guidelines for Americans, 2020-2025. 9th edition, 2020"
+  },
+  {
+   "level_key": 62,
+   "measure": "Sodium (salt)",
+   "level": "above",
+   "low": 2300.0,
+   "high": null,
+   "factor": null,
+   "meaning": "2,300 mg of sodium a day or more: too much salt",
+   "source": "U.S. Department of Agriculture and U.S. Department of Health and Human Services. Dietary Guidelines for Americans, 2020-2025. 9th edition, 2020"
+  },
+  {
+   "level_key": 63,
+   "measure": "Fiber for every 1,000 kcal",
+   "level": "low",
+   "low": null,
+   "high": 14.0,
+   "factor": null,
+   "meaning": "Less than 14 g of fiber for every 1,000 kcal eaten",
+   "source": "U.S. Department of Agriculture and U.S. Department of Health and Human Services. Dietary Guidelines for Americans, 2020-2025. 9th edition, 2020"
+  },
+  {
+   "level_key": 64,
+   "measure": "Fiber for every 1,000 kcal",
+   "level": "enough",
+   "low": 14.0,
+   "high": null,
+   "factor": null,
+   "meaning": "14 g of fiber or more for every 1,000 kcal",
+   "source": "U.S. Department of Agriculture and U.S. Department of Health and Human Services. Dietary Guidelines for Americans, 2020-2025. 9th edition, 2020"
+  },
+  {
+   "level_key": 65,
+   "measure": "Saturated fat, share of calories",
+   "level": "within",
+   "low": null,
+   "high": 10.0,
+   "factor": null,
+   "meaning": "Saturated fat under 10 % of the calories",
+   "source": "U.S. Department of Agriculture and U.S. Department of Health and Human Services. Dietary Guidelines for Americans, 2020-2025. 9th edition, 2020"
+  },
+  {
+   "level_key": 66,
+   "measure": "Saturated fat, share of calories",
+   "level": "above",
+   "low": 10.0,
+   "high": null,
+   "factor": null,
+   "meaning": "Saturated fat 10 % of the calories or more: too much",
+   "source": "U.S. Department of Agriculture and U.S. Department of Health and Human Services. Dietary Guidelines for Americans, 2020-2025. 9th edition, 2020"
+  }
+ ],
+ "rules": {
+  "D1": "Diet shares: protein and carbohydrate give 4 kcal per gram, fat 9; fiber per 1,000 kcal = fiber / kcal x 1,000",
+  "E1": "kcal_need = resting calories (Mifflin-St Jeor 1990: 10 x kg + 6.25 x cm - 5 x age, +5 men, -161 women) x the activity factor of the average steps",
+  "E2": "kcal_target = kcal_need + the calorie change of the BMI level (0, or -500 kcal when BMI is 25 or more)"
+ }
+}
