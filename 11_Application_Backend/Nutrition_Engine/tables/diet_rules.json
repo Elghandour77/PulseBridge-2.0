@@ -1,6 +1,6 @@
 {
  "source": "pb2_h: gold.dim_level (keys 55-66) JOIN gold.dim_measure; meta.cleaning_rule E1, E2, D1",
- "exported_at": "2026-12-15T15:48:37",
+ "exported_at": "2026-12-15T15:52:40",
  "levels": [
   {
    "level_key": 55,

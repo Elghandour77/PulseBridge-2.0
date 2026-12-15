@@ -150,7 +150,7 @@ def main():
         dtags = sorted({t for f in L.fdc_id for t in tags[int(f)]})
         url = src[d["source"]]["url"] if d["kind"] == "recipe" else ""
         out.append({"dish_id": d["id"], "kind": d["kind"], "name_en": d["name_en"], "name_ar": d["name_ar"],
-                    "slots": ";".join(d["slots"]), "main": d["main"], "servings": servings,
+                    "slots": ";".join(d["slots"]), "main": d["main"], "role": d["role"], "servings": servings,
                     "serving_g": round(L.grams.sum() / servings, 1), **{c: round(float(per[c]), 3) for c in cols},
                     "tags": ";".join(dtags), "has_gap": any(int(f) in {g_ for g_, _ in gaps} for f in L.fdc_id),
                     "label": d.get("label", ""), "source_url": url})
