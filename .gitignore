@@ -24,5 +24,3 @@ __pycache__/
 
 # App 2.0: fitted-model cache (rebuilt from the training snapshot)
 11_Application_Backend/Backend/.cache/
-# local editor/preview settings
-.claude/
