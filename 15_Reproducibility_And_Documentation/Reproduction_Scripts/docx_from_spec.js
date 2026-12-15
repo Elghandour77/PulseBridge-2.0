@@ -49,7 +49,7 @@ for (const b of spec.blocks) {
   }
 }
 
-const doc = new Document({
+const doc = new Document({ creator: "PulseBridge team", lastModifiedBy: "PulseBridge team", title: spec.title || "PulseBridge report",
   styles: {
     default: { document: { run: { font: FONT, size: 21 } } },
     paragraphStyles: [
