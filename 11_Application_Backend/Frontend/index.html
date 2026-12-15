@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>PulseBridge 2.0</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <div class="col">
+    <header class="topbar">
+      <div class="brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h4l2-6 4 12 3-8 2 2h5"/></svg><span id="brandName">PulseBridge 2.0</span></div>
+      <button class="lang" id="langBtn" type="button">English</button>
+    </header>
+
+    <section role="tabpanel" id="panel-check" aria-labelledby="tab-check"></section>
+    <section role="tabpanel" id="panel-study" aria-labelledby="tab-study" hidden></section>
+    <section role="tabpanel" id="panel-trust" aria-labelledby="tab-trust" hidden></section>
+    <section role="tabpanel" id="panel-food" aria-labelledby="tab-food" hidden></section>
+  </div>
+</main>
+<nav class="tabs"><div class="tabbar" role="tablist" id="tabbar"></div></nav>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

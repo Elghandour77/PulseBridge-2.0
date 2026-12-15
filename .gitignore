@@ -21,3 +21,8 @@ __pycache__/
 12_Paper_Draft/source/build/
 12_Paper_Draft/IEEE_Word/*.docx
 12_Paper_Draft/PDF/*.pdf
+
+# App 2.0: fitted-model cache (rebuilt from the training snapshot)
+11_Application_Backend/Backend/.cache/
+# local editor/preview settings
+.claude/

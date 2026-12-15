@@ -69,17 +69,18 @@ class Rules:
     plausible: dict                     # measure -> (low, high)
     levels: pd.DataFrame                # columns: measure, level, severity, sex, low, high
     comes_from: dict = field(default_factory=dict)   # measure -> Bronze column text
+    units: dict = field(default_factory=dict)        # measure -> unit (meta.measure)
 
 
 def load_rules(db: str = "pb2_h") -> Rules:
     import pyodbc
     cn = pyodbc.connect(rf"DRIVER={{ODBC Driver 17 for SQL Server}};SERVER=localhost\SQLEXPRESS;DATABASE={db};Trusted_Connection=yes")
-    m = pd.read_sql("SELECT measure, plausible_low, plausible_high, comes_from FROM meta.measure", cn)
-    lv = pd.read_sql("SELECT m.measure, l.level, l.severity, l.sex, l.low, l.high FROM gold.dim_level l "
+    m = pd.read_sql("SELECT measure, unit, plausible_low, plausible_high, comes_from FROM meta.measure", cn)
+    lv = pd.read_sql("SELECT m.measure, l.level, l.severity, l.sex, l.low, l.high, l.age_from, l.age_to, l.meaning, l.source FROM gold.dim_level l "
                      "JOIN gold.dim_measure m ON m.measure_key = l.measure_key", cn)
     cn.close()
     rng = {r.measure: (float(r.plausible_low), float(r.plausible_high)) for r in m.itertuples() if pd.notna(r.plausible_low)}
-    return Rules(rng, lv, dict(zip(m.measure, m.comes_from)))
+    return Rules(rng, lv, dict(zip(m.measure, m.comes_from)), dict(zip(m.measure, m.unit)))
 
 
 def _pipe():
