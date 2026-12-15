@@ -302,7 +302,12 @@ def lineage():
               {"h1": "4. Transformation rules"},
               {"table": {"head": ["Rule", "Layer", "Table", "Action", "Rule text"], "widths": [4, 6, 10, 6, 40],
                          "rows": rules[["rule_id", "layer", "table_name", "action", "rule_text"]].astype(str).values.tolist()}},
-              {"h1": "5. Row reconciliation, Bronze to Silver"},
+              {"h1": "5. Lineage of the flattened Gold dataset (the files given to the models)"},
+              {"p": "Every column of 05_Flatten_Gold_Dataset/Final_Datasets/study_a_*.csv, with its role in the models and the source file, "
+                    "Gold table and rules it comes from (from the mapping in section 3)."},
+              {"table": {"head": ["Column", "Role", "Unit", "Original file", "Gold source", "Rules"], "widths": [10, 12, 6, 14, 14, 8],
+                         "rows": flat_rows(full)}},
+              {"h1": "6. Row reconciliation, Bronze to Silver"},
               {"p": "Every Bronze row is accounted for: kept in Silver, not applicable, outside the study (age 20-79), duplicate, or rejected with a "
                     "logged reason. A balance of 0 means nothing was lost."}]
     for db, r in rec.items():
@@ -316,6 +321,41 @@ def lineage():
     bad = {db: int((r.balance != 0).sum()) for db, r in rec.items()}
     print("lineage:", len(full), "mapped features; reconciliation rows with balance != 0:", bad)
     return full, rules, rec
+
+
+FLAT_TO_MEASURE = {"bmi": "bmi", "waist_cm": "waist", "avg_steps": "steps", "steps_sd": "steps", "weekend_ratio": "steps", "min_steps": "steps",
+                   "avg_sleep_hours": "sleep_hours", "sodium_mg": "sodium", "fiber_per_1000kcal": "fiber_per_1000kcal", "sat_fat_pct": "sat_fat_pct",
+                   "sugar_hba1c": "sugar_hba1c", "cholesterol": "cholesterol", "hdl": "hdl", "egfr": "egfr", "urine_acr": "urine_acr",
+                   "hemoglobin": "hemoglobin", "systolic_bp": "systolic_bp", "diastolic_bp": "diastolic_bp",
+                   "t_diabetes": "t_diabetes / hidden_high_sugar", "t_high_cholesterol": "t_high_cholesterol", "t_high_bp": "t_high_bp",
+                   "t_kidney_disease": "t_kidney_disease", "t_metabolic_syndrome": "t_metabolic_syndrome", "t_died": "t_died",
+                   "t_low_hdl": "hdl", "t_anemia": "hemoglobin"}
+RHYTHM_COLS = {"n_days", "peak30", "peak1", "min_100", "min_1_19", "active_min", "IS", "IV", "RA", "M10_start", "L5_start",
+               "first_step_hour_sd", "day_profile_corr"}
+
+
+def flat_rows(full):
+    dd = pd.read_csv(ROOT / "05_Flatten_Gold_Dataset" / "Data_Dictionary" / "study_a_dictionary.csv")
+    m = full.set_index("measure")
+    out = []
+    for r in dd.itertuples():
+        key = "rhythm features (12)" if r.column in RHYTHM_COLS else FLAT_TO_MEASURE.get(r.column)
+        if key in m.index:
+            x = m.loc[key]
+            out.append([r.column, r.role, str(r.unit), x.original_file, x.gold, x.rules])
+        elif r.column in ("age", "male"):
+            out.append([r.column, r.role, str(r.unit), "DEMO_H/_G.XPT", "gold.dim_person", "range check (Business_Rules)"])
+        elif r.column in ("kcal_eaten", "sugar_g", "carbs_pct", "protein_pct"):
+            out.append([r.column, r.role, str(r.unit), "DR1TOT_H/_G.XPT", "gold.fact_food_day", "F1 F2"])
+        elif r.column.startswith("told_"):
+            out.append([r.column, r.role, str(r.unit), "DIQ/BPQ/KIQ_U _H/_G.XPT", "gold.person_summary", "-"])
+        elif r.column in ("cycle", "person_id"):
+            out.append([r.column, r.role, str(r.unit), "DEMO_H/_G.XPT", "gold.dim_person", "-"])
+        elif r.column in ("SEQN", "RIDRETH3", "WTMEC2YR"):
+            out.append([r.column, r.role, str(r.unit), "DEMO_H/_G.XPT", "added by study_a.py", "-"])
+        else:
+            out.append([r.column, r.role, str(r.unit), "see meaning", "gold.vw_ml_features", str(r.meaning)[:60]])
+    return out
 
 
 # ---------------------------------------------------------------- 4. Descriptive reports (Gold)

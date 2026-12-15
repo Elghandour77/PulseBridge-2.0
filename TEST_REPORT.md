@@ -2,7 +2,7 @@
 
 **Run:** 2026-12-15, by `15_Reproducibility_And_Documentation/Reproduction_Scripts/run_final_checks.py`, with Python 3.12.3.
 
-**Result: 84 passed, 0 failed, 0 skipped** in 258 seconds.
+**Result: 84 passed, 0 failed, 0 skipped** in 1397 seconds.
 
 | Test file | What it covers | Passed | Failed | Skipped |
 |---|---|---|---|---|

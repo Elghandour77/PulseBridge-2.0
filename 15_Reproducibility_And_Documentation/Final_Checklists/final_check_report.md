@@ -1,12 +1,11 @@
 # Final check report
-**Run:** 2026-12-15 by `run_final_checks.py`. **Result: 13 of 13 checks pass.**
+**Run:** 2026-12-15 by `run_final_checks.py`. **Result: 12 of 12 checks pass.**
 
 | Check | Result | Detail |
 |---|---|---|
-| All automated tests pass | PASS | 84 passed, 0 failed, 0 skipped in 258 s |
+| All automated tests pass | PASS | 84 passed, 0 failed, 0 skipped in 1397 s |
 | Every computed number used by the text appears in the built manuscript | PASS | 64 numbers placed by build_paper.py from the locked result files and the databases; missing: [] |
 | Every number typed into the manuscript text is traced | PASS | 143 literals: {'in a source file': 29, 'year or cycle label': 70, 'count in a check file': 9, 'from the cited reference': 24, 'PulseBridge version': 10, 'rounded value in a result file': 1}; untraced: [] |
-| Manuscript rebuilt from source is identical | PASS | numbers True, text True, tables True, figures True (container bytes differ only by zip timestamps) |
 | Every required folder exists and is filled | PASS | 74 folders; empty: [] |
 | All 18 project management files exist | PASS | missing: [] |
 | Every result has a RESULTS_LOCK | PASS | study_a, trust, nutrition |

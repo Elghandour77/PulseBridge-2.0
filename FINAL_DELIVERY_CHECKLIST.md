@@ -23,6 +23,8 @@ The automatic part is run by `15_Reproducibility_And_Documentation/Reproduction_
 |---|---|---|
 | 11 | Word reports (lineage, Gold descriptive) open and render | Converted to PDF with Word: 7 and 11 pages; pages looked at |
 | 12 | Lineage and EDA figures readable, no overlapping labels | Looked at; legend moved and a cut axis labelled after the first look |
+| 17 | Raw folder holds the data as CSV (as the delivery sheet asks) | 46 NHANES CSVs in `Dataset_01/CSV`, `Dataset_02/CSV`; hashes match the landing manifest |
+| 18 | Data lineage report covers the flattened Gold dataset column by column | Section 5 of `PulseBridge2_Data_Lineage.docx` (10 pages) |
 | 13 | App runs; Food screen shows the locked test report | Checked in the browser |
 | 14 | Paper author block has no placeholders left | Checked in the built `.docx` |
 | 15 | Negative results are reported, not hidden | Study A H1 not confirmed; S1 risk ordering failed; S2 vegetarians 0/45, wheat allergy 8/24, > 3,000 kcal 0/8 |
@@ -33,7 +35,7 @@ The automatic part is run by `15_Reproducibility_And_Documentation/Reproduction_
 | # | Item | Why it is open |
 |---|---|---|
 | O1 | Does the university need its own ethics approval for secondary analysis of public data? | Only the supervisor can confirm |
-| O2 | Students workbook in the handed-in copy | Kept outside the repository by rule; add it to `13_…/Students_Information` in the final handed-in folder only |
+| O2 | Students workbook | Done: placed in `13_…/Students_Information` of the delivery folder, kept out of git |
 | O3 | 26 of 47 cited references are not held as PDF | Listed with DOI in `13_…/REFERENCES_PDF_STATUS.csv`; download needs permission and may need library access |
 | O4 | EDA notebook saved without outputs | The Jupyter kernel failed to start here; the same code ran with Python |
 | O5 | No clinician review, no usability study | Out of scope for 2.0; in `IMPLEMENTATION_ROADMAP.md` |
