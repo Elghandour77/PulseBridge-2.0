@@ -1,0 +1,27 @@
+flowchart LR
+  subgraph S[Sources]
+    CDC[CDC NHANES XPT files<br/>2013-14 and 2011-12]
+    PN[PhysioNet minute steps]
+    NCHS[NCHS mortality .dat]
+    GL[Guideline table<br/>cited rows]
+  end
+  L[Landing CSV<br/>hash-checked manifest]
+  B[(bronze<br/>text, as delivered)]
+  SV[(silver<br/>typed, cleaned, rejects logged)]
+  G[(gold<br/>star schema + person_summary)]
+  R[gold.person_rhythm]
+  V[gold.vw_study_a]
+  F[05 Final_Datasets<br/>frozen CSV snapshots]
+  M[Study A models<br/>train 2013-14, test 2011-12 once]
+  T[S1 trust layer]
+  N[S2 meal planner<br/>+ USDA SR Legacy]
+  APP[App 2.0]
+  CDC --> L --> B
+  NCHS --> L
+  GL --> B
+  PN --> B
+  B -->|C, F, K, O, P, W rules| SV -->|A, D, E, H, K, L, M rules| G
+  B --> R --> V
+  G --> V --> F --> M
+  G --> T --> APP
+  G -->|levels 55-66, rules E1 E2 D1| N --> APP

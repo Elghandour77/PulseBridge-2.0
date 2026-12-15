@@ -1,0 +1,672 @@
+TY  - JOUR
+AU  - J. Dunn
+AU  - R. Runge
+AU  - M. Snyder
+TI  - Wearables and the Medical Revolution
+T2  - Personalized Medicine
+PY  - 2018
+VL  - 15
+IS  - 5
+SP  - 429–448
+DO  - 10.2217/pme-2018-0044
+
+N1  - Cite key dunn2018
+ER  - 
+
+TY  - JOUR
+AU  - K. Bayoumy et al.
+TI  - Smart wearable devices in cardiovascular care: where we are and how to move forward
+T2  - Nature Reviews Cardiology
+PY  - 2021
+VL  - 18
+IS  - 8
+SP  - 581–599
+DO  - 10.1038/s41569-021-00522-7
+
+N1  - Cite key bayoumy2021
+ER  - 
+
+TY  - JOUR
+AU  - P. F. Saint-Maurice et al.
+TI  - Association of Daily Step Count and Step Intensity With Mortality Among US Adults
+T2  - JAMA
+PY  - 2020
+VL  - 323
+IS  - 12
+SP  - 1151
+DO  - 10.1001/jama.2020.1382
+
+N1  - Cite key saintmaurice2020
+ER  - 
+
+TY  - JOUR
+AU  - A. E. Paluch et al.
+TI  - Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts
+T2  - The Lancet Public Health
+PY  - 2022
+VL  - 7
+IS  - 3
+SP  - e219–e228
+DO  - 10.1016/s2468-2667(21)00302-9
+
+N1  - Cite key paluch2022
+ER  - 
+
+TY  - JOUR
+AU  - M. Fang
+AU  - D. Wang
+AU  - J. Coresh
+AU  - E. Selvin
+TI  - Undiagnosed Diabetes in U.S. Adults: Prevalence and Trends
+T2  - Diabetes Care
+PY  - 2022
+VL  - 45
+IS  - 9
+SP  - 1994–2002
+DO  - 10.2337/dc22-0242
+
+N1  - Cite key fang2022
+ER  - 
+
+TY  - JOUR
+AU  - L. C. Plantinga et al.
+TI  - Patient Awareness of Chronic Kidney Disease: Trends and Predictors
+T2  - Archives of Internal Medicine
+PY  - 2008
+VL  - 168
+IS  - 20
+SP  - 2268
+DO  - 10.1001/archinte.168.20.2268
+
+N1  - Cite key plantinga2008
+ER  - 
+
+TY  - JOUR
+AU  - C. D. Chu et al.
+TI  - CKD Awareness Among US Adults by Future Risk of Kidney Failure
+T2  - American Journal of Kidney Diseases
+PY  - 2020
+VL  - 76
+IS  - 2
+SP  - 174–183
+DO  - 10.1053/j.ajkd.2020.01.007
+
+N1  - Cite key chu2020
+ER  - 
+
+TY  - JOUR
+AU  - J. Dunn et al.
+TI  - Wearable sensors enable personalized predictions of clinical laboratory measurements
+T2  - Nature Medicine
+PY  - 2021
+VL  - 27
+IS  - 6
+SP  - 1105–1112
+DO  - 10.1038/s41591-021-01339-0
+
+N1  - Cite key dunn2021
+ER  - 
+
+TY  - JOUR
+AU  - R. Avram et al.
+TI  - A digital biomarker of diabetes from smartphone-based vascular signals
+T2  - Nature Medicine
+PY  - 2020
+VL  - 26
+IS  - 10
+SP  - 1576–1582
+DO  - 10.1038/s41591-020-1010-5
+
+N1  - Cite key avram2020
+ER  - 
+
+TY  - JOUR
+AU  - E. Smirnova et al.
+TI  - The Predictive Performance of Objective Measures of Physical Activity Derived From Accelerometry Data for 5-Year All-Cause Mortality in Older Adults: National Health and Nutritional Examination Survey 2003–2006
+T2  - The Journals of Gerontology: Series A
+PY  - 2020
+VL  - 75
+IS  - 9
+SP  - 1779–1785
+DO  - 10.1093/gerona/glz193
+
+N1  - Cite key smirnova2020
+ER  - 
+
+TY  - JOUR
+AU  - L. Koffman
+AU  - J. Muschelli
+TI  - Minute level step counts and physical activity data from the National Health and Nutrition Examination Survey (NHANES) 2011-2014
+T2  - PhysioNet
+PY  - 2026
+
+
+
+DO  - 10.13026/d7sw-f662
+
+N1  - Cite key koffman2024
+ER  - 
+
+TY  - JOUR
+AU  - A. L. Goldberger et al.
+TI  - PhysioBank, PhysioToolkit, and PhysioNet: Components of a New Research Resource for Complex Physiologic Signals
+T2  - Circulation
+PY  - 2000
+VL  - 101
+IS  - 23
+
+DO  - 10.1161/01.cir.101.23.e215
+
+N1  - Cite key goldberger2000
+ER  - 
+
+TY  - JOUR
+AU  - C. L. Johnson
+AU  - S. M. Dohrmann
+AU  - V. L. Burt
+AU  - L. K. Mohadjer
+TI  - National Health and Nutrition Examination Survey: Sample design, 2011–2014
+T2  - Vital Health Stat. 2
+PY  - 2014
+
+IS  - 162
+SP  - 1–33
+
+UR  - https://www.cdc.gov/nchs/data/series/sr_02/sr02_162.pdf
+N1  - Cite key johnson2014
+ER  - 
+
+TY  - JOUR
+AU  - National Center for Health Statistics
+TI  - 2019 public-use linked mortality files
+T2  - Centers for Disease Control and Prevention
+PY  - 2022
+
+
+
+
+UR  - https://www.cdc.gov/nchs/data-linkage/mortality-public.htm
+N1  - Cite key nchs2019
+ER  - 
+
+TY  - JOUR
+AU  - E. Christodoulou
+AU  - J. Ma
+AU  - G. S. Collins
+AU  - E. W. Steyerberg
+AU  - J. Y. Verbakel
+AU  - B. Van Calster
+TI  - A systematic review shows no performance benefit of machine learning over logistic regression for clinical prediction models
+T2  - Journal of Clinical Epidemiology
+PY  - 2019
+VL  - 110
+
+SP  - 12–22
+DO  - 10.1016/j.jclinepi.2019.02.004
+
+N1  - Cite key christodoulou2019
+ER  - 
+
+TY  - JOUR
+AU  - G. S. Collins et al.
+TI  - TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods
+T2  - BMJ
+PY  - 2024
+VL  - 385
+
+SP  - e078378
+DO  - 10.1136/bmj-2023-078378
+
+N1  - Cite key collins2024
+ER  - 
+
+TY  - JOUR
+AU  - E. W. Steyerberg
+AU  - Y. Vergouwe
+TI  - Towards better clinical prediction models: seven steps for development and an ABCD for validation
+T2  - European Heart Journal
+PY  - 2014
+VL  - 35
+IS  - 29
+SP  - 1925–1931
+DO  - 10.1093/eurheartj/ehu207
+
+N1  - Cite key steyerberg2014
+ER  - 
+
+TY  - JOUR
+AU  - B. Van Calster
+AU  - D. J. McLernon
+AU  - M. van Smeden
+AU  - L. Wynants
+AU  - E. W. Steyerberg
+TI  - Calibration: the Achilles heel of predictive analytics
+T2  - BMC Medicine
+PY  - 2019
+VL  - 17
+IS  - 1
+
+DO  - 10.1186/s12916-019-1466-7
+
+N1  - Cite key vancalster2019
+ER  - 
+
+TY  - BOOK
+AU  - B. Efron
+AU  - R. J. Tibshirani
+TI  - An Introduction to the Bootstrap
+
+PY  - 1993
+
+
+SP  - New
+DO  - 10.1007/978-1-4899-4541-9
+
+N1  - Cite key efron1993
+ER  - 
+
+TY  - JOUR
+AU  - F. Pedregosa et al.
+TI  - Scikit-learn: Machine learning in Python
+T2  - Journal of Machine Learning Research
+PY  - 2011
+VL  - 12
+
+SP  - 2825–2830
+
+UR  - https://jmlr.org/papers/v12/pedregosa11a.html
+N1  - Cite key pedregosa2011
+ER  - 
+
+TY  - CONF
+AU  - T. Chen
+AU  - C. Guestrin
+TI  - XGBoost: A Scalable Tree Boosting System
+T2  - Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining
+PY  - 2016
+
+
+SP  - 785–794
+DO  - 10.1145/2939672.2939785
+
+N1  - Cite key chen2016
+ER  - 
+
+TY  - JOUR
+AU  - S. Kaufman
+AU  - S. Rosset
+AU  - C. Perlich
+AU  - O. Stitelman
+TI  - Leakage in data mining: Formulation, detection, and avoidance
+T2  - ACM Transactions on Knowledge Discovery from Data
+PY  - 2012
+VL  - 6
+IS  - 4
+SP  - 1–21
+DO  - 10.1145/2382577.2382579
+
+N1  - Cite key kaufman2012
+ER  - 
+
+TY  - JOUR
+AU  - G. K. Sandve
+AU  - A. Nekrutenko
+AU  - J. Taylor
+AU  - E. Hovig
+TI  - Ten Simple Rules for Reproducible Computational Research
+T2  - PLoS Computational Biology
+PY  - 2013
+VL  - 9
+IS  - 10
+SP  - e1003285
+DO  - 10.1371/journal.pcbi.1003285
+
+N1  - Cite key sandve2013
+ER  - 
+
+TY  - JOUR
+AU  - M. D. Wilkinson et al.
+TI  - The FAIR Guiding Principles for scientific data management and stewardship
+T2  - Scientific Data
+PY  - 2016
+VL  - 3
+IS  - 1
+
+DO  - 10.1038/sdata.2016.18
+
+N1  - Cite key wilkinson2016
+ER  - 
+
+TY  - JOUR
+AU  - L. A. Inker et al.
+TI  - New Creatinine- and Cystatin C–Based Equations to Estimate GFR without Race
+T2  - New England Journal of Medicine
+PY  - 2021
+VL  - 385
+IS  - 19
+SP  - 1737–1749
+DO  - 10.1056/nejmoa2102953
+
+N1  - Cite key inker2021
+ER  - 
+
+TY  - JOUR
+AU  - Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group
+TI  - Chapter 1: Definition and classification of CKD
+T2  - Kidney International Supplements
+PY  - 2013
+VL  - 3
+IS  - 1
+SP  - 19–62
+DO  - 10.1038/kisup.2012.64
+
+N1  - Cite key kdigo2013
+ER  - 
+
+TY  - JOUR
+AU  - American Diabetes Association Professional Practice Committee et al.
+TI  - 2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2024
+T2  - Diabetes Care
+PY  - 2024
+VL  - 47
+IS  - Suppl. 1
+SP  - S20–S42
+DO  - 10.2337/dc24-s002
+
+N1  - Cite key ada2024
+ER  - 
+
+TY  - JOUR
+AU  - World Health Organization
+TI  - Haemoglobin concentrations for the diagnosis of anaemia and assessment of severity
+T2  - World Health Organization
+PY  - 2011
+
+
+
+
+UR  - https://iris.who.int/handle/10665/85839
+N1  - Cite key who2011
+ER  - 
+
+TY  - JOUR
+AU  - P. K. Whelton et al.
+TI  - 2017 ACC/AHA/AAPA/ABC/ACPM/AGS/APhA/ASH/ASPC/NMA/PCNA Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines
+T2  - Hypertension
+PY  - 2018
+VL  - 71
+IS  - 6
+
+DO  - 10.1161/hyp.0000000000000065
+
+N1  - Cite key whelton2018
+ER  - 
+
+TY  - JOUR
+AU  - National Cholesterol Education Program (NCEP) Expert Panel on Detection
+AU  - Evaluation
+AU  - Treatment of High Blood Cholesterol in Adults
+TI  - Third report of the National Cholesterol Education Program (NCEP) Expert Panel on Detection, Evaluation, and Treatment of High Blood Cholesterol in Adults (Adult Treatment Panel III) final report
+T2  - Circulation
+PY  - 2002
+VL  - 106
+IS  - 25
+SP  - 3143–3421
+DO  - 10.1161/circ.106.25.3143
+
+N1  - Cite key ncep2002
+ER  - 
+
+TY  - JOUR
+AU  - S. M. Grundy et al.
+TI  - Diagnosis and Management of the Metabolic Syndrome: An American Heart Association/National Heart, Lung, and Blood Institute Scientific Statement
+T2  - Circulation
+PY  - 2005
+VL  - 112
+IS  - 17
+SP  - 2735–2752
+DO  - 10.1161/circulationaha.105.169404
+
+N1  - Cite key grundy2005
+ER  - 
+
+TY  - JOUR
+AU  - T. Saito
+AU  - M. Rehmsmeier
+TI  - The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets
+T2  - PLOS ONE
+PY  - 2015
+VL  - 10
+IS  - 3
+SP  - e0118432
+DO  - 10.1371/journal.pone.0118432
+
+N1  - Cite key saito2015
+ER  - 
+
+TY  - JOUR
+AU  - D. Chicco
+AU  - G. Jurman
+TI  - The advantages of the Matthews correlation coefficient (MCC) over F1 score and accuracy in binary classification evaluation
+T2  - BMC Genomics
+PY  - 2020
+VL  - 21
+IS  - 1
+
+DO  - 10.1186/s12864-019-6413-7
+
+N1  - Cite key chicco2020
+ER  - 
+
+TY  - BOOK
+AU  - R. Kimball
+AU  - M. Ross
+TI  - The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling, 3rd ed
+
+PY  - 2013
+
+
+
+
+
+N1  - Cite key kimball2013
+ER  - 
+
+TY  - JOUR
+AU  - M. G. Kahn et al.
+TI  - A Harmonized Data Quality Assessment Terminology and Framework for the Secondary Use of Electronic Health Record Data
+T2  - eGEMs (Generating Evidence & Methods to improve patient outcomes)
+PY  - 2016
+VL  - 4
+IS  - 1
+SP  - 18
+DO  - 10.13063/2327-9214.1244
+
+N1  - Cite key kahn2016
+ER  - 
+
+TY  - JOUR
+AU  - E. J. W. Van Someren
+AU  - D. F. Swaab
+AU  - C. C. Colenda
+AU  - W. Cohen
+AU  - W. V. McCall
+AU  - P. B. Rosenquist
+TI  - Bright light therapy: Improved sensitivity to its effects on rest-activity rhythms in Alzheimer patients by application of nonparametric methods
+T2  - Chronobiology International
+PY  - 1999
+VL  - 16
+IS  - 4
+SP  - 505–518
+DO  - 10.3109/07420529908998724
+
+N1  - Cite key vansomeren1999
+ER  - 
+
+TY  - JOUR
+AU  - H. Master et al.
+TI  - Association of step counts over time with the risk of chronic disease in the All of Us Research Program
+T2  - Nature Medicine
+PY  - 2022
+VL  - 28
+IS  - 11
+SP  - 2301–2308
+DO  - 10.1038/s41591-022-02012-w
+
+N1  - Cite key master2022
+ER  - 
+
+TY  - JOUR
+AU  - Y. Xu
+AU  - S. Su
+AU  - W. V. McCall
+AU  - C. Isales
+AU  - H. Snieder
+AU  - X. Wang
+TI  - Rest-activity circadian rhythm and impaired glucose tolerance in adults: An analysis of NHANES 2011–2014
+T2  - BMJ Open Diabetes Research & Care
+PY  - 2022
+VL  - 10
+IS  - 2
+
+DO  - 10.1136/bmjdrc-2021-002632
+
+N1  - Cite key xu2022igt
+ER  - 
+
+TY  - JOUR
+AU  - Y. Xu
+AU  - S. Su
+AU  - X. Li
+AU  - A. Mansuri
+AU  - W. V. McCall
+AU  - X. Wang
+TI  - Blunted rest-activity circadian rhythm increases the risk of all-cause, cardiovascular disease and cancer mortality in US adults
+T2  - Scientific Reports
+PY  - 2022
+VL  - 12
+IS  - 1
+
+DO  - 10.1038/s41598-022-24894-z
+
+N1  - Cite key xu2022mort
+ER  - 
+
+TY  - JOUR
+AU  - S. L. Cichosz
+AU  - C. Bender
+AU  - O. Hejlesen
+TI  - Explainable machine learning-based approach to identify people at risk of diabetes using physical activity monitoring
+T2  - BioMedInformatics
+PY  - 2025
+VL  - 5
+IS  - 1
+
+DO  - 10.3390/biomedinformatics5010001
+
+N1  - Cite key cichosz2025
+ER  - 
+
+TY  - JOUR
+AU  - J. Lee
+AU  - M. E. Walker
+AU  - K. P. Gabriel
+AU  - R. S. Vasan
+AU  - V. Xanthakis
+TI  - Associations of accelerometer-measured physical activity and sedentary time with chronic kidney disease: The Framingham Heart Study
+T2  - PLoS ONE
+PY  - 2020
+VL  - 15
+IS  - 6
+
+DO  - 10.1371/journal.pone.0234825
+
+N1  - Cite key lee2020
+ER  - 
+
+TY  - JOUR
+AU  - A. J. Vickers
+AU  - E. B. Elkin
+TI  - Decision curve analysis: A novel method for evaluating prediction models
+T2  - Medical Decision Making
+PY  - 2006
+VL  - 26
+IS  - 6
+SP  - 565–574
+DO  - 10.1177/0272989X06295361
+
+N1  - Cite key vickers2006
+ER  - 
+
+TY  - JOUR
+AU  - S. Holm
+TI  - A simple sequentially rejective multiple test procedure
+T2  - Scandinavian Journal of Statistics
+PY  - 1979
+VL  - 6
+IS  - 2
+SP  - 65–70
+
+UR  - https://www.jstor.org/stable/4615733
+N1  - Cite key holm1979
+ER  - 
+
+TY  - JOUR
+AU  - B. A. Nosek
+AU  - C. R. Ebersole
+AU  - A. C. DeHaven
+AU  - D. T. Mellor
+TI  - The preregistration revolution
+T2  - Proceedings of the National Academy of Sciences
+PY  - 2018
+VL  - 115
+IS  - 11
+SP  - 2600–2606
+DO  - 10.1073/pnas.1708274114
+
+N1  - Cite key nosek2018
+ER  - 
+
+TY  - JOUR
+AU  - M. S. Pepe
+AU  - K. F. Kerr
+AU  - G. Longton
+AU  - Z. Wang
+TI  - Testing for improvement in prediction model performance
+T2  - Statistics in Medicine
+PY  - 2013
+VL  - 32
+IS  - 9
+SP  - 1467–1482
+DO  - 10.1002/sim.5727
+
+N1  - Cite key pepe2013
+ER  - 
+
+TY  - JOUR
+AU  - A. C. Justice
+AU  - K. E. Covinsky
+AU  - J. A. Berlin
+TI  - Assessing the generalizability of prognostic information
+T2  - Annals of Internal Medicine
+PY  - 1999
+VL  - 130
+IS  - 6
+SP  - 515–524
+DO  - 10.7326/0003-4819-130-6-199903160-00016
+
+N1  - Cite key justice1999
+ER  - 
+
+TY  - JOUR
+AU  - N. R. Cook
+TI  - Use and misuse of the receiver operating characteristic curve in risk prediction
+T2  - Circulation
+PY  - 2007
+VL  - 115
+IS  - 7
+SP  - 928–935
+DO  - 10.1161/CIRCULATIONAHA.106.672402
+
+N1  - Cite key cook2007
+ER  - 

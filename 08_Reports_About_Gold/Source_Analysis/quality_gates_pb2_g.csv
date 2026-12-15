@@ -1,0 +1,8 @@
+layer,gate_id,check_text,expected,actual,passed
+GOLD,R1,"rows: rhythm CSV (all ages, both cycles) = bronze.physionet_rhythm_features",14396,14396,True
+GOLD,R2,reconciliation: bronze rows of this cycle's adults 20-79 = gold.person_rhythm rows,4312,4312,True
+GOLD,R3,every numeric text converted (no value lost to TRY_CONVERT in required columns),0,0,True
+GOLD,R4,n_days >= 3 (rule of the frozen feature code),0,0,True
+GOLD,R5,"ranges: 0<=IS<=1, IV>=0, 0<=RA<=1, M10/L5 start 0-23",0,0,True
+GOLD,R6,consistency: peak1 >= peak30; min_100 and min_1_19 <= active_min <= 1440,0,0,True
+GOLD,R7,gold.vw_study_a: one row per person,3048,3048,True

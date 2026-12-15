@@ -1,0 +1,18 @@
+# Python packages used by PulseBridge 2.0, pinned to the versions it was built and tested with
+numpy==1.26.4
+pandas==2.2.0
+scipy==1.13.0
+scikit-learn==1.5.0
+xgboost==3.0.0
+matplotlib==3.9.2
+pyodbc==5.1.0
+openpyxl==3.1.5
+fastapi==0.111.0
+uvicorn==0.30.1
+pydantic==2.7.1
+pytest==7.4.4
+httpx==0.27.0
+Pillow==10.4.0
+pyreadstat==1.3.7
+statsmodels==0.14.2
+joblib==1.4.2

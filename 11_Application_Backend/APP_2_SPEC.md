@@ -7,7 +7,7 @@
 | Check-up screen | The S1 trust engine (M5) on the Study A model M1 (M4) |
 | Study screen | The locked Study A results, read from `Results/study_a/` |
 | Trust screen | The locked trust-layer results, read from `Results/trust/` |
-| Food screen | **Not wired**, because M6 (the Egyptian meal optimizer) is not built yet. The screen says so plainly; it shows no demo meals. |
+| Food screen | The S2 meal planner (M6, `Nutrition_Engine/`), with limits from pb2_h and the locked test report from `Results/nutrition/`. Wired on 2026-12-15; before M6 it showed a plain "not built yet" notice. |
 
 ## Architecture
 
@@ -34,6 +34,10 @@ Clinical_Engine/trust_engine.py  ← rules: pb2_h (meta.measure, gold.dim_level)
 | POST | `/api/assess` | The trust-layer result for one person; details below |
 | GET | `/api/study-a` | H1/H2 from `RESULTS_LOCK`, plus the per-outcome ΔAUC and test AUCs from `contrasts.csv` / `metrics.csv` |
 | GET | `/api/trust-report` | Targets and per-fault rates from the trust `RESULTS_LOCK` and `summary.csv`, plus accuracy by state |
+| GET | `/api/food/dishes` | The 24 dishes with every recipe line (source text, SR food, grams or the rule that left it out) and the daily limits |
+| POST | `/api/food/plan` | A 7-day plan for one person (age, sex, weight, height, steps, allergies, vegetarian, likes, dislikes), its energy target, day totals and the independent check; or a plain "no plan" status |
+| POST | `/api/food/why` | For a person with no plan: which single hard constraint, if dropped, would allow one |
+| GET | `/api/food/report` | The locked 300-profile constraint-test report (`Results/nutrition/RESULTS_LOCK`) |
 
 **`POST /api/assess` in detail.** It takes age, sex, weight and height (or BMI), waist, and optional labs and self-reports. It returns, for each outcome, the state, the reasons, the risk and its interval, and the provenance. It also returns the guideline category of every lab supplied.
 

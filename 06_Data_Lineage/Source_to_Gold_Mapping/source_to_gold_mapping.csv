@@ -1,0 +1,31 @@
+measure,name,unit,measured_by,source,original_file,bronze,silver,gold,rules
+activity,Activity level (from steps),steps per day,calculated,derived,derived from average steps (rule E1),average steps (rule E1),—,gold.person_summary,E1
+bmi,Body mass index (BMI),kg/m2,exam,CDC,BMX_H/_G.XPT,bronze.cdc_body.BMXBMI,silver.checkup,gold.fact_checkup (+ gold.person_summary),C1 C2 L1
+calorie_target,Calorie plan (from BMI),kg/m2,calculated,derived,derived from BMI (rule E2),BMI (rule E2),—,gold.person_summary,E2
+cholesterol,Total cholesterol,mg/dL,blood test,CDC,TCHOL_H/_G.XPT,bronze.cdc_cholesterol_test.LBXTC,silver.checkup,gold.fact_checkup (+ gold.person_summary),C1 C2 L1
+creatinine,Creatinine (kidney waste in the blood),mg/dL,blood test,CDC,BIOPRO_H/_G.XPT,bronze.cdc_kidney_blood_test.LBXSCR,silver.checkup,gold.fact_checkup (+ gold.person_summary),C1 C2 L1
+diastolic_bp,"Blood pressure, bottom number",mm Hg,exam,CDC,BPX_H/_G.XPT,"bronze.cdc_blood_pressure.BPXDI1-4 (average without zeros, rule C3)",silver.checkup,gold.fact_checkup (+ gold.person_summary),C3 C1 C2 L1
+egfr,Kidney filtering rate (eGFR),mL/min/1.73m2,calculated,derived,"derived from creatinine, age and sex (CKD-EPI 2021 equation, rule C4)","creatinine, age and sex (CKD-EPI 2021 equation, rule C4)",silver.checkup,gold.fact_checkup (+ gold.person_summary),C4 C1 C2 L1
+fasting_sugar,Fasting blood sugar,mg/dL,blood test,CDC,GLU_H/_G.XPT,bronze.cdc_fasting_sugar_test.LBXGLU,silver.checkup,gold.fact_checkup (+ gold.person_summary),C1 C2 L1
+fiber_per_1000kcal,"Fiber for every 1,000 kcal",g per 1000 kcal,food record,CDC,DR1TOT_H/_G.XPT,bronze.cdc_food_day.DR1TFIBE / DR1TKCAL (rule D1),silver.food_day,gold.person_summary,D1 F1 F2
+hdl,HDL (good) cholesterol,mg/dL,blood test,CDC,HDL_H/_G.XPT,bronze.cdc_hdl_test.LBDHDD,silver.checkup,gold.fact_checkup (+ gold.person_summary),C1 C2 L1
+height,Height,cm,exam,CDC,BMX_H/_G.XPT,bronze.cdc_body.BMXHT,silver.checkup,gold.fact_checkup (+ gold.person_summary),C1 C2 L1
+hemoglobin,Hemoglobin,g/dL,blood test,CDC,CBC_H/_G.XPT,bronze.cdc_blood_count.LBXHGB,silver.checkup,gold.fact_checkup (+ gold.person_summary),C1 C2 L1
+ldl,LDL (bad) cholesterol,mg/dL,blood test,CDC,TRIGLY_H/_G.XPT,bronze.cdc_triglyceride_test.LBDLDL,silver.checkup,gold.fact_checkup (+ gold.person_summary),C1 C2 L1
+sat_fat_pct,"Saturated fat, share of calories",% of kcal,food record,CDC,DR1TOT_H/_G.XPT,bronze.cdc_food_day.DR1TSFAT x 9 / DR1TKCAL (rule D1),silver.food_day,gold.person_summary,D1 F1 F2
+sleep_hours,Sleep,hours,watch,CDC + FITBIT,PAXDAY_H/_G.XPT + fitbit_sleep.csv,"bronze.cdc_watch_days.PAXSWMD, bronze.fitbit_sleep.TotalMinutesAsleep",silver.watch_day,gold.person_summary,W1 W2 W6 A1
+sodium,Sodium (salt),mg per day,food record,CDC,DR1TOT_H/_G.XPT,bronze.cdc_food_day.DR1TSODI,silver.food_day,gold.person_summary,F1 F2
+steps,Daily steps,steps per day,watch,FITBIT + PHYSIONET,physionet_daily_steps.csv + fitbit_daily_steps.csv,"bronze.physionet_daily_steps.steps, bronze.fitbit_daily_steps.TotalSteps",silver.watch_day,gold.person_summary,W1 W2 W6 A1
+sugar_hba1c,Blood sugar (HbA1c),%,blood test,CDC,GHB_H/_G.XPT,bronze.cdc_sugar_test.LBXGH,silver.checkup,gold.fact_checkup (+ gold.person_summary),C1 C2 L1
+systolic_bp,"Blood pressure, top number",mm Hg,exam,CDC,BPX_H/_G.XPT,"bronze.cdc_blood_pressure.BPXSY1-4 (average, rule C3)",silver.checkup,gold.fact_checkup (+ gold.person_summary),C3 C1 C2 L1
+triglycerides,Triglycerides (blood fats),mg/dL,blood test,CDC,TRIGLY_H/_G.XPT,bronze.cdc_triglyceride_test.LBXTR,silver.checkup,gold.fact_checkup (+ gold.person_summary),C1 C2 L1
+urine_acr,Albumin in the urine (ACR),mg/g,urine test,CDC,ALB_CR_H/_G.XPT,bronze.cdc_kidney_urine_test.URDACT,silver.checkup,gold.fact_checkup (+ gold.person_summary),C1 C2 L1
+waist,Waist,cm,exam,CDC,BMX_H/_G.XPT,bronze.cdc_body.BMXWAIST,silver.checkup,gold.fact_checkup (+ gold.person_summary),C1 C2 L1
+weight,Weight,kg,exam,CDC,BMX_H/_G.XPT,bronze.cdc_body.BMXWT,silver.checkup,gold.fact_checkup (+ gold.person_summary),C1 C2 L1
+t_diabetes / hidden_high_sugar,,,,derived,"GHB, DIQ",,silver.checkup + silver.person,gold.person_summary -> vw_ml_features,L1 P4 H1
+t_high_cholesterol,,,,derived,"TCHOL, BPQ",,silver.checkup + silver.person,gold.person_summary -> vw_ml_features,L1 P5 H2
+t_high_bp,,,,derived,"BPX, BPQ",,silver.checkup + silver.person,gold.person_summary -> vw_ml_features,C3 L2 P5 H3
+t_kidney_disease,,,,derived,"BIOPRO, ALB_CR, KIQ_U",,silver.checkup + silver.person,gold.person_summary -> vw_ml_features,C4 K2 P6 H4
+t_metabolic_syndrome,,,,derived,"BMX, TRIGLY, HDL, BPX, GLU",,silver.checkup,gold.person_summary -> vw_ml_features,M1
+t_died,,,,NCHS,NHANES_<cycle>_MORT_2019_PUBLIC.dat,,silver.outcome,gold.fact_outcome -> vw_ml_features,O1 O2
+rhythm features (12),,,,PHYSIONET,nhanes_1440_scsslsteps.csv.xz,,bronze.physionet_rhythm_features,gold.person_rhythm -> vw_study_a,frozen code 10_ML_DL_AI_Models/Feature_Engineering/rhythm_features_frozen.py

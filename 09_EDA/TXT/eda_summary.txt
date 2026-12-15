@@ -1,0 +1,58 @@
+PulseBridge 2.0 EDA, Study A cohorts
+People: 2013-14 (train) = 3,085, 2011-12 (test) = 3,048
+
+[2013-14 (train)]
+  Age (years)                      n= 3085 missing=    0 mean=    47.67 sd=   15.96 median=    47.00
+  BMI (kg/m2)                      n= 3072 missing=   13 mean=    28.89 sd=    6.99 median=    27.75
+  Mean daily steps                 n= 3085 missing=    0 mean= 10056.61 sd= 4689.03 median=  9517.00
+  Sleep (hours)                    n= 3085 missing=    0 mean=     7.51 sd=    1.27 median=     7.40
+  HbA1c (%)                        n= 3003 missing=   82 mean=     5.71 sd=    1.07 median=     5.50
+  Systolic BP (mm Hg)              n= 3019 missing=   66 mean=   122.55 sd=   17.33 median=   119.30
+  eGFR (mL/min/1.73m2)             n= 2972 missing=  113 mean=    96.05 sd=   20.90 median=    98.50
+  Sodium (mg/day)                  n= 2909 missing=  176 mean=  3507.60 sd= 1848.73 median=  3158.00
+  Peak-30 cadence (steps/min)      n= 3085 missing=    0 mean=    80.51 sd=   16.66 median=    81.81
+  Interdaily stability             n= 3085 missing=    0 mean=     0.41 sd=    0.13 median=     0.40
+  Relative amplitude               n= 3085 missing=    0 mean=     0.93 sd=    0.10 median=     0.97
+  Active minutes/day               n= 3085 missing=    0 mean=   215.61 sd=   81.80 median=   209.57
+[2011-12 (test)]
+  Age (years)                      n= 3048 missing=    0 mean=    47.07 sd=   16.06 median=    47.00
+  BMI (kg/m2)                      n= 3024 missing=   24 mean=    28.79 sd=    6.80 median=    27.65
+  Mean daily steps                 n= 3048 missing=    0 mean= 10190.97 sd= 4608.03 median=  9567.00
+  Sleep (hours)                    n= 3048 missing=    0 mean=     7.42 sd=    1.29 median=     7.40
+  HbA1c (%)                        n= 2939 missing=  109 mean=     5.76 sd=    1.13 median=     5.50
+  Systolic BP (mm Hg)              n= 2950 missing=   98 mean=   122.51 sd=   17.64 median=   120.00
+  eGFR (mL/min/1.73m2)             n= 2862 missing=  186 mean=    97.26 sd=   20.87 median=    99.30
+  Sodium (mg/day)                  n= 2847 missing=  201 mean=  3569.94 sd= 1820.79 median=  3245.00
+  Peak-30 cadence (steps/min)      n= 3048 missing=    0 mean=    82.12 sd=   16.59 median=    83.27
+  Interdaily stability             n= 3048 missing=    0 mean=     0.40 sd=    0.13 median=     0.40
+  Relative amplitude               n= 3048 missing=    0 mean=     0.94 sd=    0.10 median=     0.97
+  Active minutes/day               n= 3048 missing=    0 mean=   215.42 sd=   79.36 median=   209.29
+
+Outcome prevalence (%):
+  t_diabetes             2013-14 (train)    296/ 3003 =   9.9
+  t_diabetes             2011-12 (test)     303/ 2939 =  10.3
+  t_high_cholesterol     2013-14 (train)    341/ 2978 =  11.5
+  t_high_cholesterol     2011-12 (test)     388/ 2875 =  13.5
+  t_low_hdl              2013-14 (train)    926/ 2978 =  31.1
+  t_low_hdl              2011-12 (test)     862/ 2875 =  30.0
+  t_high_bp              2013-14 (train)    469/ 3013 =  15.6
+  t_high_bp              2011-12 (test)     481/ 2946 =  16.3
+  t_kidney_disease       2013-14 (train)    445/ 2986 =  14.9
+  t_kidney_disease       2011-12 (test)     413/ 2874 =  14.4
+  t_anemia               2013-14 (train)    300/ 3003 =  10.0
+  t_anemia               2011-12 (test)     328/ 2944 =  11.1
+  t_metabolic_syndrome   2013-14 (train)    556/ 1918 =  29.0
+  t_metabolic_syndrome   2011-12 (test)     535/ 1898 =  28.2
+  t_died                 2013-14 (train)    143/ 3079 =   4.6
+  t_died                 2011-12 (test)     176/ 3041 =   5.8
+
+Predictor pairs with |Spearman| >= 0.7 (2013-14):
+  bmi ~ waist_cm: 0.91
+  avg_steps ~ min_steps: 0.84
+  avg_steps ~ peak30: 0.75
+  avg_steps ~ active_min: 0.90
+  min_steps ~ active_min: 0.78
+  peak30 ~ peak1: 0.86
+  peak30 ~ min_100: 0.84
+  peak1 ~ min_100: 0.85
+  IS ~ day_profile_corr: 0.94

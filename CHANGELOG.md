@@ -17,3 +17,9 @@
   - 300 synthetic profiles: 226 plans, 0 violations in 1,582 plan-days.
   - Negative results: vegetarians 0/45 (H6 with 3 vegetarian mains), wheat allergy 8/24, targets above 3,000 kcal 0/8. Plans sit near the limits.
   - The Food screen is live, with 4 API endpoints. 78 tests pass.
+- M8: delivery folders filled and final checklist.
+  - Raw originals copied into `01_Raw_Datasets/Dataset_01…06` (out of git; `raw_copy_manifest.csv` tracks 110 hashes, 51 checked against earlier records).
+  - Generated from the live warehouse: CSV exports and schema DDL per layer, the data-lineage and Gold descriptive Word reports, source analysis, semantic layer, join and orphan checks, business rules (`m8_fill_folders.py`).
+  - EDA of the Study A cohorts (`09_EDA`). Paper requirements: references, Zotero RIS/BibTeX, figures ZIP, all research tables (`m8_paper_requirements.py`).
+  - New management files: product requirements, architecture, database design, API specification (generated from the app), AI architecture, nutrition specification, UI/UX, security and privacy, roadmap, test report, final checklist. Decisions D10–D15 logged.
+  - `run_final_checks.py`: 84 tests pass; every paper number traced to a file; the manuscript rebuilt from source is identical.

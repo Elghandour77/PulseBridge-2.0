@@ -1,0 +1,12 @@
+table,grain,rows_2013_14,rows_2011_12,columns
+gold.dim_dataset,one row per dataset,2,2,4
+gold.dim_level,one row per guideline level (cited source on every row),66,66,12
+gold.dim_measure,one row per measure,23,23,5
+gold.dim_person,one row per person (NHANES adults 20-79 and Fitbit users),5452,5232,10
+gold.dim_weekday,one row per weekday,7,7,3
+gold.fact_checkup,one row per person and measured result,73304,68758,4
+gold.fact_food_day,one row per person with a reliable 24-hour food record,4776,4520,9
+gold.fact_outcome,one row per person linked to the death records,5246,4982,4
+gold.fact_watch_day,one row per person and day of wear,41971,40192,8
+gold.person_rhythm,one row per NHANES person with 3 or more valid minute-level days (2.0 addition),4472,4312,16
+gold.person_summary,"one row per person: averages, levels, hidden cases",5452,5232,65

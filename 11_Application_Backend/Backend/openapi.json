@@ -1,0 +1,481 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "PulseBridge 2.0",
+  "version": "0.1.0"
+ },
+ "paths": {
+  "/api/health": {
+   "get": {
+    "summary": "Health",
+    "operationId": "health_api_health_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/meta": {
+   "get": {
+    "summary": "Meta",
+    "operationId": "meta_api_meta_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/assess": {
+   "post": {
+    "summary": "Assess",
+    "operationId": "assess_api_assess_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/Person"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/study-a": {
+   "get": {
+    "summary": "Study A",
+    "operationId": "study_a_api_study_a_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/trust-report": {
+   "get": {
+    "summary": "Trust Report",
+    "operationId": "trust_report_api_trust_report_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/food/dishes": {
+   "get": {
+    "summary": "Food Dishes",
+    "operationId": "food_dishes_api_food_dishes_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/food/plan": {
+   "post": {
+    "summary": "Food Plan",
+    "operationId": "food_plan_api_food_plan_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/FoodRequest"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/food/why": {
+   "post": {
+    "summary": "Food Why",
+    "operationId": "food_why_api_food_why_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/FoodRequest"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/food/report": {
+   "get": {
+    "summary": "Food Report",
+    "operationId": "food_report_api_food_report_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     }
+    }
+   }
+  },
+  "/": {
+   "get": {
+    "summary": "Index",
+    "operationId": "index__get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "components": {
+  "schemas": {
+   "FoodRequest": {
+    "properties": {
+     "age": {
+      "type": "integer",
+      "maximum": 79.0,
+      "minimum": 20.0,
+      "title": "Age"
+     },
+     "sex": {
+      "type": "string",
+      "enum": [
+       "male",
+       "female"
+      ],
+      "title": "Sex"
+     },
+     "weight_kg": {
+      "type": "number",
+      "maximum": 300.0,
+      "minimum": 25.0,
+      "title": "Weight Kg"
+     },
+     "height_cm": {
+      "type": "number",
+      "maximum": 230.0,
+      "minimum": 120.0,
+      "title": "Height Cm"
+     },
+     "steps": {
+      "type": "number",
+      "maximum": 60000.0,
+      "minimum": 0.0,
+      "title": "Steps"
+     },
+     "allergies": {
+      "items": {
+       "type": "string",
+       "enum": [
+        "gluten",
+        "milk",
+        "egg",
+        "fish",
+        "sesame",
+        "tree_nut",
+        "g6pd"
+       ]
+      },
+      "type": "array",
+      "title": "Allergies"
+     },
+     "vegetarian": {
+      "type": "boolean",
+      "title": "Vegetarian",
+      "default": false
+     },
+     "likes": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Likes"
+     },
+     "dislikes": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Dislikes"
+     }
+    },
+    "type": "object",
+    "required": [
+     "age",
+     "sex",
+     "weight_kg",
+     "height_cm",
+     "steps"
+    ],
+    "title": "FoodRequest"
+   },
+   "HTTPValidationError": {
+    "properties": {
+     "detail": {
+      "items": {
+       "$ref": "#/components/schemas/ValidationError"
+      },
+      "type": "array",
+      "title": "Detail"
+     }
+    },
+    "type": "object",
+    "title": "HTTPValidationError"
+   },
+   "Person": {
+    "properties": {
+     "age": {
+      "type": "number",
+      "maximum": 130.0,
+      "minimum": 0.0,
+      "title": "Age"
+     },
+     "sex": {
+      "type": "string",
+      "enum": [
+       "male",
+       "female"
+      ],
+      "title": "Sex"
+     },
+     "weight_kg": {
+      "anyOf": [
+       {
+        "type": "number",
+        "maximum": 1000.0,
+        "exclusiveMinimum": 0.0
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Weight Kg"
+     },
+     "height_cm": {
+      "anyOf": [
+       {
+        "type": "number",
+        "maximum": 300.0,
+        "exclusiveMinimum": 0.0
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Height Cm"
+     },
+     "bmi": {
+      "anyOf": [
+       {
+        "type": "number",
+        "maximum": 1000.0,
+        "minimum": 0.0
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Bmi"
+     },
+     "waist_cm": {
+      "anyOf": [
+       {
+        "type": "number",
+        "maximum": 10000.0,
+        "minimum": 0.0
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Waist Cm"
+     },
+     "labs": {
+      "additionalProperties": {
+       "anyOf": [
+        {
+         "type": "number"
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "type": "object",
+      "title": "Labs"
+     },
+     "told": {
+      "additionalProperties": {
+       "anyOf": [
+        {
+         "type": "string",
+         "enum": [
+          "yes",
+          "no"
+         ]
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "type": "object",
+      "title": "Told"
+     },
+     "block": {
+      "type": "string",
+      "enum": [
+       "M1"
+      ],
+      "const": "M1",
+      "title": "Block",
+      "default": "M1"
+     },
+     "include_research_outcomes": {
+      "type": "boolean",
+      "title": "Include Research Outcomes",
+      "default": false
+     }
+    },
+    "type": "object",
+    "required": [
+     "age",
+     "sex"
+    ],
+    "title": "Person"
+   },
+   "ValidationError": {
+    "properties": {
+     "loc": {
+      "items": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "integer"
+        }
+       ]
+      },
+      "type": "array",
+      "title": "Location"
+     },
+     "msg": {
+      "type": "string",
+      "title": "Message"
+     },
+     "type": {
+      "type": "string",
+      "title": "Error Type"
+     }
+    },
+    "type": "object",
+    "required": [
+     "loc",
+     "msg",
+     "type"
+    ],
+    "title": "ValidationError"
+   }
+  }
+ }
+}

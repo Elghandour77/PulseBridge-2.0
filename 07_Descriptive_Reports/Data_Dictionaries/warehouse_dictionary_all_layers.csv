@@ -1,0 +1,334 @@
+layer_order,layer,table_name,column_id,column_name,data_type,meaning
+1,bronze,cdc_blood_count,1,SEQN,varchar,NHANES person number (CDC's id for each person)
+1,bronze,cdc_blood_count,2,LBXHGB,varchar,"Hemoglobin, g/dL (low = anemia)"
+1,bronze,cdc_blood_pressure,1,SEQN,varchar,NHANES person number (CDC's id for each person)
+1,bronze,cdc_blood_pressure,2,BPXSY1,varchar,"Blood pressure top number (systolic), 1st reading, mm Hg"
+1,bronze,cdc_blood_pressure,3,BPXDI1,varchar,"Blood pressure bottom number (diastolic), 1st reading, mm Hg (0 = could not be heard)"
+1,bronze,cdc_blood_pressure,4,BPXSY2,varchar,"Top number, 2nd reading"
+1,bronze,cdc_blood_pressure,5,BPXDI2,varchar,"Bottom number, 2nd reading"
+1,bronze,cdc_blood_pressure,6,BPXSY3,varchar,"Top number, 3rd reading"
+1,bronze,cdc_blood_pressure,7,BPXDI3,varchar,"Bottom number, 3rd reading"
+1,bronze,cdc_blood_pressure,8,BPXSY4,varchar,"Top number, 4th reading (only when a reading was interrupted)"
+1,bronze,cdc_blood_pressure,9,BPXDI4,varchar,"Bottom number, 4th reading"
+1,bronze,cdc_body,1,SEQN,varchar,NHANES person number (CDC's id for each person)
+1,bronze,cdc_body,2,BMXWT,varchar,"Weight, kg"
+1,bronze,cdc_body,3,BMXHT,varchar,"Standing height, cm"
+1,bronze,cdc_body,4,BMXBMI,varchar,"Body mass index, kg/m2 (weight / height squared), calculated by CDC"
+1,bronze,cdc_body,5,BMXWAIST,varchar,"Waist, cm"
+1,bronze,cdc_bp_cholesterol_questions,1,SEQN,varchar,NHANES person number (CDC's id for each person)
+1,bronze,cdc_bp_cholesterol_questions,2,BPQ020,varchar,"Has a doctor ever told you that you have high blood pressure? 1 yes, 2 no, 7 refused, 9 don't know"
+1,bronze,cdc_bp_cholesterol_questions,3,BPQ080,varchar,"Has a doctor ever told you that your cholesterol is high? 1 yes, 2 no, 7 refused, 9 don't know"
+1,bronze,cdc_cholesterol_test,1,SEQN,varchar,NHANES person number (CDC's id for each person)
+1,bronze,cdc_cholesterol_test,2,LBXTC,varchar,"Total cholesterol blood test, in mg/dL (blank = not tested)"
+1,bronze,cdc_diabetes_question,1,SEQN,varchar,NHANES person number (CDC's id for each person)
+1,bronze,cdc_diabetes_question,2,DIQ010,varchar,"Has a doctor ever told you that you have diabetes? 1 yes, 2 no, 3 borderline, 7 refused, 9 don't know"
+1,bronze,cdc_fasting_sugar_test,1,SEQN,varchar,NHANES person number (CDC's id for each person)
+1,bronze,cdc_fasting_sugar_test,2,LBXGLU,varchar,"Fasting blood sugar, mg/dL (morning group only; blank = not tested)"
+1,bronze,cdc_food_day,1,SEQN,varchar,NHANES person number (CDC's id for each person)
+1,bronze,cdc_food_day,2,DR1DRSTZ,varchar,"Food record status: 1 reliable, 2 not reliable, 4 breast milk, 5 not done"
+1,bronze,cdc_food_day,3,DR1TKCAL,varchar,Calories eaten that day (kcal)
+1,bronze,cdc_food_day,4,DR1TPROT,varchar,"Protein eaten, g"
+1,bronze,cdc_food_day,5,DR1TCARB,varchar,"Carbohydrate eaten, g"
+1,bronze,cdc_food_day,6,DR1TSUGR,varchar,"Total sugars eaten (natural and added), g"
+1,bronze,cdc_food_day,7,DR1TFIBE,varchar,"Fiber eaten, g"
+1,bronze,cdc_food_day,8,DR1TTFAT,varchar,"Fat eaten, g"
+1,bronze,cdc_food_day,9,DR1TSFAT,varchar,"Saturated fat eaten, g"
+1,bronze,cdc_food_day,10,DR1TSODI,varchar,"Sodium (salt) eaten, mg"
+1,bronze,cdc_hdl_test,1,SEQN,varchar,NHANES person number (CDC's id for each person)
+1,bronze,cdc_hdl_test,2,LBDHDD,varchar,"HDL (good) cholesterol, mg/dL"
+1,bronze,cdc_kidney_blood_test,1,SEQN,varchar,NHANES person number (CDC's id for each person)
+1,bronze,cdc_kidney_blood_test,2,LBXSCR,varchar,"Creatinine in the blood, mg/dL (a waste the kidneys remove)"
+1,bronze,cdc_kidney_question,1,SEQN,varchar,NHANES person number (CDC's id for each person)
+1,bronze,cdc_kidney_question,2,KIQ022,varchar,"Has a doctor ever told you that you have weak or failing kidneys? 1 yes, 2 no, 7 refused, 9 don't know"
+1,bronze,cdc_kidney_urine_test,1,SEQN,varchar,NHANES person number (CDC's id for each person)
+1,bronze,cdc_kidney_urine_test,2,URDACT,varchar,"Albumin (protein) in the urine divided by urine creatinine, mg/g"
+1,bronze,cdc_people,1,SEQN,varchar,NHANES person number (CDC's id for each person)
+1,bronze,cdc_people,2,RIAGENDR,varchar,"Sex as CDC codes it: 1 = male, 2 = female"
+1,bronze,cdc_people,3,RIDAGEYR,varchar,Age in years at the interview (80 means 80 or older)
+1,bronze,cdc_sugar_test,1,SEQN,varchar,NHANES person number (CDC's id for each person)
+1,bronze,cdc_sugar_test,2,LBXGH,varchar,"HbA1c blood sugar test, in % (blank = not tested)"
+1,bronze,cdc_triglyceride_test,1,SEQN,varchar,NHANES person number (CDC's id for each person)
+1,bronze,cdc_triglyceride_test,2,LBXTR,varchar,"Triglycerides (blood fats), mg/dL (morning, fasting group)"
+1,bronze,cdc_triglyceride_test,3,LBDLDL,varchar,"LDL (bad) cholesterol, mg/dL, calculated by CDC (morning, fasting group)"
+1,bronze,cdc_watch_days,1,SEQN,varchar,NHANES person number (CDC's id for each person)
+1,bronze,cdc_watch_days,2,PAXDAYD,varchar,Day of wear: the 1st to 9th day the watch was worn
+1,bronze,cdc_watch_days,3,PAXDAYWD,varchar,Day of the week: 1 = Sunday ... 7 = Saturday
+1,bronze,cdc_watch_days,4,PAXWWMD,varchar,Minutes the watch was worn while awake that day
+1,bronze,cdc_watch_days,5,PAXSWMD,varchar,Minutes the watch was worn while asleep that day
+1,bronze,cdc_watch_days,6,PAXQFD,varchar,Number of data-quality flags that day (0 = clean)
+1,bronze,fitbit_daily_steps,1,Id,varchar,Fitbit user number
+1,bronze,fitbit_daily_steps,2,ActivityDate,varchar,"Date, month/day/year"
+1,bronze,fitbit_daily_steps,3,TotalSteps,varchar,Steps that day
+1,bronze,fitbit_daily_steps,4,export_file,varchar,Which of the 2 Fitbit export files the row came from
+1,bronze,fitbit_sleep,1,Id,varchar,Fitbit user number
+1,bronze,fitbit_sleep,2,SleepDay,varchar,Date of the night
+1,bronze,fitbit_sleep,3,TotalMinutesAsleep,varchar,Minutes asleep that night
+1,bronze,fitbit_sleep,4,export_file,varchar,Which of the 2 Fitbit export files the row came from
+1,bronze,guidelines,1,measure,varchar,What is measured (a measure of meta.measure)
+1,bronze,guidelines,2,level,varchar,"Name of the level, e.g. normal, prediabetes, diabetes"
+1,bronze,guidelines,3,severity,varchar,"0 fine, 1 borderline, 2 a problem, 3 serious"
+1,bronze,guidelines,4,sex,varchar,male or female when the limit differs by sex; empty = everyone
+1,bronze,guidelines,5,low,varchar,The level starts at this value (empty = no lower limit)
+1,bronze,guidelines,6,high,varchar,The level ends below this value (empty = no upper limit)
+1,bronze,guidelines,7,unit,varchar,Unit of low and high
+1,bronze,guidelines,8,age_from,varchar,Youngest age the level applies to (empty = all ages)
+1,bronze,guidelines,9,age_to,varchar,Oldest age the level applies to (empty = all ages)
+1,bronze,guidelines,10,factor,varchar,"A number the level stands for: activity factor for calories, or the daily calorie change"
+1,bronze,guidelines,11,meaning,varchar,The level in plain words
+1,bronze,guidelines,12,source,varchar,The published guideline the level comes from
+1,bronze,nchs_deaths,1,SEQN,varchar,NHANES person number (CDC's id for each person)
+1,bronze,nchs_deaths,2,ELIGSTAT,varchar,"Linked to the death records? 1 = yes, 2 = under 18 (not linked), 3 = not enough information"
+1,bronze,nchs_deaths,3,MORTSTAT,varchar,"0 = alive, 1 = died by 31 Dec 2019 (a dot when not linked)"
+1,bronze,nchs_deaths,4,PERMTH_EXM,varchar,Months from the exam to death or to 31 Dec 2019 (a dot when there was no exam)
+1,bronze,physionet_daily_steps,1,SEQN,varchar,NHANES person number (CDC's id for each person)
+1,bronze,physionet_daily_steps,2,PAXDAYM,varchar,Day of wear (the same as PAXDAYD in the CDC file)
+1,bronze,physionet_daily_steps,3,PAXDAYWM,varchar,"Day of the week, 1 = Sunday (the same as PAXDAYWD in the CDC file)"
+1,bronze,physionet_daily_steps,4,steps,varchar,"Steps that day: the 1,440 minute counts of PhysioNet added up by the extract step"
+1,bronze,physionet_daily_steps,5,minutes_with_data,varchar,Minutes of that day that have a step count
+1,bronze,physionet_rhythm_features,1,SEQN,varchar,
+1,bronze,physionet_rhythm_features,2,n_days,varchar,
+1,bronze,physionet_rhythm_features,3,steps_mean,varchar,
+1,bronze,physionet_rhythm_features,4,peak30,varchar,
+1,bronze,physionet_rhythm_features,5,peak1,varchar,
+1,bronze,physionet_rhythm_features,6,min_100,varchar,
+1,bronze,physionet_rhythm_features,7,min_1_19,varchar,
+1,bronze,physionet_rhythm_features,8,active_min,varchar,
+1,bronze,physionet_rhythm_features,9,IS,varchar,
+1,bronze,physionet_rhythm_features,10,IV,varchar,
+1,bronze,physionet_rhythm_features,11,RA,varchar,
+1,bronze,physionet_rhythm_features,12,M10_start,varchar,
+1,bronze,physionet_rhythm_features,13,L5_start,varchar,
+1,bronze,physionet_rhythm_features,14,first_step_hour_sd,varchar,
+1,bronze,physionet_rhythm_features,15,day_profile_corr,varchar,
+2,silver,checkup,1,person_id,varchar,"Person id: dataset + original id, e.g. NHANES-73557 or FITBIT-1503960366"
+2,silver,checkup,2,measure,varchar,"What was tested or measured (meta.measure): sugar_hba1c, hdl, egfr, bmi, systolic_bp ..."
+2,silver,checkup,3,value,decimal,The result
+2,silver,checkup,4,unit,varchar,Unit of the result
+2,silver,checkup,5,batch_id,uniqueidentifier,The load that wrote this row (audit.load_log)
+2,silver,checkup,6,loaded_at,datetime2,When the row was written
+2,silver,food_day,1,person_id,varchar,"Person id: dataset + original id, e.g. NHANES-73557 or FITBIT-1503960366"
+2,silver,food_day,2,kcal,decimal,Calories eaten that day
+2,silver,food_day,3,protein_g,decimal,"Protein, g"
+2,silver,food_day,4,carbs_g,decimal,"Carbohydrate, g"
+2,silver,food_day,5,sugar_g,decimal,"Total sugars, g"
+2,silver,food_day,6,fiber_g,decimal,"Fiber, g"
+2,silver,food_day,7,fat_g,decimal,"Fat, g"
+2,silver,food_day,8,sat_fat_g,decimal,"Saturated fat, g"
+2,silver,food_day,9,sodium_mg,decimal,"Sodium (salt), mg"
+2,silver,food_day,10,batch_id,uniqueidentifier,The load that wrote this row (audit.load_log)
+2,silver,food_day,11,loaded_at,datetime2,When the row was written
+2,silver,guideline,1,guideline_id,tinyint,Row number of the guideline
+2,silver,guideline,2,measure,varchar,What the level is for (meta.measure)
+2,silver,guideline,3,level,varchar,Name of the level
+2,silver,guideline,4,severity,tinyint,"0 fine, 1 borderline, 2 a problem, 3 serious"
+2,silver,guideline,5,sex,varchar,male or female when the limit differs by sex; empty = everyone
+2,silver,guideline,6,low,decimal,The level starts at this value (empty = no lower limit)
+2,silver,guideline,7,high,decimal,The level ends below this value (empty = no upper limit)
+2,silver,guideline,8,unit,varchar,Unit of low and high
+2,silver,guideline,9,age_from,tinyint,Youngest age the level applies to
+2,silver,guideline,10,age_to,tinyint,Oldest age the level applies to
+2,silver,guideline,11,factor,decimal,Activity factor or daily calorie change
+2,silver,guideline,12,meaning,varchar,The level in plain words
+2,silver,guideline,13,source,varchar,The published guideline
+2,silver,guideline,14,batch_id,uniqueidentifier,The load that wrote this row (audit.load_log)
+2,silver,outcome,1,person_id,varchar,"Person id: dataset + original id, e.g. NHANES-73557 or FITBIT-1503960366"
+2,silver,outcome,2,died,bit,"1 = died by 31 Dec 2019, 0 = alive"
+2,silver,outcome,3,months_followed,smallint,Months from the exam to death or to the end of 2019
+2,silver,outcome,4,batch_id,uniqueidentifier,The load that wrote this row (audit.load_log)
+2,silver,outcome,5,loaded_at,datetime2,When the row was written
+2,silver,person,1,person_id,varchar,"Person id: dataset + original id, e.g. NHANES-73557 or FITBIT-1503960366"
+2,silver,person,2,dataset,varchar,NHANES (US survey) or FITBIT (real Fitbit users)
+2,silver,person,3,original_id,varchar,"The id in the source: SEQN for NHANES, Id for Fitbit"
+2,silver,person,4,age,tinyint,Age in years (NHANES only; the study keeps 20 to 79)
+2,silver,person,5,sex,varchar,male or female (NHANES only)
+2,silver,person,6,told_diabetes,bit,"1 = a doctor said diabetes, 0 = no, empty = unknown (refused, don't know, not asked)"
+2,silver,person,7,told_high_cholesterol,bit,"1 = a doctor said high cholesterol, 0 = no, empty = unknown"
+2,silver,person,8,told_high_bp,bit,"1 = a doctor said high blood pressure, 0 = no, empty = unknown"
+2,silver,person,9,told_kidney_disease,bit,"1 = a doctor said weak or failing kidneys, 0 = no, empty = unknown"
+2,silver,person,10,batch_id,uniqueidentifier,The load that wrote this row (audit.load_log)
+2,silver,person,11,loaded_at,datetime2,When the row was written
+2,silver,reject_log,1,reject_id,int,Row number
+2,silver,reject_log,2,batch_id,uniqueidentifier,The load that wrote this row (audit.load_log)
+2,silver,reject_log,3,bronze_table,varchar,Bronze table of the rejected row
+2,silver,reject_log,4,measure,varchar,The measure of the rejected value (check-up rows only)
+2,silver,reject_log,5,record_key,varchar,Id of the rejected row
+2,silver,reject_log,6,rule_id,varchar,The rule that rejected it (meta.cleaning_rule)
+2,silver,reject_log,7,reason,varchar,"Why, in plain words"
+2,silver,reject_log,8,raw_value,varchar,The value as it was in Bronze
+2,silver,watch_day,1,person_id,varchar,"Person id: dataset + original id, e.g. NHANES-73557 or FITBIT-1503960366"
+2,silver,watch_day,2,day_no,tinyint,"1st, 2nd ... day the watch was worn"
+2,silver,watch_day,3,activity_date,date,The date (Fitbit only; NHANES gives no dates)
+2,silver,watch_day,4,weekday,varchar,Sunday ... Saturday
+2,silver,watch_day,5,steps,int,Steps that day
+2,silver,watch_day,6,sleep_hours,decimal,Hours of sleep (NHANES: hours worn while asleep; Fitbit: hours asleep)
+2,silver,watch_day,7,worn_hours,decimal,Hours the watch was worn that day (NHANES only)
+2,silver,watch_day,8,full_day,bit,1 = a complete day the watch was really worn (rules W2 and W3)
+2,silver,watch_day,9,batch_id,uniqueidentifier,The load that wrote this row (audit.load_log)
+2,silver,watch_day,10,loaded_at,datetime2,When the row was written
+3,gold,dim_dataset,1,dataset_key,tinyint,Number of the dataset (gold.dim_dataset)
+3,gold,dim_dataset,2,dataset,varchar,NHANES or FITBIT
+3,gold,dim_dataset,3,people,varchar,Who the people are
+3,gold,dim_dataset,4,sources,varchar,The sources the data of these people comes from
+3,gold,dim_level,1,level_key,tinyint,Number of the guideline level (gold.dim_level); empty for weight and height
+3,gold,dim_level,2,measure_key,tinyint,Number of what was measured (gold.dim_measure)
+3,gold,dim_level,3,level,varchar,"Name of the level, e.g. normal, prediabetes, diabetes"
+3,gold,dim_level,4,severity,tinyint,"0 fine, 1 borderline, 2 a problem, 3 serious"
+3,gold,dim_level,5,sex,varchar,male or female when the limit differs by sex; empty = everyone
+3,gold,dim_level,6,low,decimal,The level starts at this value
+3,gold,dim_level,7,high,decimal,The level ends below this value
+3,gold,dim_level,8,age_from,tinyint,Youngest age the level applies to
+3,gold,dim_level,9,age_to,tinyint,Oldest age the level applies to
+3,gold,dim_level,10,factor,decimal,Activity factor or daily calorie change
+3,gold,dim_level,11,meaning,varchar,The level in plain words
+3,gold,dim_level,12,source,varchar,The published guideline
+3,gold,dim_measure,1,measure_key,tinyint,Number of what was measured (gold.dim_measure)
+3,gold,dim_measure,2,measure,varchar,Short name of what is measured or calculated
+3,gold,dim_measure,3,measure_name,varchar,The name in plain words
+3,gold,dim_measure,4,unit,varchar,Unit
+3,gold,dim_measure,5,measured_by,varchar,"blood test, urine test, exam, watch, food record or calculated"
+3,gold,dim_person,1,person_key,int,Short number for the person (gold.dim_person)
+3,gold,dim_person,2,person_id,varchar,"Person id, e.g. NHANES-73557"
+3,gold,dim_person,3,dataset,varchar,NHANES or FITBIT
+3,gold,dim_person,4,age,tinyint,Age in years (NHANES only)
+3,gold,dim_person,5,age_group,varchar,"20-39, 40-59, 60-79 or unknown"
+3,gold,dim_person,6,sex,varchar,"male, female or unknown"
+3,gold,dim_person,7,told_diabetes,varchar,"Did a doctor say diabetes? yes, no or unknown"
+3,gold,dim_person,8,told_high_cholesterol,varchar,"Did a doctor say high cholesterol? yes, no or unknown"
+3,gold,dim_person,9,told_high_bp,varchar,"Did a doctor say high blood pressure? yes, no or unknown"
+3,gold,dim_person,10,told_kidney_disease,varchar,"Did a doctor say weak or failing kidneys? yes, no or unknown"
+3,gold,dim_weekday,1,weekday_key,tinyint,"Day of the week, 1 = Sunday (gold.dim_weekday)"
+3,gold,dim_weekday,2,weekday,varchar,Sunday ... Saturday
+3,gold,dim_weekday,3,is_weekend,bit,1 for Saturday and Sunday
+3,gold,fact_checkup,1,person_key,int,Short number for the person (gold.dim_person)
+3,gold,fact_checkup,2,measure_key,tinyint,Number of what was measured (gold.dim_measure)
+3,gold,fact_checkup,3,level_key,tinyint,Number of the guideline level (gold.dim_level); empty for weight and height
+3,gold,fact_checkup,4,value,decimal,The result of the test or measure
+3,gold,fact_food_day,1,person_key,int,Short number for the person (gold.dim_person)
+3,gold,fact_food_day,2,kcal,decimal,Calories eaten that day
+3,gold,fact_food_day,3,protein_g,decimal,"Protein, g"
+3,gold,fact_food_day,4,carbs_g,decimal,"Carbohydrate, g"
+3,gold,fact_food_day,5,sugar_g,decimal,"Total sugars, g"
+3,gold,fact_food_day,6,fiber_g,decimal,"Fiber, g"
+3,gold,fact_food_day,7,fat_g,decimal,"Fat, g"
+3,gold,fact_food_day,8,sat_fat_g,decimal,"Saturated fat, g"
+3,gold,fact_food_day,9,sodium_mg,decimal,"Sodium (salt), mg"
+3,gold,fact_outcome,1,person_key,int,Short number for the person (gold.dim_person)
+3,gold,fact_outcome,2,died,bit,"1 = died by 31 Dec 2019, 0 = alive"
+3,gold,fact_outcome,3,months_followed,smallint,Months from the exam to death or to the end of 2019
+3,gold,fact_outcome,4,years_followed,decimal,Years from the exam to death or to the end of 2019
+3,gold,fact_watch_day,1,person_key,int,Short number for the person (gold.dim_person)
+3,gold,fact_watch_day,2,day_no,tinyint,"1st, 2nd ... day the watch was worn"
+3,gold,fact_watch_day,3,weekday_key,tinyint,"Day of the week, 1 = Sunday (gold.dim_weekday)"
+3,gold,fact_watch_day,4,dataset_key,tinyint,Number of the dataset (gold.dim_dataset)
+3,gold,fact_watch_day,5,steps,int,Steps that day
+3,gold,fact_watch_day,6,sleep_hours,decimal,Hours of sleep
+3,gold,fact_watch_day,7,worn_hours,decimal,Hours the watch was worn (NHANES only)
+3,gold,fact_watch_day,8,full_day,bit,1 = a complete day the watch was really worn
+3,gold,person_rhythm,1,person_key,int,
+3,gold,person_rhythm,2,person_id,varchar,
+3,gold,person_rhythm,3,n_days,tinyint,
+3,gold,person_rhythm,4,steps_mean,float,
+3,gold,person_rhythm,5,peak30,float,
+3,gold,person_rhythm,6,peak1,float,
+3,gold,person_rhythm,7,min_100,float,
+3,gold,person_rhythm,8,min_1_19,float,
+3,gold,person_rhythm,9,active_min,float,
+3,gold,person_rhythm,10,IS,float,
+3,gold,person_rhythm,11,IV,float,
+3,gold,person_rhythm,12,RA,float,
+3,gold,person_rhythm,13,M10_start,tinyint,
+3,gold,person_rhythm,14,L5_start,tinyint,
+3,gold,person_rhythm,15,first_step_hour_sd,float,
+3,gold,person_rhythm,16,day_profile_corr,float,
+3,gold,person_summary,1,person_key,int,Short number for the person (gold.dim_person)
+3,gold,person_summary,2,person_id,varchar,"Person id, e.g. NHANES-73557"
+3,gold,person_summary,3,dataset,varchar,NHANES or FITBIT
+3,gold,person_summary,4,age,tinyint,Age in years (NHANES only)
+3,gold,person_summary,5,age_group,varchar,"20-39, 40-59, 60-79 or unknown"
+3,gold,person_summary,6,sex,varchar,"male, female or unknown"
+3,gold,person_summary,7,full_days,tinyint,Number of complete days the watch was worn
+3,gold,person_summary,8,avg_steps,int,Average steps per full day (needs 3 or more full days)
+3,gold,person_summary,9,steps_level,varchar,"below_target or at_target (8,000 steps under 60, 6,000 from 60)"
+3,gold,person_summary,10,avg_sleep_hours,decimal,Average hours of sleep per full day
+3,gold,person_summary,11,sleep_level,varchar,short (under 7 hours) or enough
+3,gold,person_summary,12,activity_level,varchar,"sedentary, low_active, somewhat_active or active, from the average steps (used for calories)"
+3,gold,person_summary,13,weight_kg,decimal,"Weight, kg"
+3,gold,person_summary,14,height_cm,decimal,"Height, cm"
+3,gold,person_summary,15,bmi,decimal,"Body mass index, kg/m2"
+3,gold,person_summary,16,bmi_level,varchar,"underweight, normal, overweight or obese (WHO)"
+3,gold,person_summary,17,waist_cm,decimal,"Waist, cm"
+3,gold,person_summary,18,waist_level,varchar,"normal or high (102 cm men, 88 cm women)"
+3,gold,person_summary,19,systolic_bp,decimal,"Blood pressure top number, average of the readings, mm Hg"
+3,gold,person_summary,20,diastolic_bp,decimal,"Blood pressure bottom number, average of the readings, mm Hg"
+3,gold,person_summary,21,bp_level,varchar,"normal, elevated, stage_1 or stage_2 (ACC/AHA 2017), the worse of the two numbers"
+3,gold,person_summary,22,sugar_hba1c,decimal,"HbA1c result, %"
+3,gold,person_summary,23,sugar_level,varchar,"normal, prediabetes or diabetes (ADA)"
+3,gold,person_summary,24,fasting_sugar,decimal,"Fasting blood sugar, mg/dL (morning group only)"
+3,gold,person_summary,25,fasting_sugar_level,varchar,"normal, prediabetes or diabetes (ADA)"
+3,gold,person_summary,26,cholesterol,decimal,"Total cholesterol, mg/dL"
+3,gold,person_summary,27,cholesterol_level,varchar,"desirable, borderline_high or high (NCEP)"
+3,gold,person_summary,28,hdl,decimal,"HDL (good) cholesterol, mg/dL"
+3,gold,person_summary,29,hdl_level,varchar,"low or normal (40 men, 50 women)"
+3,gold,person_summary,30,ldl,decimal,"LDL (bad) cholesterol, mg/dL (morning group only)"
+3,gold,person_summary,31,ldl_level,varchar,optimal ... very_high (NCEP)
+3,gold,person_summary,32,triglycerides,decimal,"Triglycerides (blood fats), mg/dL (morning group only)"
+3,gold,person_summary,33,triglycerides_level,varchar,normal ... very_high (NCEP)
+3,gold,person_summary,34,egfr,decimal,"Kidney filtering rate, mL/min/1.73m2 (CKD-EPI 2021 from creatinine, age, sex)"
+3,gold,person_summary,35,egfr_level,varchar,"normal, mildly_decreased, decreased or severely_decreased (KDIGO)"
+3,gold,person_summary,36,urine_acr,decimal,"Albumin in the urine, mg/g"
+3,gold,person_summary,37,urine_acr_level,varchar,"normal, moderately_increased or severely_increased (KDIGO)"
+3,gold,person_summary,38,hemoglobin,decimal,"Hemoglobin, g/dL"
+3,gold,person_summary,39,hemoglobin_level,varchar,"anemia or normal (WHO: 13 men, 12 women)"
+3,gold,person_summary,40,kidney_disease,bit,"1 = a sign of kidney disease (eGFR below 60 or urine albumin 30+), 0 = none, empty = not enough tests"
+3,gold,person_summary,41,metabolic_signs,tinyint,How many of the 5 metabolic syndrome signs were found (among the tests done)
+3,gold,person_summary,42,metabolic_syndrome,bit,"1 = 3 or more signs, 0 = cannot reach 3, empty = the missing tests could decide it"
+3,gold,person_summary,43,told_diabetes,varchar,"Did a doctor say diabetes? yes, no or unknown"
+3,gold,person_summary,44,told_high_cholesterol,varchar,"Did a doctor say high cholesterol? yes, no or unknown"
+3,gold,person_summary,45,told_high_bp,varchar,"Did a doctor say high blood pressure? yes, no or unknown"
+3,gold,person_summary,46,told_kidney_disease,varchar,"Did a doctor say weak or failing kidneys? yes, no or unknown"
+3,gold,person_summary,47,hidden_high_sugar,bit,1 = sugar in the diabetes range and no doctor ever said diabetes
+3,gold,person_summary,48,hidden_high_cholesterol,bit,1 = high cholesterol and no doctor ever said so
+3,gold,person_summary,49,hidden_high_bp,bit,1 = blood pressure stage 2 and no doctor ever said high blood pressure
+3,gold,person_summary,50,hidden_kidney_disease,bit,1 = a sign of kidney disease and no doctor ever said weak or failing kidneys
+3,gold,person_summary,51,kcal_eaten,int,Calories eaten in the one recorded day
+3,gold,person_summary,52,protein_pct,decimal,"Share of the calories from protein, %"
+3,gold,person_summary,53,carbs_pct,decimal,"Share of the calories from carbohydrate, %"
+3,gold,person_summary,54,fat_pct,decimal,"Share of the calories from fat, %"
+3,gold,person_summary,55,sat_fat_pct,decimal,"Share of the calories from saturated fat, %"
+3,gold,person_summary,56,sat_fat_level,varchar,within (under 10 %) or above
+3,gold,person_summary,57,fiber_per_1000kcal,decimal,"Grams of fiber for every 1,000 kcal"
+3,gold,person_summary,58,fiber_level,varchar,"low (under 14 g per 1,000 kcal) or enough"
+3,gold,person_summary,59,sodium_mg,int,"Sodium (salt) eaten, mg"
+3,gold,person_summary,60,sodium_level,varchar,"within (under 2,300 mg) or above"
+3,gold,person_summary,61,sugar_g,decimal,"Total sugars eaten, g"
+3,gold,person_summary,62,kcal_need,int,Calories needed a day: Mifflin-St Jeor resting calories x activity factor from the steps
+3,gold,person_summary,63,kcal_target,int,"Calorie target: the need, or 500 less when BMI is 25 or more"
+3,gold,person_summary,64,died,bit,"1 = died by 31 Dec 2019, 0 = alive"
+3,gold,person_summary,65,years_followed,decimal,Years from the exam to death or to the end of 2019
+4,ml,importance,1,run_id,int,The training run (ml.run)
+4,ml,importance,2,target,varchar,"What is predicted, e.g. t_diabetes = sugar in the diabetes range"
+4,ml,importance,3,method,varchar,shap_xgboost (mean absolute SHAP) or logistic_app_coef (standardized coefficient)
+4,ml,importance,4,feature,varchar,The feature
+4,ml,importance,5,importance,decimal,How much the feature pushes the prediction
+4,ml,metric,1,run_id,int,The training run (ml.run)
+4,ml,metric,2,target,varchar,"What is predicted, e.g. t_diabetes = sugar in the diabetes range"
+4,ml,metric,3,rung,varchar,The step of the ladder: which features the model saw
+4,ml,metric,4,model,varchar,"logistic, random_forest, xgboost or neural_net"
+4,ml,metric,5,people,int,People with this target measured
+4,ml,metric,6,positives,int,How many of them had it (yes)
+4,ml,metric,7,roc_auc,decimal,"ROC-AUC of the out-of-fold predictions (0.5 = coin, 1 = perfect)"
+4,ml,metric,8,roc_auc_low,decimal,"95 % bootstrap interval, low end"
+4,ml,metric,9,roc_auc_high,decimal,"95 % bootstrap interval, high end"
+4,ml,metric,10,pr_auc,decimal,Precision-recall AUC (average precision); better than accuracy when yes is rare
+4,ml,metric,11,brier,decimal,Brier score: mean squared error of the risk (lower is better)
+4,ml,prediction,1,run_id,int,The training run (ml.run)
+4,ml,prediction,2,person_id,varchar,"Person id, e.g. NHANES-73557"
+4,ml,prediction,3,target,varchar,"What is predicted, e.g. t_diabetes = sugar in the diabetes range"
+4,ml,prediction,4,risk,decimal,"Risk from the app model, out-of-fold (the model never saw this person while learning)"
+4,ml,run,1,run_id,int,The training run (ml.run)
+4,ml,run,2,run_at,datetime2,When the run was saved
+4,ml,run,3,notebook,varchar,The notebook that trained the models
+4,ml,run,4,people,int,People in the feature table (gold.vw_ml_features)
+4,ml,run,5,folds,tinyint,Number of cross-validation folds
+4,ml,run,6,seed,int,"Random seed, so the run can be repeated exactly"
+4,ml,run,7,note,nvarchar,What was trained

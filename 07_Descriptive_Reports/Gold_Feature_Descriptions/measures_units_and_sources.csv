@@ -1,0 +1,24 @@
+measure,measure_name,unit,measured_by,in_checkup,plausible_low,plausible_high,comes_from
+activity,Activity level (from steps),steps per day,calculated,False,,,average steps (rule E1)
+bmi,Body mass index (BMI),kg/m2,exam,True,10.0,100.0,bronze.cdc_body.BMXBMI
+calorie_target,Calorie plan (from BMI),kg/m2,calculated,False,,,BMI (rule E2)
+cholesterol,Total cholesterol,mg/dL,blood test,True,20.0,1500.0,bronze.cdc_cholesterol_test.LBXTC
+creatinine,Creatinine (kidney waste in the blood),mg/dL,blood test,True,0.1,25.0,bronze.cdc_kidney_blood_test.LBXSCR
+diastolic_bp,"Blood pressure, bottom number",mm Hg,exam,True,1.0,200.0,"bronze.cdc_blood_pressure.BPXDI1-4 (average without zeros, rule C3)"
+egfr,Kidney filtering rate (eGFR),mL/min/1.73m2,calculated,True,1.0,250.0,"creatinine, age and sex (CKD-EPI 2021 equation, rule C4)"
+fasting_sugar,Fasting blood sugar,mg/dL,blood test,True,20.0,1000.0,bronze.cdc_fasting_sugar_test.LBXGLU
+fiber_per_1000kcal,"Fiber for every 1,000 kcal",g per 1000 kcal,food record,False,,,bronze.cdc_food_day.DR1TFIBE / DR1TKCAL (rule D1)
+hdl,HDL (good) cholesterol,mg/dL,blood test,True,5.0,300.0,bronze.cdc_hdl_test.LBDHDD
+height,Height,cm,exam,True,100.0,230.0,bronze.cdc_body.BMXHT
+hemoglobin,Hemoglobin,g/dL,blood test,True,3.0,25.0,bronze.cdc_blood_count.LBXHGB
+ldl,LDL (bad) cholesterol,mg/dL,blood test,True,5.0,600.0,bronze.cdc_triglyceride_test.LBDLDL
+sat_fat_pct,"Saturated fat, share of calories",% of kcal,food record,False,,,bronze.cdc_food_day.DR1TSFAT x 9 / DR1TKCAL (rule D1)
+sleep_hours,Sleep,hours,watch,False,,,"bronze.cdc_watch_days.PAXSWMD, bronze.fitbit_sleep.TotalMinutesAsleep"
+sodium,Sodium (salt),mg per day,food record,False,,,bronze.cdc_food_day.DR1TSODI
+steps,Daily steps,steps per day,watch,False,,,"bronze.physionet_daily_steps.steps, bronze.fitbit_daily_steps.TotalSteps"
+sugar_hba1c,Blood sugar (HbA1c),%,blood test,True,2.0,20.0,bronze.cdc_sugar_test.LBXGH
+systolic_bp,"Blood pressure, top number",mm Hg,exam,True,50.0,300.0,"bronze.cdc_blood_pressure.BPXSY1-4 (average, rule C3)"
+triglycerides,Triglycerides (blood fats),mg/dL,blood test,True,5.0,6000.0,bronze.cdc_triglyceride_test.LBXTR
+urine_acr,Albumin in the urine (ACR),mg/g,urine test,True,0.1,30000.0,bronze.cdc_kidney_urine_test.URDACT
+waist,Waist,cm,exam,True,40.0,200.0,bronze.cdc_body.BMXWAIST
+weight,Weight,kg,exam,True,20.0,300.0,bronze.cdc_body.BMXWT

@@ -1,0 +1,4 @@
+bronze_table,rule_id,reason,n
+nchs_deaths,O2,no months from the exam (PERMTH_EXM = .): the person skipped the exam,201
+cdc_food_day,F2,"calories or a nutrient is not a number, or calories are 0",1
+cdc_kidney_urine_test,C2,outside the plausible range,1

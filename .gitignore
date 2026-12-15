@@ -24,3 +24,12 @@ __pycache__/
 
 # App 2.0: fitted-model cache (rebuilt from the training snapshot)
 11_Application_Backend/Backend/.cache/
+
+# M8: original raw files copied into the delivery folder (tracked: each Dataset README and the copy manifest)
+01_Raw_Datasets/Dataset_*/*
+!01_Raw_Datasets/Dataset_*/README.md
+# 1.0 manuscript copies (author block holds student names; kept out of git like the 2.0 manuscript)
+12_Paper_Draft/Previous_Versions/*.docx
+12_Paper_Draft/Previous_Versions/*.pdf
+# M8: copies of exported warehouse data and cached models (rebuilt by scripts; manifests tracked)
+10_ML_DL_AI_Models/Model_Artifacts/*.joblib

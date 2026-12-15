@@ -1,0 +1,20 @@
+8b3a55c 2026-12-15 M6: 300-profile constraint test (0 violations), Food screen live, results and state docs
+298d6f9 2026-12-15 M6: meal optimizer (HiGHS MILP), independent checker, tests, amendments A10-A11 (before the 300-profile run)
+b707c8a 2026-12-15 M6: sourced Egyptian dish table from SR Legacy, protocol amendments A1-A9 (before any optimizer run)
+1cfa54f 2026-12-15 M6: freeze the S2 nutrition protocol before building the optimizer
+0db157a 2026-12-15 Tidy .gitignore
+3a4707a 2026-12-15 M7: app 2.0 (Arabic RTL first): local API over the trust engine, 4 screens, 15 API tests
+bcb49be 2026-12-14 M5: trust-layer results on 2011-12 (locked), report, figures, state update
+1fe0ed9 2026-12-14 M5: trust engine, 16 unit tests, fault-injection evaluation and its 2013-14 dry run
+7b03308 2026-12-14 M5: freeze the S1 trust-layer protocol (rules, faults, targets) before any run
+c391bb5 2026-12-14 M5: draft protocol for the S1 trust layer (states, fault injection, targets)
+dd056f0 2026-12-14 M8a: paper 2.0 on Study A (IEEE manuscript built from the locked results), figures, supplementary tables, Gold dictionary for the 2.0 objects
+a080df1 2026-12-14 M4: Study A one-shot result on NHANES 2011-12 (H1 not confirmed, H2 null replicated), RESULTS_LOCK, figures, report
+0940aa3 2026-12-14 M4: Study A scoring script and its dry run on 2013-14 only (committed BEFORE the one-shot 2011-12 run)
+df9e742 2026-12-14 M3: rhythm features in Gold for both cycles, gates R1-R7, 6 tests, output identical to the pilot
+f71655c 2026-12-14 PROJECT_STATE: note that D8 replaced the one-database plan
+888d209 2026-12-14 M2: both NHANES cycles built with the identical 1.0 rules; 2013-14 rebuild equals 1.0 (69/69); 51/51 gates per cycle
+62af9ee 2026-12-14 M2 design (D8, D9): same 1.0 SQL per cycle in two new databases, regression gate against 1.0
+47c6770 2026-12-14 M1 closed: 3 NHANES 2011-12 files downloaded, hashed and column-checked
+eddd8d3 2026-12-14 M1: dataset registry, source links, licences, raw-file integrity check (48/48)
+b1c8397 2026-12-14 Phase 0-1: audit, feasibility decision and Study A pre-registration (frozen before any 2011-12 outcome)

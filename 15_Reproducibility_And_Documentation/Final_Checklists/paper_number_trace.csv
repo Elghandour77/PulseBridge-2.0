@@ -1,0 +1,144 @@
+number,kind,source,context
+24,in a source file,08_Reports_About_Gold/SQL_Reports/M3_rhythm_report.md,% TITLE: Does the 24-Hour Rhythm of Wrist Activity
+1,in a source file,08_Reports_About_Gold/SQL_Reports/M2_cycle_build_report.md,"% AUTHORS: [Author 1 First Last]¹, [Author 2 First"
+2,in a source file,08_Reports_About_Gold/SQL_Reports/M2_cycle_build_report.md,"% AUTHORS: [Author 1 First Last]¹, [Author 2 First Last]¹, [Author 3 First"
+3,in a source file,08_Reports_About_Gold/SQL_Reports/M2_cycle_build_report.md,"irst Last]¹, [Author 2 First Last]¹, [Author 3 First Last]¹, Omar M."
+20,in a source file,08_Reports_About_Gold/SQL_Reports/M2_cycle_build_report.md,gression and XGBoost models on   adults aged 20–79 from NHANES 2013–2014 and
+79,in a source file,08_Reports_About_Gold/SQL_Reports/M2_cycle_build_report.md,ssion and XGBoost models on   adults aged 20–79 from NHANES 2013–2014 and sco
+2013,year or cycle label,,st models on   adults aged 20–79 from NHANES 2013–2014 and scored   adults from
+2014,year or cycle label,,dels on   adults aged 20–79 from NHANES 2013–2014 and scored   adults from NHAN
+2011,year or cycle label,,"ES 2013–2014 and scored   adults from NHANES 2011–2012 exactly once, after free"
+2012,year or cycle label,,"13–2014 and scored   adults from NHANES 2011–2012 exactly once, after freezing"
+2013,year or cycle label,,"e same lineage-preserving warehouse, and the 2013–2014 rebuild reproduced the o"
+2014,year or cycle label,,"e lineage-preserving warehouse, and the 2013–2014 rebuild reproduced the origin"
+69,count in a check file,15_Reproducibility_And_Documentation/Reproduction_Scripts/compare_with_v1.csv (all rows),rebuild reproduced the original warehouse in 69 of 69 checks.
+69,count in a check file,15_Reproducibility_And_Documentation/Reproduction_Scripts/compare_with_v1.csv (all rows),d reproduced the original warehouse in 69 of 69 checks.
+95,in a source file,14_Research_Protocol_And_Ethics/Research_Protocol/STUDY_A_PREREGISTRATION.md,"asts survived Holm correction, and the upper 95 % bound of the rhythm gain wa"
+3,from the cited reference,"fang2022, plantinga2008, chu2020","three decades  , and most adults with stage 3 chronic kidney disease (CKD)"
+2011,year or cycle label,,"In NHANES 2011–2014, a weaker rest-activity"
+2014,year or cycle label,,"In NHANES 2011–2014, a weaker rest-activity rhythm"
+0.79,from the cited reference,cichosz2025,-monitor features with age reached an AUC of 0.79 for diabetes-range HbA1c in a
+1.0,PulseBridge version,,"Our earlier warehouse, PulseBridge 1.0, built on NHANES 2013–2014, f"
+2013,year or cycle label,,"warehouse, PulseBridge 1.0, built on NHANES 2013–2014, found no confirmed gain"
+2014,year or cycle label,,"house, PulseBridge 1.0, built on NHANES 2013–2014, found no confirmed gain from"
+24,in a source file,08_Reports_About_Gold/SQL_Reports/M3_rhythm_report.md,Its research question is whether the 24-hour rhythm of wrist activity
+2013,year or cycle label,,warehouse: the same frozen SQL builds NHANES 2013–2014 and 2011–2012 into separ
+2014,year or cycle label,,ouse: the same frozen SQL builds NHANES 2013–2014 and 2011–2012 into separate d
+2011,year or cycle label,,"same frozen SQL builds NHANES 2013–2014 and 2011–2012 into separate databases,"
+2012,year or cycle label,,"frozen SQL builds NHANES 2013–2014 and 2011–2012 into separate databases, and"
+2013,year or cycle label,,"d 2011–2012 into separate databases, and the 2013–2014 rebuild equals the origi"
+2014,year or cycle label,,"1–2012 into separate databases, and the 2013–2014 rebuild equals the original i"
+69,count in a check file,15_Reproducibility_And_Documentation/Reproduction_Scripts/compare_with_v1.csv (all rows),the 2013–2014 rebuild equals the original in 69 of 69 checks (47 tables and v
+69,count in a check file,15_Reproducibility_And_Documentation/Reproduction_Scripts/compare_with_v1.csv (all rows),13–2014 rebuild equals the original in 69 of 69 checks (47 tables and views c
+47,count in a check file,15_Reproducibility_And_Documentation/Reproduction_Scripts/compare_with_v1.csv (table and view rows),uild equals the original in 69 of 69 checks (47 tables and views compared row
+22,count in a check file,15_Reproducibility_And_Documentation/Reproduction_Scripts/compare_with_v1.csv (landing rows),"ks (47 tables and views compared row by row, 22 source files compared byte by"
+2011,year or cycle label,,the scoring script were committed before any 2011–2012 outcome was joined to a
+2012,year or cycle label,,coring script were committed before any 2011–2012 outcome was joined to a predi
+2011,year or cycle label,,"In NHANES 2011–2014, each quantile increase"
+2014,year or cycle label,,"In NHANES 2011–2014, each quantile increase in RA"
+0.75,from the cited reference,"xu2022igt, xu2022mort","lower odds of impaired glucose tolerance (OR 0.75)  , and RA quartiles were ass"
+0.61,from the cited reference,"xu2022igt, xu2022mort","d with mortality, with hazard ratios between 0.61 and 0.79  ."
+0.79,from the cited reference,"xu2022igt, xu2022mort","rtality, with hazard ratios between 0.61 and 0.79  ."
+30,from the cited reference,lee2020,"In Framingham, each 30 min/day of activity was assoc"
+14,from the cited reference,lee2020,h 30 min/day of activity was associated with 14 % lower odds of CKD  .
+0.771,from the cited reference,smirnova2020,ingle predictors of five-year mortality (AUC 0.771 for the total activity count)
+0.798,from the cited reference,smirnova2020,edictors raised the cross-validated AUC from 0.798 to 0.838  ; this is the one p
+0.838,from the cited reference,smirnova2020,raised the cross-validated AUC from 0.798 to 0.838  ; this is the one positive t
+50,from the cited reference,smirnova2020,"ed value we found, for death, in people aged 50–85."
+85,from the cited reference,smirnova2020,"value we found, for death, in people aged 50–85."
+2011,year or cycle label,,The closest work to ours used NHANES 2011–2014 activity-monitor feature
+2014,year or cycle label,,The closest work to ours used NHANES 2011–2014 activity-monitor features wit
+0.74,from the cited reference,cichosz2025,tures with XGBoost for diabetes-range HbA1c: 0.74 from activity alone and 0.79
+0.79,from the cited reference,cichosz2025,"es-range HbA1c: 0.74 from activity alone and 0.79 with age, on a held-out split"
+2011,year or cycle label,,"In 2011–2012 and 2013–2014, participa"
+2012,year or cycle label,,"In 2011–2012 and 2013–2014, participants w"
+2013,year or cycle label,,"In 2011–2012 and 2013–2014, participants wore an Ac"
+2014,year or cycle label,,"In 2011–2012 and 2013–2014, participants wore an ActiGrap"
+31,from the cited reference,nchs2019,Deaths to 31 December 2019 come from the N
+2019,year or cycle label,,Deaths to 31 December 2019 come from the NCHS public-use
+2013,year or cycle label,,Training used 2013–2014 and testing used 2011–20
+2014,year or cycle label,,"Training used 2013–2014 and testing used 2011–2012, s"
+2011,year or cycle label,,"Training used 2013–2014 and testing used 2011–2012, so this is an independe"
+2012,year or cycle label,,"raining used 2013–2014 and testing used 2011–2012, so this is an independent-sam"
+1.0,PulseBridge version,,"For this study the frozen 1.0 code, identified by a version"
+2013,year or cycle label,,The 2013–2014 rebuild was then compare
+2014,year or cycle label,,The 2013–2014 rebuild was then compared wit
+47,count in a check file,15_Reproducibility_And_Documentation/Reproduction_Scripts/compare_with_v1.csv (table and view rows),"s then compared with the original warehouse: 47 Bronze, Silver, and Gold tabl"
+22,count in a check file,15_Reproducibility_And_Documentation/Reproduction_Scripts/compare_with_v1.csv (landing rows),"ections, excluding only load timestamps, and 22 landing files byte by byte."
+69,count in a check file,15_Reproducibility_And_Documentation/Reproduction_Scripts/compare_with_v1.csv (all rows),All 69 checks were identical.
+20,in a source file,08_Reports_About_Gold/SQL_Reports/M2_cycle_build_report.md,ysis set of each cycle comprises adults aged 20–79 with at least three full w
+79,in a source file,08_Reports_About_Gold/SQL_Reports/M2_cycle_build_report.md,s set of each cycle comprises adults aged 20–79 with at least three full wear
+1.0,PulseBridge version,,0–79 with at least three full wear days (the 1.0 rule for the step and sleep s
+2013,year or cycle label,,"It contains   adults in 2013–2014, the same people as the"
+2014,year or cycle label,,"It contains   adults in 2013–2014, the same people as the pilot,"
+2011,year or cycle label,,"2014, the same people as the pilot, and   in 2011–2012."
+2012,year or cycle label,,"the same people as the pilot, and   in 2011–2012."
+1.0,PulseBridge version,,"The eight targets are those of the 1.0 Gold layer, defined by publis"
+60,from the cited reference,"inker2021, kdigo2013",A sign of CKD is an estimated GFR below 60 mL/min/1.73 m² by the race-fr
+1.73,from the cited reference,"inker2021, kdigo2013",n of CKD is an estimated GFR below 60 mL/min/1.73 m² by the race-free CKD-EPI 2
+2021,year or cycle label,,w 60 mL/min/1.73 m² by the race-free CKD-EPI 2021 equation   or a urine albumin
+30,from the cited reference,"inker2021, kdigo2013",rine albumin-to-creatinine ratio of at least 30 mg/g  ; it is coded 0 only wh
+0,from the cited reference,"inker2021, kdigo2013",ine ratio of at least 30 mg/g  ; it is coded 0 only when both are measured a
+2019,year or cycle label,,Death by 2019 is secondary because follow-u
+2011,year or cycle label,,e follow-up is about two years longer in the 2011–2012 cycle.
+2012,year or cycle label,,low-up is about two years longer in the 2011–2012 cycle.
+"1,200",in a source file,08_Reports_About_Gold/SQL_Reports/M3_rhythm_report.md,"For each person, a day is valid if at least 1,200 of its 1,440 minutes are reco"
+"1,440",in a source file,14_Research_Protocol_And_Ethics/Research_Protocol/STUDY_A_PREREGISTRATION.md,"son, a day is valid if at least 1,200 of its 1,440 minutes are recorded; missing"
+24,in a source file,08_Reports_About_Gold/SQL_Reports/M3_rhythm_report.md,"Steps are summed into 24 hourly values per day, giving"
+1,in a source file,08_Reports_About_Gold/SQL_Reports/M2_cycle_build_report.md,"y values per day, giving a series x_{i}, i = 1 … n, with mean x̄ and hourly"
+1,in a source file,08_Reports_About_Gold/SQL_Reports/M2_cycle_build_report.md,"ructed inputs: identical days give IS = RA = 1; IS, IV, RA, M10, and L5 matc"
+"1,199",in a source file,08_Reports_About_Gold/SQL_Reports/M3_rhythm_report.md,"n independent implementation on random data; 1,199 recorded minutes do not make"
+"1,200",in a source file,08_Reports_About_Gold/SQL_Reports/M3_rhythm_report.md,"recorded minutes do not make a valid day but 1,200 do; missing minutes count as"
+20,in a source file,08_Reports_About_Gold/SQL_Reports/M2_cycle_build_report.md,he pilot output byte for byte (  adults aged 20–79 in 2013–2014 and   in 2011
+79,in a source file,08_Reports_About_Gold/SQL_Reports/M2_cycle_build_report.md,pilot output byte for byte (  adults aged 20–79 in 2013–2014 and   in 2011–20
+2013,year or cycle label,,output byte for byte (  adults aged 20–79 in 2013–2014 and   in 2011–2012 with
+2014,year or cycle label,,t byte for byte (  adults aged 20–79 in 2013–2014 and   in 2011–2012 with three
+2011,year or cycle label,,e (  adults aged 20–79 in 2013–2014 and   in 2011–2012 with three valid days).
+2012,year or cycle label,,adults aged 20–79 in 2013–2014 and   in 2011–2012 with three valid days).
+1.0,PulseBridge version,,"M2 adds the 1.0 step and sleep summaries, M3"
+1.0,PulseBridge version,,"days as a wear-quality check, and F adds the 1.0 dietary block as a sensitivit"
+1.0,PulseBridge version,,The primary model is the 1.0 pipeline in scikit-learn  : m
+1.0,PulseBridge version,,XGBoost with the 1.0 settings is the sensitivity m
+2013,year or cycle label,,Every model is fitted once on all 2013–2014 rows with the outcome me
+2014,year or cycle label,,Every model is fitted once on all 2013–2014 rows with the outcome measure
+2011,year or cycle label,,ted to version control (commit  ) before any 2011–2012 outcome was computed.
+2012,year or cycle label,,o version control (commit  ) before any 2011–2012 outcome was computed.
+2013,year or cycle label,,"n written, run in a dry mode that reads only 2013–2014 and uses five-fold out-o"
+2014,year or cycle label,,"tten, run in a dry mode that reads only 2013–2014 and uses five-fold out-of-fol"
+2013,year or cycle label,,"The final run trained on 2013–2014, scored 2011–2012 once,"
+2014,year or cycle label,,"The final run trained on 2013–2014, scored 2011–2012 once, and wr"
+2011,year or cycle label,,"The final run trained on 2013–2014, scored 2011–2012 once, and wrote a lock f"
+2012,year or cycle label,,"final run trained on 2013–2014, scored 2011–2012 once, and wrote a lock file t"
+2013,year or cycle label,,"s, imputers, thresholds, and models saw only 2013–2014, which rules out the usu"
+2014,year or cycle label,,"puters, thresholds, and models saw only 2013–2014, which rules out the usual for"
+0,in a source file,08_Reports_About_Gold/SQL_Reports/M2_cycle_build_report.md,"e AUC for a sign of CKD: AUC(M3) − AUC(M1) > 0, supported only if the lower b"
+95,in a source file,14_Research_Protocol_And_Ethics/Research_Protocol/STUDY_A_PREREGISTRATION.md,"0, supported only if the lower bound of its 95 % interval is above zero."
+1.0,PulseBridge version,,cond hypothesis (H2) is a replication of the 1.0 result for diabetes-range HbA
+95,from the cited reference,efron1993,"with a percentile 95 % interval from 2,000 paired"
+"2,000",year or cycle label,,"with a percentile 95 % interval from 2,000 paired bootstrap resamples of"
+2013,year or cycle label,,"old of each model is the Youden point of its 2013–2014 out-of-fold predictions,"
+2014,year or cycle label,,"f each model is the Youden point of its 2013–2014 out-of-fold predictions, so t"
+0.1,in a source file,12_Paper_Draft/source/build_paper.py,"Every standardized mean difference is below 0.1, including those of the rhyth"
+2013,year or cycle label,,es except for high total cholesterol (  % in 2013–2014 against   % in 2011–2012
+2014,year or cycle label,,cept for high total cholesterol (  % in 2013–2014 against   % in 2011–2012).
+2011,year or cycle label,,cholesterol (  % in 2013–2014 against   % in 2011–2012).
+2012,year or cycle label,,sterol (  % in 2013–2014 against   % in 2011–2012).
+2013,year or cycle label,,"k and outcome, with XGBoost and the internal 2013–2014 estimate of M1 for refer"
+2014,year or cycle label,,"outcome, with XGBoost and the internal 2013–2014 estimate of M1 for reference."
+0.015,rounded value in a result file,10_ML_DL_AI_Models/Results/study_a/contrasts.csv,utcome by at most a few thousandths to about 0.015 ( ).
+1.0,PulseBridge version,,") had intervals that include zero, so **the 1.0 null was replicated** in an i"
+10,in a source file,08_Reports_About_Gold/SQL_Reports/M2_cycle_build_report.md,"most   higher than M1 between thresholds of 10 % and 30 % ( ), about   more"
+30,in a source file,14_Research_Protocol_And_Ethics/Research_Protocol/STUDY_A_PREREGISTRATION.md,"igher than M1 between thresholds of 10 % and 30 % ( ), about   more correctly"
+"1,000",in a source file,10_ML_DL_AI_Models/Evaluation/study_a.py,"), about   more correctly flagged people per 1,000 at equal harm; since the AUC"
+24,in a source file,08_Reports_About_Gold/SQL_Reports/M3_rhythm_report.md,"on people never used for model building, the 24-hour rhythm of wrist activity"
+95,in a source file,14_Research_Protocol_And_Ethics/Research_Protocol/STUDY_A_PREREGISTRATION.md,The data now bound the answer: the upper 95 % limit of the rhythm gain is
+0.79,from the cited reference,cichosz2025,e closest prediction study reached an AUC of 0.79 for diabetes-range HbA1c from
+0.04,from the cited reference,smirnova2020,ublished test of added value found a gain of 0.04 AUC from hip-accelerometer me
+50,from the cited reference,smirnova2020,"om hip-accelerometer measures in adults aged 50–85, with cross-validation ins"
+85,from the cited reference,smirnova2020,"hip-accelerometer measures in adults aged 50–85, with cross-validation inside"
+20,in a source file,08_Reports_About_Gold/SQL_Reports/M2_cycle_build_report.md,"inally, the conclusions hold for adults aged 20–79 in the U.S. population; th"
+79,in a source file,08_Reports_About_Gold/SQL_Reports/M2_cycle_build_report.md,"lly, the conclusions hold for adults aged 20–79 in the U.S. population; they"
+2011,year or cycle label,,"All data are public: NHANES 2011–2012 and 2013–2014 (CDC), the"
+2012,year or cycle label,,"All data are public: NHANES 2011–2012 and 2013–2014 (CDC), the NHAN"
+2013,year or cycle label,,"All data are public: NHANES 2011–2012 and 2013–2014 (CDC), the NHANES minute"
+2014,year or cycle label,,"l data are public: NHANES 2011–2012 and 2013–2014 (CDC), the NHANES minute-leve"

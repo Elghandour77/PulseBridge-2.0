@@ -1,0 +1,22 @@
+load_order,landing_file,bronze_table,source_id,cdc_file,contents
+1,cdc_people.csv,bronze.cdc_people,CDC,DEMO_H,"One row per NHANES person: id, sex, age"
+2,cdc_sugar_test.csv,bronze.cdc_sugar_test,CDC,GHB_H,"HbA1c blood sugar test (%), one row per person"
+3,cdc_fasting_sugar_test.csv,bronze.cdc_fasting_sugar_test,CDC,GLU_H,Fasting blood sugar (mg/dL): people examined in the morning after fasting
+4,cdc_cholesterol_test.csv,bronze.cdc_cholesterol_test,CDC,TCHOL_H,Total cholesterol blood test (mg/dL)
+5,cdc_hdl_test.csv,bronze.cdc_hdl_test,CDC,HDL_H,HDL (good) cholesterol (mg/dL)
+6,cdc_triglyceride_test.csv,bronze.cdc_triglyceride_test,CDC,TRIGLY_H,"Triglycerides and LDL (bad) cholesterol (mg/dL): morning, fasting people"
+7,cdc_kidney_blood_test.csv,bronze.cdc_kidney_blood_test,CDC,BIOPRO_H,"Creatinine in the blood (mg/dL), used for the kidney filtering rate"
+8,cdc_kidney_urine_test.csv,bronze.cdc_kidney_urine_test,CDC,ALB_CR_H,"Albumin (protein) in the urine, as albumin/creatinine ratio (mg/g)"
+9,cdc_blood_count.csv,bronze.cdc_blood_count,CDC,CBC_H,Hemoglobin (g/dL) from the complete blood count
+10,cdc_body.csv,bronze.cdc_body,CDC,BMX_H,"Weight (kg), height (cm), BMI, waist (cm)"
+11,cdc_blood_pressure.csv,bronze.cdc_blood_pressure,CDC,BPX_H,"Up to 4 blood pressure readings (top and bottom number, mm Hg)"
+12,cdc_diabetes_question.csv,bronze.cdc_diabetes_question,CDC,DIQ_H,Has a doctor ever told you that you have diabetes?
+13,cdc_bp_cholesterol_questions.csv,bronze.cdc_bp_cholesterol_questions,CDC,BPQ_H,Has a doctor ever told you that you have high blood pressure? ... high cholesterol?
+14,cdc_kidney_question.csv,bronze.cdc_kidney_question,CDC,KIQ_U_H,Has a doctor ever told you that you have weak or failing kidneys?
+15,cdc_food_day.csv,bronze.cdc_food_day,CDC,DR1TOT_H,Everything eaten in one day (24-hour record): calories and 8 nutrients
+16,cdc_watch_days.csv,bronze.cdc_watch_days,CDC,PAXDAY_H,"One row per person and day of wear: minutes worn awake, minutes of sleep, quality flags"
+17,physionet_daily_steps.csv,bronze.physionet_daily_steps,PHYSIONET,,One row per person and day of wear: steps that day
+18,nchs_deaths.csv,bronze.nchs_deaths,NCHS,,"One row per NHANES person: linked to the death records or not, died or not, months followed"
+19,fitbit_daily_steps.csv,bronze.fitbit_daily_steps,FITBIT,,One row per Fitbit user and date: steps
+20,fitbit_sleep.csv,bronze.fitbit_sleep,FITBIT,,One row per Fitbit user and night: minutes asleep
+21,guidelines.csv,bronze.guidelines,GUIDELINES,,"Guideline levels for every test, steps, sleep, activity and diet, with the source of each"

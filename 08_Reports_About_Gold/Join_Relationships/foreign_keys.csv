@@ -1,0 +1,16 @@
+child_table,child_column,parent_table,parent_column
+gold.dim_level,measure_key,gold.dim_measure,measure_key
+gold.fact_checkup,level_key,gold.dim_level,level_key
+gold.fact_checkup,measure_key,gold.dim_measure,measure_key
+gold.fact_checkup,person_key,gold.dim_person,person_key
+gold.fact_food_day,person_key,gold.dim_person,person_key
+gold.fact_outcome,person_key,gold.dim_person,person_key
+gold.fact_watch_day,dataset_key,gold.dim_dataset,dataset_key
+gold.fact_watch_day,person_key,gold.dim_person,person_key
+gold.fact_watch_day,weekday_key,gold.dim_weekday,weekday_key
+gold.person_rhythm,person_key,gold.dim_person,person_key
+gold.person_summary,person_key,gold.dim_person,person_key
+meta.landing_file,source_id,meta.source,source_id
+ml.importance,run_id,ml.run,run_id
+ml.metric,run_id,ml.run,run_id
+ml.prediction,run_id,ml.run,run_id
