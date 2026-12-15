@@ -1,3 +1,4 @@
+682bdd8 2026-12-15 Delivery sheet alignment: raw data as CSV, flattened-dataset lineage in the Word report, students workbook placed (out of git)
 f45dfdf 2026-12-15 M8: delivery folders filled, 11 management files, final checks (84 tests, every paper number traced, paper rebuild identical)
 8b3a55c 2026-12-15 M6: 300-profile constraint test (0 violations), Food screen live, results and state docs
 298d6f9 2026-12-15 M6: meal optimizer (HiGHS MILP), independent checker, tests, amendments A10-A11 (before the 300-profile run)

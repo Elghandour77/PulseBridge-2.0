@@ -216,9 +216,6 @@ def rebuild_paper():
     ok = r.returncode == 0 and same_n and same_t and same_x and same_z
     check("Manuscript rebuilt from source is identical", ok,
           f"numbers {same_n}, text {same_t}, tables {same_x}, figures {same_z} (container bytes differ only by zip timestamps)")
-    if ok:                                       # keep the committed binaries: their content is identical
-        for p in supp:
-            subprocess.run(["git", "checkout", "--", str(p.relative_to(ROOT))], cwd=ROOT)
 
 
 # ------------------------------------------------------------------ delivery folder

@@ -1,6 +1,6 @@
-% TITLE: Does the 24-Hour Rhythm of Wrist Activity Add to Body Measures? A Pre-Registered One-Shot Test in an Independent NHANES Cycle
+% TITLE: Wrist Activity Rhythm Beyond Body Measures: A Pre-Registered NHANES Test
 % AUTHORS: [Author 1 First Last]¹, [Author 2 First Last]¹, [Author 3 First Last]¹, Omar M. Elzeki¹
-% AFFILIATION: ¹Department of Cybersecurity Engineering, Faculty of Computer Science and Engineering, New Mansoura University, New Mansoura, Egypt
+% AFFILIATION: ¹Department of Cybersecurity Engineering, New Mansoura University, Egypt
 % CORRESPONDING: Corresponding author: [name], [university e-mail]
 
 ## Abstract

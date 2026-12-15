@@ -151,7 +151,7 @@ for (const r of spec.refs) refs.push(new Paragraph({
 segments.push({ cols: 2, children: [new Paragraph({ children: [] })] });   // a closing continuous break balances the last columns
 
 const doc = new Document({
-  creator: "PulseBridge team", title: m.TITLE, description: "PulseBridge manuscript (IEEE format)",
+  creator: "PulseBridge team", lastModifiedBy: "PulseBridge team", title: m.TITLE, description: "PulseBridge manuscript (IEEE format)",
   styles: {
     default: { document: { run: { font: FONT, size: 20 } } },
     paragraphStyles: [

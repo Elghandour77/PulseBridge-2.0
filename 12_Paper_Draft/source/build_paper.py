@@ -393,11 +393,13 @@ def team_meta(meta):
     if not rows:
         return {}
     rows.sort(key=lambda r: str(r.get("Role (Leader / Member)", "")).lower() != "leader")
-    name = lambda r: r.get("Full name (English)") or f'{r["First name (English)"]} {r["Last name (English)"]}'
+    def name(r):                                   # IEEE style: first name, middle initials, last name
+        parts = (r.get("Full name (English)") or f'{r["First name (English)"]} {r["Last name (English)"]}').split()
+        return " ".join([parts[0], *[p[0] + "." for p in parts[1:-1]], parts[-1]]) if len(parts) > 2 else " ".join(parts)
     keep = [a.strip() for a in meta.get("AUTHORS", "").split(",") if not a.strip().startswith("[Author")]
     lead = rows[0]
     return {"AUTHORS": ", ".join([f"{name(r)}¹" for r in rows] + keep),
-            "CORRESPONDING": f"Corresponding author: {name(lead)}, {lead.get('University e-mail') or '[university e-mail]'}"}
+            "CORRESPONDING": f"Corresponding author: {lead.get('University e-mail') or '[university e-mail]'}"}
 
 
 def build():
